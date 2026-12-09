@@ -608,6 +608,35 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "估算小精靈",
+            "Games": [
+              {
+                "id": "MA2123",
+                "Name": "估算小精靈",
+                "Description": "迷宮選答估算",
+                "Img": "MA2123.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "3 - 平面圖形",
+        "Section": [
+          {
+            "Title": "邊、角、頂點",
+            "Games": [
+              {
+                "id": "MA2131",
+                "Name": "邊、角、頂點觀察家",
+                "Description": "找出指定邊數的圖形並拼圖",
+                "Img": "MA2131.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
