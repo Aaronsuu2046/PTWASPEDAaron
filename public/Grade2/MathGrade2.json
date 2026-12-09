@@ -637,6 +637,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "圖形驗證所",
+            "Games": [
+              {
+                "id": "MA2132",
+                "Name": "圖形驗證所",
+                "Description": "旋轉尺量邊長判斷圖形",
+                "Img": "MA2132.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }

@@ -1,0 +1,367 @@
+{
+  "id": "MA2132",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "動手量邊長，再判斷圖形。"
+  },
+  "GameConfig": {
+    "Hint": "可以用邊長長度來判斷。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 2
+          },
+          {
+            "color": "blue",
+            "cm": 2
+          },
+          {
+            "color": "yellow",
+            "cm": 2
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "1-2",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 3
+          },
+          {
+            "color": "blue",
+            "cm": 3
+          },
+          {
+            "color": "yellow",
+            "cm": 3
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "1-3",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 3
+          },
+          {
+            "color": "blue",
+            "cm": 4
+          },
+          {
+            "color": "yellow",
+            "cm": 5
+          }
+        ],
+        "answer": "不是"
+      },
+      {
+        "code": "1-4",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 3
+          },
+          {
+            "color": "blue",
+            "cm": 3
+          },
+          {
+            "color": "yellow",
+            "cm": 5
+          }
+        ],
+        "answer": "不是"
+      },
+      {
+        "code": "1-5",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 2
+          },
+          {
+            "color": "blue",
+            "cm": 2
+          },
+          {
+            "color": "yellow",
+            "cm": 3
+          }
+        ],
+        "answer": "不是"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "question": "這是正方形嗎？",
+        "kind": "正方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 3
+          },
+          {
+            "color": "purple",
+            "cm": 3
+          },
+          {
+            "color": "blue",
+            "cm": 3
+          },
+          {
+            "color": "yellow",
+            "cm": 3
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "2-2",
+        "question": "這是正方形嗎？",
+        "kind": "正方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 2
+          },
+          {
+            "color": "purple",
+            "cm": 2
+          },
+          {
+            "color": "blue",
+            "cm": 2
+          },
+          {
+            "color": "yellow",
+            "cm": 2
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "2-3",
+        "question": "這是正方形嗎？",
+        "kind": "正方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 2
+          },
+          {
+            "color": "purple",
+            "cm": 3
+          },
+          {
+            "color": "blue",
+            "cm": 2
+          },
+          {
+            "color": "yellow",
+            "cm": 3
+          }
+        ],
+        "answer": "不是"
+      },
+      {
+        "code": "2-4",
+        "question": "這是正方形嗎？",
+        "kind": "正方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 4
+          },
+          {
+            "color": "purple",
+            "cm": 3
+          },
+          {
+            "color": "blue",
+            "cm": 4
+          },
+          {
+            "color": "yellow",
+            "cm": 3
+          }
+        ],
+        "answer": "不是"
+      },
+      {
+        "code": "2-5",
+        "question": "這是正方形嗎？",
+        "kind": "正方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 3
+          },
+          {
+            "color": "purple",
+            "cm": 4
+          },
+          {
+            "color": "blue",
+            "cm": 3
+          },
+          {
+            "color": "yellow",
+            "cm": 4
+          }
+        ],
+        "answer": "不是"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 4
+          },
+          {
+            "color": "blue",
+            "cm": 4
+          },
+          {
+            "color": "yellow",
+            "cm": 4
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "3-2",
+        "question": "這是正三角形嗎？",
+        "kind": "正三角形",
+        "shape": "triangle",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 4
+          },
+          {
+            "color": "blue",
+            "cm": 4
+          },
+          {
+            "color": "yellow",
+            "cm": 3
+          }
+        ],
+        "answer": "不是"
+      },
+      {
+        "code": "3-3",
+        "question": "這是正方形嗎？",
+        "kind": "正方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 4
+          },
+          {
+            "color": "purple",
+            "cm": 4
+          },
+          {
+            "color": "blue",
+            "cm": 4
+          },
+          {
+            "color": "yellow",
+            "cm": 4
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "3-4",
+        "question": "這是長方形嗎？",
+        "kind": "長方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 4
+          },
+          {
+            "color": "purple",
+            "cm": 1
+          },
+          {
+            "color": "blue",
+            "cm": 4
+          },
+          {
+            "color": "yellow",
+            "cm": 1
+          }
+        ],
+        "answer": "是"
+      },
+      {
+        "code": "3-5",
+        "question": "這是長方形嗎？",
+        "kind": "長方形",
+        "shape": "rect",
+        "edges": [
+          {
+            "color": "red",
+            "cm": 2
+          },
+          {
+            "color": "purple",
+            "cm": 1
+          },
+          {
+            "color": "blue",
+            "cm": 2
+          },
+          {
+            "color": "yellow",
+            "cm": 1
+          }
+        ],
+        "answer": "是"
+      }
+    ]
+  ]
+}
