@@ -303,6 +303,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "9 的乘法",
+            "Games": [
+              {
+                "id": "MA2063",
+                "Name": "9 的乘法",
+                "Description": "圖像操作與乘法表填空",
+                "Img": "MA2063.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
