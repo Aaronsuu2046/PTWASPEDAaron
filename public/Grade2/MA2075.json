@@ -1,0 +1,222 @@
+{
+  "id": "MA2075",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "撥動時鐘，想一想會是幾時幾分"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "text": "媽媽要去喝下午茶，她在下午1時出發，1小時後到達，是下午 □ 時。",
+        "known": 1,
+        "hours": 1,
+        "direction": "forward",
+        "answer": 2
+      },
+      {
+        "code": "1-2",
+        "text": "媽媽要去喝下午茶，她在下午3時出發，1小時後到達，是下午 □ 時。",
+        "known": 3,
+        "hours": 1,
+        "direction": "forward",
+        "answer": 4
+      },
+      {
+        "code": "1-3",
+        "text": "媽媽要去喝下午茶，她在下午2時出發，2小時後到達，是下午 □ 時。",
+        "known": 2,
+        "hours": 2,
+        "direction": "forward",
+        "answer": 4
+      },
+      {
+        "code": "1-4",
+        "text": "媽媽要去喝下午茶，她在下午2時出發，1小時後到達，是下午 □ 時。",
+        "known": 2,
+        "hours": 1,
+        "direction": "forward",
+        "answer": 3
+      },
+      {
+        "code": "1-5",
+        "text": "媽媽要去喝下午茶，她在下午1時出發，2小時後到達，是下午 □ 時。",
+        "known": 1,
+        "hours": 2,
+        "direction": "forward",
+        "answer": 3
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "text": "小劇場上午9時開始播放動畫影片，2小時後播完，是上午 □ 時。",
+        "known": 9,
+        "hours": 2,
+        "direction": "forward",
+        "answer": 11
+      },
+      {
+        "code": "2-2",
+        "text": "小劇場上午7時開始播放動畫影片，2小時後播完，是上午 □ 時。",
+        "known": 7,
+        "hours": 2,
+        "direction": "forward",
+        "answer": 9
+      },
+      {
+        "code": "2-3",
+        "text": "小劇場上午10時開始播放動畫影片，1小時後播完，是上午 □ 時。",
+        "known": 10,
+        "hours": 1,
+        "direction": "forward",
+        "answer": 11
+      },
+      {
+        "code": "2-4",
+        "text": "小劇場上午8時開始播放動畫影片，2小時後播完，是上午 □ 時。",
+        "known": 8,
+        "hours": 2,
+        "direction": "forward",
+        "answer": 10
+      },
+      {
+        "code": "2-5",
+        "text": "小劇場上午7時開始播放動畫影片，1小時後播完，是上午 □ 時。",
+        "known": 7,
+        "hours": 1,
+        "direction": "forward",
+        "answer": 8
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "text": "姐姐上鋼琴課，每堂課要上2小時，結束時是下午4時，鋼琴課開始是下午 □ 時。",
+        "known": 4,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 2
+      },
+      {
+        "code": "3-2",
+        "text": "姐姐上鋼琴課，每堂課要上1小時，結束時是下午6時，鋼琴課開始是下午 □ 時。",
+        "known": 6,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 5
+      },
+      {
+        "code": "3-3",
+        "text": "姐姐上鋼琴課，每堂課要上2小時，結束時是下午5時，鋼琴課開始是下午 □ 時。",
+        "known": 5,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 3
+      },
+      {
+        "code": "3-4",
+        "text": "姐姐上鋼琴課，每堂課要上2小時，結束時是下午3時，鋼琴課開始是下午 □ 時。",
+        "known": 3,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 1
+      },
+      {
+        "code": "3-5",
+        "text": "姐姐上鋼琴課，每堂課要上1小時，結束時是下午5時，鋼琴課開始是下午 □ 時。",
+        "known": 5,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 4
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "text": "哥哥在公園慢跑花了1小時，結束時是上午7時，他在上午 □ 時開始慢跑。",
+        "known": 7,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 6
+      },
+      {
+        "code": "4-2",
+        "text": "哥哥在公園慢跑花了2小時，結束時是上午10時，他在上午 □ 時開始慢跑。",
+        "known": 10,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 8
+      },
+      {
+        "code": "4-3",
+        "text": "哥哥在公園慢跑花了2小時，結束時是上午9時，他在上午 □ 時開始慢跑。",
+        "known": 9,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 7
+      },
+      {
+        "code": "4-4",
+        "text": "哥哥在公園慢跑花了1小時，結束時是上午11時，他在上午 □ 時開始慢跑。",
+        "known": 11,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 10
+      },
+      {
+        "code": "4-5",
+        "text": "哥哥在公園慢跑花了1小時，結束時是上午10時，他在上午 □ 時開始慢跑。",
+        "known": 10,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 9
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "text": "弟弟組積木組了2小時，結束時是下午5時，他開始組積木是下午 □ 時。",
+        "known": 5,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 3
+      },
+      {
+        "code": "5-2",
+        "text": "弟弟組積木組了2小時，結束時是下午4時，他開始組積木是下午 □ 時。",
+        "known": 4,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 2
+      },
+      {
+        "code": "5-3",
+        "text": "弟弟組積木組了2小時，結束時是下午3時，他開始組積木是下午 □ 時。",
+        "known": 3,
+        "hours": 2,
+        "direction": "backward",
+        "answer": 1
+      },
+      {
+        "code": "5-4",
+        "text": "弟弟組積木組了1小時，結束時是下午5時，他開始組積木是下午 □ 時。",
+        "known": 5,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 4
+      },
+      {
+        "code": "5-5",
+        "text": "弟弟組積木組了1小時，結束時是下午6時，他開始組積木是下午 □ 時。",
+        "known": 6,
+        "hours": 1,
+        "direction": "backward",
+        "answer": 5
+      }
+    ]
+  ]
+}
