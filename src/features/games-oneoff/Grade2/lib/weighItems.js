@@ -1,4 +1,4 @@
-// 秤重用的物品（MA2085、MA2086）
+// 秤重用的物品（MA2085、MA2086、MA2087）
 // 圖由 WeighItem.vue 以 SVG 繪製：原點在物品底部中央，往上是負 y
 // w、h 是原尺寸的寬高（SVG 單位），放到秤盤上時依空間等比縮小
 export const WEIGH_ITEMS = {
@@ -13,6 +13,21 @@ export const WEIGH_ITEMS = {
   carton_soymilk: { name: "一盒豆漿", short: "豆漿", w: 80, h: 134 },
   bottle_tall: { name: "高高的瓶子", short: "高瓶子", w: 46, h: 168 },
   bottle_fat: { name: "胖胖的瓶子", short: "胖瓶子", w: 104, h: 110 },
+  // MA2087
+  fruit_orange_bag: { name: "一袋柳丁", short: "柳丁", w: 112, h: 120 },
+  pen: { name: "原子筆", short: "原子筆", w: 150, h: 22 },
+  pencil: { name: "鉛筆", short: "鉛筆", w: 150, h: 22 },
+  lollipop_L: { name: "大棒棒糖", short: "大棒棒糖", w: 84, h: 150 },
+  lollipop_M: { name: "中棒棒糖", short: "中棒棒糖", w: 64, h: 124 },
+  lollipop_S: { name: "小棒棒糖", short: "小棒棒糖", w: 46, h: 100 },
+  food_chocolatecake: {
+    name: "巧克力蛋糕",
+    short: "巧克力蛋糕",
+    w: 120,
+    h: 86,
+  },
+  food_orangecake: { name: "柳橙蛋糕", short: "柳橙蛋糕", w: 120, h: 86 },
+  food_strawberrycake: { name: "草莓蛋糕", short: "草莓蛋糕", w: 120, h: 96 },
   // MA2086
   red_bean: { name: "一顆紅豆", short: "紅豆", w: 34, h: 26 },
   stapler: { name: "一個釘書機", short: "釘書機", w: 140, h: 62 },

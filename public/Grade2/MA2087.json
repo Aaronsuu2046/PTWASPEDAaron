@@ -1,0 +1,70 @@
+{
+  "id": "MA2087",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "秤一秤，比較看看三個物品的重量"
+  },
+  "GameConfig": {
+    "Hint": "比較輕的那一端，會比較高；比較重的那一端，會比較低。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "items": [
+          "fruit_jujube_green",
+          "fruit_watermelon_bag",
+          "fruit_orange_bag"
+        ],
+        "order": [
+          "fruit_jujube_green",
+          "fruit_orange_bag",
+          "fruit_watermelon_bag"
+        ],
+        "middle": "fruit_orange_bag"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "items": ["bottle_fat", "bottle_green", "bottle_juice"],
+        "order": ["bottle_juice", "bottle_fat", "bottle_green"],
+        "middle": "bottle_fat"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "items": ["pen", "pencil", "rainbow_pen"],
+        "order": ["pen", "pencil", "rainbow_pen"],
+        "middle": "pencil"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "items": ["lollipop_L", "lollipop_M", "lollipop_S"],
+        "order": ["lollipop_S", "lollipop_L", "lollipop_M"],
+        "middle": "lollipop_L"
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "items": [
+          "food_chocolatecake",
+          "food_orangecake",
+          "food_strawberrycake"
+        ],
+        "order": [
+          "food_orangecake",
+          "food_strawberrycake",
+          "food_chocolatecake"
+        ],
+        "middle": "food_strawberrycake"
+      }
+    ]
+  ]
+}
