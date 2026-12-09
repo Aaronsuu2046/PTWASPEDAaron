@@ -291,6 +291,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "6 的乘法",
+            "Games": [
+              {
+                "id": "MA2062",
+                "Name": "6 的乘法",
+                "Description": "圖像操作與乘法表填空",
+                "Img": "MA2062.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
