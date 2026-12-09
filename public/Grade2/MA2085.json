@@ -1,0 +1,174 @@
+{
+  "id": "MA2085",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "拖動物品到秤子上，比比重量。"
+  },
+  "GameConfig": {
+    "Hint": "比較重的那一端會比較低。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "ask": "heavy",
+        "items": [
+          {
+            "id": "fruit_watermelon_bag",
+            "weight": 3
+          },
+          {
+            "id": "fruit_jujube_green",
+            "weight": 1
+          }
+        ],
+        "answer": "fruit_watermelon_bag"
+      },
+      {
+        "code": "1-2",
+        "ask": "light",
+        "items": [
+          {
+            "id": "fruit_watermelon_bag",
+            "weight": 3
+          },
+          {
+            "id": "fruit_jujube_green",
+            "weight": 1
+          }
+        ],
+        "answer": "fruit_jujube_green"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "ask": "heavy",
+        "items": [
+          {
+            "id": "bag_yellow_trolley",
+            "weight": 3
+          },
+          {
+            "id": "bag_pink",
+            "weight": 1
+          }
+        ],
+        "answer": "bag_yellow_trolley"
+      },
+      {
+        "code": "2-2",
+        "ask": "light",
+        "items": [
+          {
+            "id": "bag_yellow_trolley",
+            "weight": 3
+          },
+          {
+            "id": "bag_pink",
+            "weight": 1
+          }
+        ],
+        "answer": "bag_pink"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "ask": "heavy",
+        "items": [
+          {
+            "id": "bottle_green",
+            "weight": 3
+          },
+          {
+            "id": "bottle_blue",
+            "weight": 1
+          }
+        ],
+        "answer": "bottle_green"
+      },
+      {
+        "code": "3-2",
+        "ask": "light",
+        "items": [
+          {
+            "id": "bottle_green",
+            "weight": 3
+          },
+          {
+            "id": "bottle_blue",
+            "weight": 1
+          }
+        ],
+        "answer": "bottle_blue"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "ask": "heavy",
+        "items": [
+          {
+            "id": "bottle_juice",
+            "weight": 3
+          },
+          {
+            "id": "carton_soymilk",
+            "weight": 1
+          }
+        ],
+        "answer": "bottle_juice"
+      },
+      {
+        "code": "4-2",
+        "ask": "light",
+        "items": [
+          {
+            "id": "bottle_juice",
+            "weight": 3
+          },
+          {
+            "id": "carton_soymilk",
+            "weight": 1
+          }
+        ],
+        "answer": "carton_soymilk"
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "ask": "heavy",
+        "items": [
+          {
+            "id": "bottle_tall",
+            "weight": 3
+          },
+          {
+            "id": "bottle_fat",
+            "weight": 1
+          }
+        ],
+        "answer": "bottle_tall"
+      },
+      {
+        "code": "5-2",
+        "ask": "light",
+        "items": [
+          {
+            "id": "bottle_tall",
+            "weight": 3
+          },
+          {
+            "id": "bottle_fat",
+            "weight": 1
+          }
+        ],
+        "answer": "bottle_fat"
+      }
+    ]
+  ]
+}
