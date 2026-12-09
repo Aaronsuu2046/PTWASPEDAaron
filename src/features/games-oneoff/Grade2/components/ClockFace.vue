@@ -149,7 +149,8 @@ export default {
     hour: { type: Number, default: 12 },
     minute: { type: Number, default: 0 },
     showHands: { type: Boolean, default: true },
-    // 分針軌跡：{ from, to }（分鐘，順時針從 from 走到 to）
+    // 分針軌跡：{ from, to }（分鐘，順時針從 from 走到 to）；
+    // 選填 span：實際走的分鐘數（負數＝逆時針，60 以上＝整圈）
     trail: { type: Object, default: null },
     // 外圈 0～59 分鐘數字
     minuteRing: { type: Boolean, default: false },
@@ -173,34 +174,52 @@ export default {
     hourAngleMinutes() {
       return ((this.hour % 12) + this.minute / 60) * 5;
     },
-    trailSpan() {
+    // 走過的分鐘數（正＝順時針、負＝逆時針，可以超過一圈）；
+    // 沒給 trail.span 時，照舊用 from→to 順時針計算
+    trailSigned() {
       if (!this.trail) return 0;
+      if (typeof this.trail.span === "number") return this.trail.span;
       return (((this.trail.to - this.trail.from) % 60) + 60) % 60;
+    },
+    trailSpan() {
+      return Math.abs(this.trailSigned);
+    },
+    trailDir() {
+      return this.trailSigned < 0 ? -1 : 1;
     },
     passed() {
       const set = new Set();
-      for (let k = 1; k <= this.trailSpan; k += 1)
-        set.add((this.trail.from + k) % 60);
+      const steps = Math.min(this.trailSpan, 60);
+      for (let k = 1; k <= steps; k += 1)
+        set.add((((this.trail.from + this.trailDir * k) % 60) + 60) % 60);
       return set;
     },
     trailPath() {
       if (!this.trailSpan) return "";
       const r = this.R * 0.74;
+      // 走滿一圈以上：畫整圈
+      if (this.trailSpan >= 60) {
+        const top = this.polar(0, r);
+        const bottom = this.polar(30, r);
+        return `M${top.x} ${top.y} A${r} ${r} 0 1 1 ${bottom.x} ${bottom.y} A${r} ${r} 0 1 1 ${top.x} ${top.y}`;
+      }
       const a = this.polar(this.trail.from, r);
       const b = this.polar(this.trail.to, r);
       const large = this.trailSpan > 30 ? 1 : 0;
-      return `M${a.x} ${a.y} A${r} ${r} 0 ${large} 1 ${b.x} ${b.y}`;
+      const sweep = this.trailDir > 0 ? 1 : 0;
+      return `M${a.x} ${a.y} A${r} ${r} 0 ${large} ${sweep} ${b.x} ${b.y}`;
     },
-    // 軌跡終點的箭頭（沿順時針方向）
+    // 軌跡終點的箭頭（沿走的方向）
     trailHead() {
       if (!this.trailSpan) return "";
       const r = this.R * 0.74;
-      const tip = this.polar(this.trail.to + 0.9, r);
+      const dir = this.trailDir;
+      const tip = this.polar(this.trail.to + dir * 0.9, r);
       const angle = ((this.trail.to * 6 - 90) * Math.PI) / 180;
       const size = this.R * 0.09;
       const back = {
-        x: tip.x + Math.sin(angle) * size,
-        y: tip.y - Math.cos(angle) * size,
+        x: tip.x + dir * Math.sin(angle) * size,
+        y: tip.y - dir * Math.cos(angle) * size,
       };
       const nx = Math.cos(angle) * size * 0.7;
       const ny = Math.sin(angle) * size * 0.7;

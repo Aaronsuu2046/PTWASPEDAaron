@@ -380,6 +380,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "撥鐘",
+            "Games": [
+              {
+                "id": "MA2073",
+                "Name": "撥鐘",
+                "Description": "依數字鐘設定時刻",
+                "Img": "MA2073.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
