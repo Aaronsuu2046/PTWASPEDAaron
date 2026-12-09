@@ -315,6 +315,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "7 的乘法",
+            "Games": [
+              {
+                "id": "MA2064",
+                "Name": "7 的乘法",
+                "Description": "圖像操作與乘法表填空",
+                "Img": "MA2064.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
