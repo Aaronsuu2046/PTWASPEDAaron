@@ -368,6 +368,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "鐘面數字填一填",
+            "Games": [
+              {
+                "id": "MA2072",
+                "Name": "鐘面數字填一填",
+                "Description": "拖拉配對分鐘刻度",
+                "Img": "MA2072.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
