@@ -1,0 +1,47 @@
+{
+  "id": "MA2081",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "倒倒看，哪一杯裝的飲料比較多？"
+  },
+  "GameConfig": {
+    "Hint": "相同的液體容量裝到不同容器並不會改變。",
+    "Volume": 4200
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "drink": "yogurt",
+        "cups": ["short-wide", "tall-straight"],
+        "answer": "一樣多"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "drink": "yogurt",
+        "cups": ["goblet-narrow", "goblet-wide"],
+        "answer": "一樣多"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "drink": "juice",
+        "cups": ["goblet-narrow", "tall-straight"],
+        "answer": "一樣多"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "drink": "juice",
+        "cups": ["short-wide", "goblet-wide"],
+        "answer": "一樣多"
+      }
+    ]
+  ]
+}
