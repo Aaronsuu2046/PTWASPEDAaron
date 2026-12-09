@@ -608,6 +608,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "估算小精靈",
+            "Games": [
+              {
+                "id": "MA2123",
+                "Name": "估算小精靈",
+                "Description": "迷宮選答估算",
+                "Img": "MA2123.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
