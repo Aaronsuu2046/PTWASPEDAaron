@@ -276,6 +276,23 @@
             ]
           }
         ]
+      },
+      {
+        "Title": "6 - 3、6、9、7的乘法",
+        "Section": [
+          {
+            "Title": "3 的乘法",
+            "Games": [
+              {
+                "id": "MA2061",
+                "Name": "3 的乘法",
+                "Description": "圖像操作與乘法表填空",
+                "Img": "MA2061.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
       }
     ]
   },

@@ -102,7 +102,7 @@ import CountGroup from "../components/CountGroup.vue";
 const PER_ROW = 5;
 const MAX_LENGTH = 2;
 
-// 2、5、4、8 的乘法表共用版型（MA2052～MA2055）
+// 乘法表共用版型（MA2052～MA2055、MA2061～MA2064）
 // GameConfig { Icon（CountGroup 的 kind）, Hint }；題目 { code, rows: [{ a, b, p, blank }] }
 // 左邊份數用密碼鎖 1～9 調整（預設 1），即時畫出同樣份數的圖組，每列最多 5 組；
 // 送出只檢查右邊空格（各格分別判定，答錯標出錯格），左邊不列入判定
