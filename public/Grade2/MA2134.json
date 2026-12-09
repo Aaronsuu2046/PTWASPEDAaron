@@ -1,0 +1,249 @@
+{
+  "id": "MA2134",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "按照題目，將對應的物品放到指定的區域"
+  },
+  "GameConfig": {
+    "Supply": 6
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "text": "池塘的內部有3隻鴨子",
+        "kind": "duck",
+        "count": 3,
+        "area": "inside",
+        "scene": "pond",
+        "kinds": ["duck", "turtle", "stone"]
+      },
+      {
+        "code": "1-2",
+        "text": "池塘的周界有2顆石頭",
+        "kind": "stone",
+        "count": 2,
+        "area": "perimeter",
+        "scene": "pond",
+        "kinds": ["duck", "turtle", "stone"]
+      },
+      {
+        "code": "1-3",
+        "text": "池塘的外部有4隻烏龜",
+        "kind": "turtle",
+        "count": 4,
+        "area": "outside",
+        "scene": "pond",
+        "kinds": ["duck", "turtle", "stone"]
+      },
+      {
+        "code": "1-4",
+        "text": "池塘的內部有4顆石頭",
+        "kind": "stone",
+        "count": 4,
+        "area": "inside",
+        "scene": "pond",
+        "kinds": ["duck", "turtle", "stone"]
+      },
+      {
+        "code": "1-5",
+        "text": "池塘的周界有3隻烏龜",
+        "kind": "turtle",
+        "count": 3,
+        "area": "perimeter",
+        "scene": "pond",
+        "kinds": ["duck", "turtle", "stone"]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "text": "紅色繩子的內部有3顆彈珠",
+        "kind": "marble",
+        "count": 3,
+        "area": "inside",
+        "scene": "rope",
+        "kinds": ["marble", "stone", "candy"]
+      },
+      {
+        "code": "2-2",
+        "text": "紅色繩子的周界有2顆石頭",
+        "kind": "stone",
+        "count": 2,
+        "area": "perimeter",
+        "scene": "rope",
+        "kinds": ["marble", "stone", "candy"]
+      },
+      {
+        "code": "2-3",
+        "text": "紅色繩子的外部有4顆糖果",
+        "kind": "candy",
+        "count": 4,
+        "area": "outside",
+        "scene": "rope",
+        "kinds": ["marble", "stone", "candy"]
+      },
+      {
+        "code": "2-4",
+        "text": "紅色繩子的周界有4顆彈珠",
+        "kind": "marble",
+        "count": 4,
+        "area": "perimeter",
+        "scene": "rope",
+        "kinds": ["marble", "stone", "candy"]
+      },
+      {
+        "code": "2-5",
+        "text": "紅色繩子的周界有1顆糖果",
+        "kind": "candy",
+        "count": 1,
+        "area": "perimeter",
+        "scene": "rope",
+        "kinds": ["marble", "stone", "candy"]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "text": "野餐墊的內部有2包餅乾",
+        "kind": "cookie",
+        "count": 2,
+        "area": "inside",
+        "scene": "mat",
+        "kinds": ["cookie", "hat", "basket", "juice"]
+      },
+      {
+        "code": "3-2",
+        "text": "野餐墊的外部有2頂帽子",
+        "kind": "hat",
+        "count": 2,
+        "area": "outside",
+        "scene": "mat",
+        "kinds": ["cookie", "hat", "basket", "juice"]
+      },
+      {
+        "code": "3-3",
+        "text": "野餐墊的周界有1個野餐籃",
+        "kind": "basket",
+        "count": 1,
+        "area": "perimeter",
+        "scene": "mat",
+        "kinds": ["cookie", "hat", "basket", "juice"]
+      },
+      {
+        "code": "3-4",
+        "text": "野餐墊的內部有2瓶蘋果汁",
+        "kind": "juice",
+        "count": 2,
+        "area": "inside",
+        "scene": "mat",
+        "kinds": ["cookie", "hat", "basket", "juice"]
+      },
+      {
+        "code": "3-5",
+        "text": "野餐墊的周界有1頂帽子",
+        "kind": "hat",
+        "count": 1,
+        "area": "perimeter",
+        "scene": "mat",
+        "kinds": ["cookie", "hat", "basket", "juice"]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "text": "圖形的內部有2個仙人掌",
+        "kind": "cactus",
+        "count": 2,
+        "area": "inside",
+        "scene": "earth",
+        "kinds": ["cactus", "camel", "stone", "flower"]
+      },
+      {
+        "code": "4-2",
+        "text": "圖形的外部有1隻駱駝",
+        "kind": "camel",
+        "count": 1,
+        "area": "outside",
+        "scene": "earth",
+        "kinds": ["cactus", "camel", "stone", "flower"]
+      },
+      {
+        "code": "4-3",
+        "text": "圖形的周界有2個仙人掌",
+        "kind": "cactus",
+        "count": 2,
+        "area": "perimeter",
+        "scene": "earth",
+        "kinds": ["cactus", "camel", "stone", "flower"]
+      },
+      {
+        "code": "4-4",
+        "text": "圖形的周界有3顆石頭",
+        "kind": "stone",
+        "count": 3,
+        "area": "perimeter",
+        "scene": "earth",
+        "kinds": ["cactus", "camel", "stone", "flower"]
+      },
+      {
+        "code": "4-5",
+        "text": "圖形的周界有5朵花",
+        "kind": "flower",
+        "count": 5,
+        "area": "perimeter",
+        "scene": "earth",
+        "kinds": ["cactus", "camel", "stone", "flower"]
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "text": "圖形的內部有5顆石頭",
+        "kind": "stone",
+        "count": 5,
+        "area": "inside",
+        "scene": "purple",
+        "kinds": ["stone", "flower", "marble"]
+      },
+      {
+        "code": "5-2",
+        "text": "圖形的外部有2朵花",
+        "kind": "flower",
+        "count": 2,
+        "area": "outside",
+        "scene": "purple",
+        "kinds": ["stone", "flower", "marble"]
+      },
+      {
+        "code": "5-3",
+        "text": "圖形的外部有3顆彈珠",
+        "kind": "marble",
+        "count": 3,
+        "area": "outside",
+        "scene": "purple",
+        "kinds": ["stone", "flower", "marble"]
+      },
+      {
+        "code": "5-4",
+        "text": "圖形的周界有4朵花",
+        "kind": "flower",
+        "count": 4,
+        "area": "perimeter",
+        "scene": "purple",
+        "kinds": ["stone", "flower", "marble"]
+      },
+      {
+        "code": "5-5",
+        "text": "圖形的周界有3顆石頭",
+        "kind": "stone",
+        "count": 3,
+        "area": "perimeter",
+        "scene": "purple",
+        "kinds": ["stone", "flower", "marble"]
+      }
+    ]
+  ]
+}
