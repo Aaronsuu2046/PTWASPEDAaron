@@ -327,6 +327,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "3、6、9、7 乘法大挑戰",
+            "Games": [
+              {
+                "id": "MA2065",
+                "Name": "3、6、9、7 乘法大挑戰",
+                "Description": "迷宮選答",
+                "Img": "MA2065.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
