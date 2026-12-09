@@ -94,6 +94,15 @@ export const VESSELS = {
       [200, 42],
     ],
   },
+  // 相同容量的小杯（MA2084：用倒滿幾杯比容量）
+  "small-cup": {
+    name: "小杯",
+    base: 0,
+    profile: [
+      [0, 18],
+      [50, 20],
+    ],
+  },
   // 細長高腳杯（香檳杯）
   "goblet-narrow": {
     name: "細長高腳杯",
