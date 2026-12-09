@@ -87,6 +87,102 @@
         <rect :x="p.x - 10" :y="p.y + 3" width="20" height="7" fill="#42a5f5" />
       </g>
     </template>
+
+    <!-- 1 串 3 顆丸子：竹籤直立，丸子上下排開 -->
+    <template v-else-if="kind === 'meatballs'">
+      <rect x="47" y="4" width="6" height="94" rx="3" fill="#d7a86e" />
+      <g v-for="cy in [22, 50, 78]" :key="cy">
+        <circle
+          cx="50"
+          :cy="cy"
+          r="14"
+          fill="#a1592a"
+          stroke="#5d2f12"
+          stroke-width="2"
+        />
+        <circle :cx="45" :cy="cy - 5" r="4" fill="#d9925b" />
+      </g>
+    </template>
+
+    <!-- 1 盒 6 顆章魚燒：船形紙盒，兩排各 3 顆 -->
+    <template v-else-if="kind === 'takoyaki'">
+      <path
+        d="M4 30 L96 30 L86 92 L14 92 Z"
+        fill="#ffe0b2"
+        stroke="#bf8040"
+        stroke-width="2.5"
+        stroke-linejoin="round"
+      />
+      <g v-for="(p, i) in takoyakiSpots" :key="i">
+        <circle
+          :cx="p.x"
+          :cy="p.y"
+          r="12.5"
+          fill="#d9963f"
+          stroke="#7a4a14"
+          stroke-width="1.5"
+        />
+        <path
+          :d="`M${p.x - 11} ${p.y - 2} Q${p.x} ${p.y - 16} ${p.x + 11} ${p.y - 2} Q${p.x} ${p.y - 7} ${p.x - 11} ${p.y - 2} Z`"
+          fill="#5d3317"
+        />
+        <path
+          :d="`M${p.x - 7} ${p.y - 7} l3 3 l3 -3 l3 3 l3 -3`"
+          stroke="#ffffff"
+          stroke-width="1.6"
+          fill="none"
+          stroke-linecap="round"
+        />
+      </g>
+    </template>
+
+    <!-- 1 片 9 塊巧克力：3 × 3 方格 -->
+    <template v-else-if="kind === 'chocolates'">
+      <rect x="3" y="3" width="94" height="94" rx="6" fill="#4e2a1e" />
+      <g v-for="(p, i) in chocolateSpots" :key="i">
+        <rect
+          :x="p.x"
+          :y="p.y"
+          width="26"
+          height="26"
+          rx="3"
+          fill="#7b4a35"
+          stroke="#2e170f"
+          stroke-width="1.5"
+        />
+        <rect
+          :x="p.x + 4"
+          :y="p.y + 4"
+          width="18"
+          height="18"
+          rx="2"
+          fill="#9c6449"
+        />
+      </g>
+    </template>
+
+    <!-- 1 盤 7 顆橘子：上排 4 顆、下排 3 顆 -->
+    <template v-else-if="kind === 'tangerines'">
+      <g v-for="(p, i) in tangerineSpots" :key="i">
+        <circle
+          :cx="p.x"
+          :cy="p.y"
+          r="11.5"
+          fill="#fb8c00"
+          stroke="#c25e00"
+          stroke-width="1.5"
+        />
+        <ellipse
+          :cx="p.x + 3"
+          :cy="p.y - 12"
+          rx="4.5"
+          ry="2.2"
+          fill="#43a047"
+          :transform="`rotate(-25 ${p.x + 3} ${p.y - 12})`"
+        />
+        <circle :cx="p.x - 4" :cy="p.y - 3" r="3" fill="#ffcc80" />
+      </g>
+    </template>
   </svg>
 </template>
 
@@ -96,6 +192,10 @@ const LABELS = {
   flower: "1 朵花有 5 片花瓣",
   clover: "1 株有 4 片葉子",
   milk: "8 盒牛奶",
+  meatballs: "1 串有 3 顆丸子",
+  takoyaki: "1 盒有 6 顆章魚燒",
+  chocolates: "1 片有 9 塊巧克力",
+  tangerines: "1 盤有 7 顆橘子",
 };
 
 export default {
@@ -110,6 +210,19 @@ export default {
     milkSpots() {
       const xs = [14, 38, 62, 86];
       return [28, 72].flatMap((y) => xs.map((x) => ({ x, y })));
+    },
+    takoyakiSpots() {
+      const xs = [24, 50, 76];
+      return [48, 76].flatMap((y) => xs.map((x) => ({ x, y })));
+    },
+    chocolateSpots() {
+      const xs = [9, 37, 65];
+      return xs.flatMap((y) => xs.map((x) => ({ x, y })));
+    },
+    tangerineSpots() {
+      const top = [14, 38, 62, 86].map((x) => ({ x, y: 36 }));
+      const bottom = [26, 50, 74].map((x) => ({ x, y: 72 }));
+      return [...top, ...bottom];
     },
   },
 };
