@@ -1,0 +1,94 @@
+{
+  "id": "MA2133",
+  "GameType": "SelfDefine",
+  "TotalLevel": 1,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "打擊有周界的地鼠"
+  },
+  "GameConfig": {
+    "Hint": "沒有缺口的圖形，就有周界。",
+    "PassScore": 5
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "items": [
+          {
+            "shape": "rect",
+            "closed": true
+          },
+          {
+            "shape": "rect",
+            "closed": false
+          },
+          {
+            "shape": "square",
+            "closed": true
+          },
+          {
+            "shape": "square",
+            "closed": false
+          },
+          {
+            "shape": "triangle",
+            "closed": true
+          },
+          {
+            "shape": "triangle",
+            "closed": false
+          },
+          {
+            "shape": "circle",
+            "closed": true
+          },
+          {
+            "shape": "circle",
+            "closed": false
+          },
+          {
+            "shape": "oval",
+            "closed": true
+          },
+          {
+            "shape": "oval",
+            "closed": false
+          },
+          {
+            "shape": "star",
+            "closed": true
+          },
+          {
+            "shape": "star",
+            "closed": false
+          },
+          {
+            "shape": "heart",
+            "closed": true
+          },
+          {
+            "shape": "heart",
+            "closed": false
+          },
+          {
+            "shape": "blob",
+            "closed": true
+          },
+          {
+            "shape": "blob",
+            "closed": false
+          },
+          {
+            "shape": "pentagon",
+            "closed": true
+          },
+          {
+            "shape": "pentagon",
+            "closed": false
+          }
+        ]
+      }
+    ]
+  ]
+}
