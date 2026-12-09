@@ -637,6 +637,30 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "圖形驗證所",
+            "Games": [
+              {
+                "id": "MA2132",
+                "Name": "圖形驗證所",
+                "Description": "旋轉尺量邊長判斷圖形",
+                "Img": "MA2132.png",
+                "status": "ready"
+              }
+            ]
+          },
+          {
+            "Title": "哪些圖形有周界？",
+            "Games": [
+              {
+                "id": "MA2133",
+                "Name": "哪些圖形有周界？",
+                "Description": "打地鼠找出有周界的圖形",
+                "Img": "MA2133.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
