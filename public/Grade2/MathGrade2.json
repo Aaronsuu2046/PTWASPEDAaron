@@ -353,6 +353,23 @@
             ]
           }
         ]
+      },
+      {
+        "Title": "7 - 幾時幾分",
+        "Section": [
+          {
+            "Title": "認識鐘面",
+            "Games": [
+              {
+                "id": "MA2071",
+                "Name": "認識鐘面",
+                "Description": "二選一輸送帶",
+                "Img": "MA2071.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
       }
     ]
   },

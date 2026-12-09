@@ -1,0 +1,238 @@
+{
+  "id": "MA2071",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "看鐘面回答問題。"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "text": "短針又叫做？",
+        "start": null,
+        "end": null,
+        "options": ["時針", "分針"],
+        "answer": "時針",
+        "shuffle": false
+      },
+      {
+        "code": "1-2",
+        "text": "長針又叫做？",
+        "start": null,
+        "end": null,
+        "options": ["時針", "分針"],
+        "answer": "分針",
+        "shuffle": false
+      },
+      {
+        "code": "1-3",
+        "text": "時針又叫做？",
+        "start": null,
+        "end": null,
+        "options": ["短針", "長針"],
+        "answer": "短針",
+        "shuffle": false
+      },
+      {
+        "code": "1-4",
+        "text": "分針又叫做？",
+        "start": null,
+        "end": null,
+        "options": ["短針", "長針"],
+        "answer": "長針",
+        "shuffle": false
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "text": "這是幾點鐘？",
+        "start": [5, 0],
+        "end": null,
+        "options": ["4點鐘", "5點鐘"],
+        "answer": "5點鐘",
+        "shuffle": true
+      },
+      {
+        "code": "2-2",
+        "text": "這是幾點鐘？",
+        "start": [8, 0],
+        "end": null,
+        "options": ["9點鐘", "8點鐘"],
+        "answer": "8點鐘",
+        "shuffle": true
+      },
+      {
+        "code": "2-3",
+        "text": "這是幾點鐘？",
+        "start": [2, 0],
+        "end": null,
+        "options": ["3點鐘", "2點鐘"],
+        "answer": "2點鐘",
+        "shuffle": true
+      },
+      {
+        "code": "2-4",
+        "text": "這是幾點鐘？",
+        "start": [12, 0],
+        "end": null,
+        "options": ["1點鐘", "12點鐘"],
+        "answer": "12點鐘",
+        "shuffle": true
+      },
+      {
+        "code": "2-5",
+        "text": "這是幾點鐘？",
+        "start": [11, 0],
+        "end": null,
+        "options": ["12點鐘", "11點鐘"],
+        "answer": "11點鐘",
+        "shuffle": true
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "text": "現在是9點鐘，分針走了1小格，表示經過幾分鐘？",
+        "start": [9, 0],
+        "end": [9, 1],
+        "options": ["5分鐘", "1分鐘"],
+        "answer": "1分鐘",
+        "shuffle": true
+      },
+      {
+        "code": "3-2",
+        "text": "現在是2點20分，分針走了1小格，表示經過幾分鐘？",
+        "start": [2, 20],
+        "end": [2, 21],
+        "options": ["5分鐘", "1分鐘"],
+        "answer": "1分鐘",
+        "shuffle": true
+      },
+      {
+        "code": "3-3",
+        "text": "現在是7點鐘，分針走了5小格，表示經過幾分鐘？",
+        "start": [7, 0],
+        "end": [7, 5],
+        "options": ["1分鐘", "5分鐘"],
+        "answer": "5分鐘",
+        "shuffle": true
+      },
+      {
+        "code": "3-4",
+        "text": "現在是11點5分，分針走了1大格，表示經過幾分鐘？",
+        "start": [11, 5],
+        "end": [11, 10],
+        "options": ["1分鐘", "5分鐘"],
+        "answer": "5分鐘",
+        "shuffle": true
+      },
+      {
+        "code": "3-5",
+        "text": "現在是1點鐘，分針走了1大格，表示經過幾分鐘？",
+        "start": [1, 0],
+        "end": [1, 5],
+        "options": ["1分鐘", "5分鐘"],
+        "answer": "5分鐘",
+        "shuffle": true
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "text": "現在是5點33分，分針走了2小格，是幾點幾分？",
+        "start": [5, 33],
+        "end": [5, 35],
+        "options": ["5點7分", "5點35分"],
+        "answer": "5點35分",
+        "shuffle": true
+      },
+      {
+        "code": "4-2",
+        "text": "現在是10點43分，分針走了2小格，是幾點幾分？",
+        "start": [10, 43],
+        "end": [10, 45],
+        "options": ["11點45分", "10點45分"],
+        "answer": "10點45分",
+        "shuffle": true
+      },
+      {
+        "code": "4-3",
+        "text": "現在是9點鐘，分針走了1小格，是幾點幾分？",
+        "start": [9, 0],
+        "end": [9, 1],
+        "options": ["9點10分", "9點1分"],
+        "answer": "9點1分",
+        "shuffle": true
+      },
+      {
+        "code": "4-4",
+        "text": "現在是2點20分，分針走了1小格，是幾點幾分？",
+        "start": [2, 20],
+        "end": [2, 21],
+        "options": ["2點25分", "2點21分"],
+        "answer": "2點21分",
+        "shuffle": true
+      },
+      {
+        "code": "4-5",
+        "text": "現在是7點鐘，分針走了1小格，是幾點幾分？",
+        "start": [7, 0],
+        "end": [7, 1],
+        "options": ["7點5分", "7點1分"],
+        "answer": "7點1分",
+        "shuffle": true
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "text": "現在是3點鐘，分針走了5小格，是幾點幾分？",
+        "start": [3, 0],
+        "end": [3, 5],
+        "options": ["3點1分", "3點5分"],
+        "answer": "3點5分",
+        "shuffle": true
+      },
+      {
+        "code": "5-2",
+        "text": "現在是2點25分，分針走了5小格，是幾點幾分？",
+        "start": [2, 25],
+        "end": [2, 30],
+        "options": ["2點6分", "2點30分"],
+        "answer": "2點30分",
+        "shuffle": true
+      },
+      {
+        "code": "5-3",
+        "text": "現在是12點鐘，分針走了1大格，是幾點幾分？",
+        "start": [12, 0],
+        "end": [12, 5],
+        "options": ["1點鐘", "12點5分"],
+        "answer": "12點5分",
+        "shuffle": true
+      },
+      {
+        "code": "5-4",
+        "text": "現在是7點35分，分針走了1大格，是幾點幾分？",
+        "start": [7, 35],
+        "end": [7, 40],
+        "options": ["8點35分", "7點40分"],
+        "answer": "7點40分",
+        "shuffle": true
+      },
+      {
+        "code": "5-5",
+        "text": "現在是1點10分，分針走了1大格，是幾點幾分？",
+        "start": [1, 10],
+        "end": [1, 15],
+        "options": ["1點11分", "1點15分"],
+        "answer": "1點15分",
+        "shuffle": true
+      }
+    ]
+  ]
+}
