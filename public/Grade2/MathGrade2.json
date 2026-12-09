@@ -339,6 +339,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "乘法小精靈出動！",
+            "Games": [
+              {
+                "id": "MA2066",
+                "Name": "乘法小精靈出動！",
+                "Description": "迷宮選答",
+                "Img": "MA2066.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
