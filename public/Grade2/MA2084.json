@@ -1,0 +1,114 @@
+{
+  "id": "MA2084",
+  "GameType": "SelfDefine",
+  "TotalLevel": 2,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "倒進相同的杯子裡，比比看哪一個裝的水比較多？"
+  },
+  "GameConfig": {
+    "Hint": "不同大小的瓶子 → 倒入相同的小杯子 → 用「倒滿的小杯數量」比較容量。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "sources": [
+          {
+            "label": "甲",
+            "shape": "blue-cup",
+            "tint": "#1e88e5"
+          },
+          {
+            "label": "乙",
+            "shape": "pink-cup",
+            "tint": "#ec407a"
+          }
+        ],
+        "counts": [2, 3],
+        "answer": "乙杯"
+      },
+      {
+        "code": "1-2",
+        "sources": [
+          {
+            "label": "甲",
+            "shape": "blue-cup",
+            "tint": "#1e88e5"
+          },
+          {
+            "label": "乙",
+            "shape": "pink-cup",
+            "tint": "#ec407a"
+          }
+        ],
+        "counts": [4, 2],
+        "answer": "甲杯"
+      },
+      {
+        "code": "1-3",
+        "sources": [
+          {
+            "label": "甲",
+            "shape": "blue-cup",
+            "tint": "#1e88e5"
+          },
+          {
+            "label": "乙",
+            "shape": "pink-cup",
+            "tint": "#ec407a"
+          }
+        ],
+        "counts": [3, 3],
+        "answer": "一樣多"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "sources": [
+          {
+            "label": "甲",
+            "shape": "goblet-wide"
+          },
+          {
+            "label": "乙",
+            "shape": "tall-straight"
+          }
+        ],
+        "counts": [3, 5],
+        "answer": "乙杯"
+      },
+      {
+        "code": "2-2",
+        "sources": [
+          {
+            "label": "甲",
+            "shape": "goblet-wide"
+          },
+          {
+            "label": "乙",
+            "shape": "tall-straight"
+          }
+        ],
+        "counts": [3, 2],
+        "answer": "甲杯"
+      },
+      {
+        "code": "2-3",
+        "sources": [
+          {
+            "label": "甲",
+            "shape": "goblet-wide"
+          },
+          {
+            "label": "乙",
+            "shape": "tall-straight"
+          }
+        ],
+        "counts": [4, 4],
+        "answer": "一樣多"
+      }
+    ]
+  ]
+}
