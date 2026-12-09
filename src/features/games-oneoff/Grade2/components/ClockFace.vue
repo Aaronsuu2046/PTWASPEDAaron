@@ -37,7 +37,7 @@
             <circle
               :cx="ringPos(m - 1).x"
               :cy="ringPos(m - 1).y"
-              r="8.5"
+              r="6.4"
               :fill="dotFill(m - 1)"
               :stroke="dotStroke(m - 1)"
               stroke-width="1.5"
@@ -256,19 +256,19 @@ export default {
   }
 
   &__ring-num {
-    font-size: 6.4px;
+    font-size: 7px;
     fill: #6d4c41;
     text-anchor: middle;
     dominant-baseline: central;
 
     &--major {
-      font-size: 9px;
+      font-size: 9.6px;
       font-weight: 700;
       fill: #bf360c;
     }
 
     &--placed {
-      font-size: 9px;
+      font-size: 7.6px;
       font-weight: 700;
       fill: #0d47a1;
       pointer-events: none;
