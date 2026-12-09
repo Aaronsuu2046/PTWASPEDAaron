@@ -1,0 +1,228 @@
+{
+  "id": "MA2063",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "完成 9 的乘法表吧！"
+  },
+  "GameConfig": {
+    "Icon": "chocolates",
+    "Hint": "數一數有幾塊巧克力"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "rows": [
+          {
+            "a": 9,
+            "b": 1,
+            "p": 9,
+            "blank": false
+          },
+          {
+            "a": 9,
+            "b": 2,
+            "p": 18,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 3,
+            "p": 27,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "1-2",
+        "rows": [
+          {
+            "a": 9,
+            "b": 1,
+            "p": 9,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 2,
+            "p": 18,
+            "blank": false
+          },
+          {
+            "a": 9,
+            "b": 3,
+            "p": 27,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "1-3",
+        "rows": [
+          {
+            "a": 9,
+            "b": 1,
+            "p": 9,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 2,
+            "p": 18,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 3,
+            "p": 27,
+            "blank": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "rows": [
+          {
+            "a": 9,
+            "b": 4,
+            "p": 36,
+            "blank": false
+          },
+          {
+            "a": 9,
+            "b": 5,
+            "p": 45,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 6,
+            "p": 54,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "2-2",
+        "rows": [
+          {
+            "a": 9,
+            "b": 4,
+            "p": 36,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 5,
+            "p": 45,
+            "blank": false
+          },
+          {
+            "a": 9,
+            "b": 6,
+            "p": 54,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "2-3",
+        "rows": [
+          {
+            "a": 9,
+            "b": 4,
+            "p": 36,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 5,
+            "p": 45,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 6,
+            "p": 54,
+            "blank": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "rows": [
+          {
+            "a": 9,
+            "b": 7,
+            "p": 63,
+            "blank": false
+          },
+          {
+            "a": 9,
+            "b": 8,
+            "p": 72,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 9,
+            "p": 81,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "3-2",
+        "rows": [
+          {
+            "a": 9,
+            "b": 7,
+            "p": 63,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 8,
+            "p": 72,
+            "blank": false
+          },
+          {
+            "a": 9,
+            "b": 9,
+            "p": 81,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "3-3",
+        "rows": [
+          {
+            "a": 9,
+            "b": 7,
+            "p": 63,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 8,
+            "p": 72,
+            "blank": true
+          },
+          {
+            "a": 9,
+            "b": 9,
+            "p": 81,
+            "blank": false
+          }
+        ]
+      }
+    ]
+  ]
+}

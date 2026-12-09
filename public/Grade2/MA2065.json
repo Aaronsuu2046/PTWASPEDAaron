@@ -1,0 +1,199 @@
+{
+  "id": "MA2065",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "帶小精靈到正確的乘法答案"
+  },
+  "GameConfig": {
+    "Hint": "操控小精靈到正確的乘法結果吧"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "a": 3,
+        "b": 3,
+        "answer": 9,
+        "distractors": [6, 33, 18]
+      },
+      {
+        "code": "1-2",
+        "a": 3,
+        "b": 6,
+        "answer": 18,
+        "distractors": [9, 12, 14]
+      },
+      {
+        "code": "1-3",
+        "a": 3,
+        "b": 7,
+        "answer": 21,
+        "distractors": [10, 27, 23]
+      },
+      {
+        "code": "1-4",
+        "a": 3,
+        "b": 8,
+        "answer": 24,
+        "distractors": [11, 16, 18]
+      },
+      {
+        "code": "1-5",
+        "a": 3,
+        "b": 9,
+        "answer": 27,
+        "distractors": [12, 18, 21]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "a": 6,
+        "b": 3,
+        "answer": 18,
+        "distractors": [24, 9, 13]
+      },
+      {
+        "code": "2-2",
+        "a": 6,
+        "b": 5,
+        "answer": 30,
+        "distractors": [32, 36, 35]
+      },
+      {
+        "code": "2-3",
+        "a": 6,
+        "b": 7,
+        "answer": 42,
+        "distractors": [37, 47, 32]
+      },
+      {
+        "code": "2-4",
+        "a": 6,
+        "b": 8,
+        "answer": 48,
+        "distractors": [42, 38, 52]
+      },
+      {
+        "code": "2-5",
+        "a": 6,
+        "b": 9,
+        "answer": 54,
+        "distractors": [56, 46, 64]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "a": 9,
+        "b": 3,
+        "answer": 27,
+        "distractors": [18, 23, 33]
+      },
+      {
+        "code": "3-2",
+        "a": 9,
+        "b": 4,
+        "answer": 36,
+        "distractors": [32, 28, 44]
+      },
+      {
+        "code": "3-3",
+        "a": 9,
+        "b": 6,
+        "answer": 54,
+        "distractors": [56, 46, 34]
+      },
+      {
+        "code": "3-4",
+        "a": 9,
+        "b": 8,
+        "answer": 72,
+        "distractors": [78, 68, 82]
+      },
+      {
+        "code": "3-5",
+        "a": 9,
+        "b": 9,
+        "answer": 81,
+        "distractors": [18, 82, 78]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "a": 7,
+        "b": 3,
+        "answer": 21,
+        "distractors": [27, 19, 24]
+      },
+      {
+        "code": "4-2",
+        "a": 7,
+        "b": 6,
+        "answer": 42,
+        "distractors": [46, 32, 38]
+      },
+      {
+        "code": "4-3",
+        "a": 7,
+        "b": 7,
+        "answer": 49,
+        "distractors": [47, 37, 56]
+      },
+      {
+        "code": "4-4",
+        "a": 7,
+        "b": 8,
+        "answer": 56,
+        "distractors": [64, 46, 62]
+      },
+      {
+        "code": "4-5",
+        "a": 7,
+        "b": 9,
+        "answer": 63,
+        "distractors": [72, 56, 58]
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "a": 3,
+        "b": 5,
+        "answer": 15,
+        "distractors": [21, 20, 20]
+      },
+      {
+        "code": "5-2",
+        "a": 6,
+        "b": 6,
+        "answer": 36,
+        "distractors": [18, 12, 24]
+      },
+      {
+        "code": "5-3",
+        "a": 9,
+        "b": 7,
+        "answer": 63,
+        "distractors": [27, 57, 64]
+      },
+      {
+        "code": "5-4",
+        "a": 3,
+        "b": 7,
+        "answer": 21,
+        "distractors": [27, 37, 34]
+      },
+      {
+        "code": "5-5",
+        "a": 6,
+        "b": 4,
+        "answer": 24,
+        "distractors": [16, 32, 28]
+      }
+    ]
+  ]
+}
