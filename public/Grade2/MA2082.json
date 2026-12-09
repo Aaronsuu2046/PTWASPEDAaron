@@ -1,0 +1,104 @@
+{
+  "id": "MA2082",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "容量比比看"
+  },
+  "GameConfig": {
+    "Hint": "一樣的杯子，水面越高，裝的水越多。杯子的水面一樣高，杯子越胖，裝的水越多。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "color": "#4fc3f7",
+        "cups": [
+          {
+            "id": "L",
+            "shape": "goblet-wide",
+            "level": 45
+          },
+          {
+            "id": "R",
+            "shape": "goblet-wide",
+            "level": 85
+          }
+        ],
+        "answer": "R"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "color": "#4fc3f7",
+        "cups": [
+          {
+            "id": "L",
+            "shape": "tall-straight",
+            "level": 70
+          },
+          {
+            "id": "R",
+            "shape": "tall-straight",
+            "level": 140
+          }
+        ],
+        "answer": "R"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "color": "#ffa726",
+        "cups": [
+          {
+            "id": "L",
+            "shape": "mid-wide",
+            "level": 90
+          },
+          {
+            "id": "R",
+            "shape": "tall-straight",
+            "level": 90
+          }
+        ],
+        "answer": "L",
+        "pour": {
+          "source": "R",
+          "target": {
+            "shape": "mid-wide",
+            "level": 90
+          }
+        }
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "color": "#29b6f6",
+        "cups": [
+          {
+            "id": "L",
+            "shape": "short-wide",
+            "level": 60
+          },
+          {
+            "id": "R",
+            "shape": "tall-straight",
+            "level": 60
+          }
+        ],
+        "answer": "L",
+        "pour": {
+          "source": "R",
+          "target": {
+            "shape": "short-wide",
+            "level": 60
+          }
+        }
+      }
+    ]
+  ]
+}
