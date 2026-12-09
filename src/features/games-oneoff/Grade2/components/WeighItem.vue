@@ -363,11 +363,240 @@
         stroke-width="3"
       />
     </template>
+
+    <!-- 一袋柳丁：網袋裡的柳丁 -->
+    <template v-else-if="kind === 'fruit_orange_bag'">
+      <circle
+        cx="-26"
+        cy="-26"
+        r="26"
+        fill="#fb8c00"
+        stroke="#e65100"
+        stroke-width="2.5"
+      />
+      <circle
+        cx="26"
+        cy="-26"
+        r="26"
+        fill="#fb8c00"
+        stroke="#e65100"
+        stroke-width="2.5"
+      />
+      <circle
+        cx="0"
+        cy="-66"
+        r="26"
+        fill="#ffa726"
+        stroke="#e65100"
+        stroke-width="2.5"
+      />
+      <circle cx="-30" cy="-34" r="5" fill="#ffffff" opacity="0.5" />
+      <circle cx="22" cy="-34" r="5" fill="#ffffff" opacity="0.5" />
+      <circle cx="-4" cy="-74" r="5" fill="#ffffff" opacity="0.5" />
+      <path
+        d="M-54 -26 Q0 -6 54 -26 M-46 -56 Q0 -40 46 -56 M-30 -90 Q0 -80 30 -90 M-36 -94 L-20 0 M0 -96 L0 0 M36 -94 L20 0"
+        fill="none"
+        stroke="#d32f2f"
+        stroke-width="2.5"
+      />
+      <path
+        d="M-24 -92 Q0 -124 24 -92"
+        fill="none"
+        stroke="#c62828"
+        stroke-width="5"
+        stroke-linecap="round"
+      />
+    </template>
+
+    <!-- 原子筆 -->
+    <template v-else-if="kind === 'pen'">
+      <path
+        d="M-75 -11 L-60 -19 L-60 -3 Z"
+        fill="#90a4ae"
+        stroke="#455a64"
+        stroke-width="2"
+      />
+      <rect
+        x="-60"
+        y="-20"
+        width="120"
+        height="18"
+        rx="4"
+        fill="#e3f2fd"
+        stroke="#1565c0"
+        stroke-width="2.5"
+      />
+      <rect x="-60" y="-20" width="26" height="18" fill="#90caf9" />
+      <rect x="40" y="-22" width="35" height="22" rx="5" fill="#1565c0" />
+      <rect x="44" y="-26" width="30" height="5" rx="2" fill="#0d47a1" />
+    </template>
+
+    <!-- 鉛筆 -->
+    <template v-else-if="kind === 'pencil'">
+      <path
+        d="M-75 -11 L-52 -21 L-52 -1 Z"
+        fill="#ffe0b2"
+        stroke="#8d6e63"
+        stroke-width="2"
+      />
+      <path d="M-75 -11 L-67 -14.5 L-67 -7.5 Z" fill="#424242" />
+      <rect
+        x="-52"
+        y="-21"
+        width="104"
+        height="20"
+        fill="#ffca28"
+        stroke="#f57f17"
+        stroke-width="2.5"
+      />
+      <line
+        x1="-52"
+        y1="-11"
+        x2="52"
+        y2="-11"
+        stroke="#f9a825"
+        stroke-width="2"
+      />
+      <rect
+        x="52"
+        y="-21"
+        width="10"
+        height="20"
+        fill="#b0bec5"
+        stroke="#78909c"
+        stroke-width="2"
+      />
+      <rect
+        x="62"
+        y="-21"
+        width="13"
+        height="20"
+        rx="4"
+        fill="#f48fb1"
+        stroke="#d81b60"
+        stroke-width="2"
+      />
+    </template>
+
+    <!-- 大、中、小棒棒糖（大小不代表重量） -->
+    <template v-else-if="lolly">
+      <rect
+        x="-3.5"
+        :y="-lolly.stick"
+        width="7"
+        :height="lolly.stick"
+        rx="3"
+        fill="#fafafa"
+        stroke="#9e9e9e"
+        stroke-width="2"
+      />
+      <circle
+        cx="0"
+        :cy="-lolly.stick - lolly.r + 4"
+        :r="lolly.r"
+        fill="#f06292"
+        stroke="#ad1457"
+        stroke-width="3"
+      />
+      <circle
+        cx="0"
+        :cy="-lolly.stick - lolly.r + 4"
+        :r="lolly.r * 0.68"
+        fill="#fff59d"
+      />
+      <circle
+        cx="0"
+        :cy="-lolly.stick - lolly.r + 4"
+        :r="lolly.r * 0.42"
+        fill="#4fc3f7"
+      />
+      <circle
+        cx="0"
+        :cy="-lolly.stick - lolly.r + 4"
+        :r="lolly.r * 0.18"
+        fill="#ffffff"
+      />
+    </template>
+
+    <!-- 三種蛋糕（側面看的一塊） -->
+    <template v-else-if="cake">
+      <path
+        d="M-60 0 L60 0 L60 -58 L-60 -46 Z"
+        :fill="cake.body"
+        :stroke="cake.edge"
+        stroke-width="3"
+        stroke-linejoin="round"
+      />
+      <path d="M-60 -24 L60 -30" :stroke="cake.layer" stroke-width="7" />
+      <path
+        d="M-60 -46 L60 -58 L60 -66 Q30 -70 0 -62 Q-30 -56 -60 -54 Z"
+        :fill="cake.top"
+        :stroke="cake.edge"
+        stroke-width="3"
+        stroke-linejoin="round"
+      />
+      <g v-if="kind === 'food_strawberrycake'">
+        <path
+          d="M30 -66 Q44 -96 58 -66 Z"
+          fill="#e53935"
+          stroke="#b71c1c"
+          stroke-width="2"
+        />
+        <path
+          d="M38 -92 L44 -98 L50 -92"
+          fill="none"
+          stroke="#43a047"
+          stroke-width="4"
+        />
+      </g>
+      <circle
+        v-if="kind === 'food_orangecake'"
+        cx="40"
+        cy="-70"
+        r="9"
+        fill="#ffb300"
+        stroke="#e65100"
+        stroke-width="2"
+      />
+      <path
+        v-if="kind === 'food_chocolatecake'"
+        d="M-40 -58 L-34 -64 M-10 -62 L-4 -68 M20 -64 L26 -70"
+        stroke="#fff8e1"
+        stroke-width="3"
+        stroke-linecap="round"
+      />
+    </template>
   </g>
 </template>
 
 <script>
-// 秤重物品的圖（MA2085、MA2086），名稱與尺寸在 lib/weighItems.js
+// 秤重物品的圖（MA2085、MA2086、MA2087），名稱與尺寸在 lib/weighItems.js
+const LOLLIES = {
+  lollipop_L: { r: 42, stick: 70 },
+  lollipop_M: { r: 32, stick: 62 },
+  lollipop_S: { r: 23, stick: 56 },
+};
+const CAKES = {
+  food_chocolatecake: {
+    body: "#8d6e63",
+    layer: "#4e342e",
+    top: "#5d4037",
+    edge: "#3e2723",
+  },
+  food_orangecake: {
+    body: "#ffe0b2",
+    layer: "#ffb74d",
+    top: "#ffa726",
+    edge: "#e65100",
+  },
+  food_strawberrycake: {
+    body: "#fff3e0",
+    layer: "#f48fb1",
+    top: "#fce4ec",
+    edge: "#c2185b",
+  },
+};
+
 export default {
   name: "WeighItem",
   props: {
@@ -375,6 +604,14 @@ export default {
     x: { type: Number, default: 0 },
     y: { type: Number, default: 0 },
     scale: { type: Number, default: 1 },
+  },
+  computed: {
+    lolly() {
+      return LOLLIES[this.kind] || null;
+    },
+    cake() {
+      return CAKES[this.kind] || null;
+    },
   },
 };
 </script>
