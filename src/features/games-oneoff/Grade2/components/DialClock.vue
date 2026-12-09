@@ -173,11 +173,9 @@ export default {
 
   &__face {
     position: relative;
-    flex: 1 1 auto;
-    min-height: 0;
+    flex: 0 0 auto;
     width: min(100cqw, calc(100cqh - 3.6rem));
-    max-height: min(100cqw, calc(100cqh - 3.6rem));
-    aspect-ratio: 1;
+    height: min(100cqw, calc(100cqh - 3.6rem));
     cursor: grab;
     touch-action: none;
     border-radius: 50%;
@@ -213,13 +211,14 @@ export default {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.5rem;
+    gap: 0.4rem;
   }
 
   &__btn {
     min-height: 2.8rem;
-    padding: 0 0.9rem;
-    font-size: 1.2rem;
+    padding: 0 0.6rem;
+    font-size: 1.1rem;
+    white-space: nowrap;
     font-weight: 700;
     color: #ffffff;
     background-color: #1e88e5;
