@@ -47,9 +47,27 @@
       />
     </g>
 
-    <!-- 杯身 -->
-    <path :d="bowl + ' Z'" class="glass glass--body" />
-    <path :d="edge" class="glass glass--edge" />
+    <!-- 杯身（有 tint 時杯身上色，例如彩色杯子） -->
+    <path
+      :d="bowl + ' Z'"
+      class="glass glass--body"
+      :style="tint ? { fill: tint, opacity: 0.28 } : null"
+    />
+    <path
+      :d="edge"
+      class="glass glass--edge"
+      :style="tint ? { stroke: tint } : null"
+    />
+    <!-- 把手（馬克杯） -->
+    <path
+      v-if="handle"
+      :d="handlePath"
+      fill="none"
+      :stroke="tint || '#64b5f6'"
+      stroke-width="7"
+      stroke-linecap="round"
+      data-handle
+    />
   </g>
 </template>
 
@@ -66,6 +84,7 @@ import {
 
 // 杯子：shape 見 lib/vessels.js；volume 為液量（圖上的面積）；
 // guide：在這個液面高度（杯身內部算起）畫一條紅色虛線，比較倒入前後的水位
+// tint、handle 為選填（MA2083 的彩色杯、馬克杯），不給時畫法和原本一樣
 export default {
   name: "DrinkVessel",
   props: {
@@ -75,6 +94,10 @@ export default {
     x: { type: Number, default: 0 },
     y: { type: Number, default: 0 },
     guide: { type: Number, default: null },
+    // 選填：杯身顏色（不給就是透明玻璃杯）
+    tint: { type: String, default: null },
+    // 選填：右側畫把手
+    handle: { type: Boolean, default: false },
   },
   computed: {
     base() {
@@ -100,6 +123,11 @@ export default {
     },
     guideLine() {
       return surfaceAt(this.shape, this.guide);
+    },
+    handlePath() {
+      const h = vesselOf(this.shape).profile.at(-1)[0];
+      const r = this.rim + 2;
+      return `M${r} ${-h * 0.78} C${r + 34} ${-h * 0.8} ${r + 34} ${-h * 0.25} ${r} ${-h * 0.28}`;
     },
   },
 };

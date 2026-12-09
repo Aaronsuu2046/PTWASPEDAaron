@@ -1,0 +1,172 @@
+{
+  "id": "MA2083",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "容量大比拚"
+  },
+  "GameConfig": {
+    "Hint": "裝滿一杯再倒入另一杯，接收的杯子沒有滿，表示接收的杯子容量比較大；把兩杯都裝滿，各倒進一個完全一樣的杯子，看兩邊水位比容量。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "prompt": "把裝滿水的馬克杯拖到玻璃杯的杯口，倒倒看！",
+        "sources": [
+          {
+            "label": "馬克杯",
+            "shape": "mug",
+            "tint": "#8d6e63",
+            "handle": true
+          }
+        ],
+        "targets": [
+          {
+            "label": "玻璃杯",
+            "shape": "short-glass"
+          }
+        ],
+        "options": [
+          {
+            "id": "mug",
+            "name": "馬克杯",
+            "shape": "mug",
+            "tint": "#8d6e63",
+            "handle": true
+          },
+          {
+            "id": "glass",
+            "name": "玻璃杯",
+            "shape": "short-glass"
+          }
+        ],
+        "answer": "glass"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "prompt": "把裝滿水的馬克杯拖到玻璃杯的杯口，倒倒看！",
+        "sources": [
+          {
+            "label": "馬克杯",
+            "shape": "mug",
+            "tint": "#8d6e63",
+            "handle": true
+          }
+        ],
+        "targets": [
+          {
+            "label": "玻璃杯",
+            "shape": "narrow-glass"
+          }
+        ],
+        "options": [
+          {
+            "id": "mug",
+            "name": "馬克杯",
+            "shape": "mug",
+            "tint": "#8d6e63",
+            "handle": true
+          },
+          {
+            "id": "glass",
+            "name": "玻璃杯",
+            "shape": "narrow-glass"
+          }
+        ],
+        "answer": "mug"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "prompt": "把甲杯、乙杯的水，各倒進一個一樣的玻璃杯！",
+        "sources": [
+          {
+            "label": "甲杯",
+            "shape": "mug",
+            "tint": "#8d6e63",
+            "handle": true
+          },
+          {
+            "label": "乙杯",
+            "shape": "wide-cup",
+            "tint": "#fbc02d"
+          }
+        ],
+        "targets": [
+          {
+            "label": "甲的玻璃杯",
+            "shape": "measure-glass"
+          },
+          {
+            "label": "乙的玻璃杯",
+            "shape": "measure-glass"
+          }
+        ],
+        "options": [
+          {
+            "id": "A",
+            "name": "甲杯",
+            "shape": "mug",
+            "tint": "#8d6e63",
+            "handle": true
+          },
+          {
+            "id": "B",
+            "name": "乙杯",
+            "shape": "wide-cup",
+            "tint": "#fbc02d"
+          }
+        ],
+        "answer": "B"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "prompt": "把甲杯、乙杯的水，各倒進一個一樣的玻璃杯！",
+        "sources": [
+          {
+            "label": "甲杯",
+            "shape": "blue-cup",
+            "tint": "#1e88e5"
+          },
+          {
+            "label": "乙杯",
+            "shape": "pink-cup",
+            "tint": "#ec407a"
+          }
+        ],
+        "targets": [
+          {
+            "label": "甲的玻璃杯",
+            "shape": "measure-glass"
+          },
+          {
+            "label": "乙的玻璃杯",
+            "shape": "measure-glass"
+          }
+        ],
+        "options": [
+          {
+            "id": "A",
+            "name": "甲杯",
+            "shape": "blue-cup",
+            "tint": "#1e88e5"
+          },
+          {
+            "id": "B",
+            "name": "乙杯",
+            "shape": "pink-cup",
+            "tint": "#ec407a"
+          }
+        ],
+        "answer": "A"
+      }
+    ]
+  ]
+}
