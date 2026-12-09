@@ -1,0 +1,78 @@
+{
+  "id": "MA2086",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "秤秤看，物品和幾個積木一樣重"
+  },
+  "GameConfig": {
+    "Hint": "當一樣重時，秤子兩端會是一樣高的。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "item": "red_bean",
+        "color": "#FFC000",
+        "answer": 1
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "item": "stapler",
+        "color": "#47D45A",
+        "answer": 18
+      },
+      {
+        "code": "2-2",
+        "item": "stapler",
+        "color": "#E97132",
+        "answer": 13
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "item": "rainbow_pen",
+        "color": "#47D45A",
+        "answer": 9
+      },
+      {
+        "code": "3-2",
+        "item": "rainbow_pen",
+        "color": "#E97132",
+        "answer": 7
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "item": "rubik",
+        "color": "#0099FF",
+        "answer": 14
+      },
+      {
+        "code": "4-2",
+        "item": "rubik",
+        "color": "#FF9999",
+        "answer": 12
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "item": "Bubble_mixture",
+        "color": "#FF9999",
+        "answer": 17
+      },
+      {
+        "code": "5-2",
+        "item": "Bubble_mixture",
+        "color": "#E97132",
+        "answer": 19
+      }
+    ]
+  ]
+}
