@@ -445,6 +445,30 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "容量大比拚",
+            "Games": [
+              {
+                "id": "MA2083",
+                "Name": "容量大比拚",
+                "Description": "直接倒入與同杯比較",
+                "Img": "MA2083.png",
+                "status": "ready"
+              }
+            ]
+          },
+          {
+            "Title": "杯子裝多少",
+            "Games": [
+              {
+                "id": "MA2084",
+                "Name": "杯子裝多少",
+                "Description": "用同容量小杯比較",
+                "Img": "MA2084.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
