@@ -469,6 +469,30 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "秤一秤，比一比",
+            "Games": [
+              {
+                "id": "MA2085",
+                "Name": "秤一秤，比一比",
+                "Description": "用天平比較兩件物品的輕重",
+                "Img": "MA2085.png",
+                "status": "ready"
+              }
+            ]
+          },
+          {
+            "Title": "與多少方塊一樣重",
+            "Games": [
+              {
+                "id": "MA2086",
+                "Name": "與多少方塊一樣重",
+                "Description": "用方塊秤出物品的重量",
+                "Img": "MA2086.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
