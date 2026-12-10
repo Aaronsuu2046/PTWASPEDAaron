@@ -27,7 +27,7 @@
                 "Name": "累加、累減",
                 "Description": "按照順序連起來",
                 "Img": "MA4013.png",
-                "status": "draft"
+                "status": "ready"
               },
               {
                 "id": "MA4014",
