@@ -92,30 +92,35 @@ export default {
       ).toString();
       this.checkAnswer();
     },
+    // 選填 componentConfig.AlignRight：欄數比答案位數多時，答案從個位向左對齊，
+    // 左邊多出來的位值要是 0（或空白）才算對；不設定時維持原本由左對齊的比對方式
+    wrongList() {
+      const correctAnswer = this.componentConfig.Number.toString().split("");
+      if (!this.componentConfig.AlignRight) {
+        const wrong = new Array(this.numbers.length).fill(false);
+        for (let i = correctAnswer.length - 1; i >= 0; i--) {
+          if (correctAnswer[i] !== this.numbers[i]) wrong[i] = true;
+        }
+        return wrong;
+      }
+      const offset = this.numbers.length - correctAnswer.length;
+      return this.numbers.map((n, i) => {
+        const cell = String(n).trim();
+        if (i < offset) return cell !== "" && cell !== "0";
+        return correctAnswer[i - offset] !== cell;
+      });
+    },
     checkAnswer() {
       if (!this.isInput) return;
-
-      let check = true;
-      const correctAnswer = this.componentConfig.Number.toString().split("");
       // 只檢查正確與否，不標記紅色
-      for (let i = correctAnswer.length - 1; i >= 0; i--) {
-        if (correctAnswer[i] !== this.numbers[i]) {
-          check = false;
-        }
-      }
+      const check = !this.wrongList().some(Boolean);
       this.$emit("replyAnswer", check);
     },
     markWrong() {
       // 觸發紅色標記
       this.showWrong = true;
       // 更新錯誤狀態
-      const correctAnswer = this.componentConfig.Number.toString().split("");
-      this.wrongDigits = new Array(this.numbers.length).fill(false);
-      for (let i = correctAnswer.length - 1; i >= 0; i--) {
-        if (correctAnswer[i] !== this.numbers[i]) {
-          this.wrongDigits[i] = true;
-        }
-      }
+      this.wrongDigits = this.wrongList();
       this.checkAnswer();
     },
   },
