@@ -10,7 +10,7 @@
     @pointercancel="endDrag"
   >
     <!-- 格線與刻度 -->
-    <g class="grid">
+    <g class="grid" pointer-events="none">
       <template v-for="k in cells + 1" :key="k">
         <line
           v-bind="gridLine(k - 1)"
@@ -80,6 +80,7 @@
       :x2="PL"
       :y2="PB"
       stroke="#263238"
+      pointer-events="none"
       stroke-width="3"
     />
     <line
@@ -88,6 +89,7 @@
       :x2="PR"
       :y2="PB"
       stroke="#263238"
+      pointer-events="none"
       stroke-width="3"
     />
   </svg>
