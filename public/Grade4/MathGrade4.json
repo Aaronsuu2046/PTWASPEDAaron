@@ -702,14 +702,14 @@
                 "Name": "報讀長條圖",
                 "Description": "看圖填填看",
                 "Img": "MA40A2.png",
-                "status": "draft"
+                "status": "ready"
               },
               {
                 "id": "MA40A3",
                 "Name": "繪製長條圖",
                 "Description": "拖動長條圖填入正確高度",
                 "Img": "MA40A3.png",
-                "status": "draft"
+                "status": "ready"
               }
             ]
           },
