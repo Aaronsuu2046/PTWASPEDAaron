@@ -1,0 +1,121 @@
+{
+  "id": "MA40A3",
+  "GameType": "SelfDefine",
+  "TotalLevel": 2,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "看圖回答問題"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "title": "花朵國小四年A班學生喜歡的海洋動物",
+        "categories": ["海馬", "水獺", "海龜", "海豚", "鯨魚"],
+        "values": [6, 12, 22, 28, 10],
+        "step": 2,
+        "max": 30,
+        "labelEvery": 5,
+        "xName": "種類",
+        "yName": "人數（人）"
+      },
+      {
+        "code": "1-2",
+        "title": "大米國小全校學生最喜歡的夜市小吃",
+        "categories": ["鹹酥雞", "章魚燒", "蚵仔煎", "臭豆腐", "蔥油餅"],
+        "values": [40, 16, 30, 28, 36],
+        "step": 2,
+        "max": 50,
+        "labelEvery": 5,
+        "xName": "種類",
+        "yName": "人數（人）"
+      },
+      {
+        "code": "1-3",
+        "title": "大米國小四年A班學生喜歡的飲料口味",
+        "categories": ["奶茶", "紅茶", "綠茶", "麥茶", "烏龍茶"],
+        "values": [12, 8, 2, 10, 8],
+        "step": 2,
+        "max": 20,
+        "labelEvery": 5,
+        "xName": "種類",
+        "yName": "人數（人）"
+      },
+      {
+        "code": "1-4",
+        "title": "快樂國小四年級學生喜歡的科目",
+        "categories": ["國語", "數學", "體育", "美術", "音樂"],
+        "values": [18, 12, 22, 18, 16],
+        "step": 2,
+        "max": 30,
+        "labelEvery": 5,
+        "xName": "種類",
+        "yName": "人數（人）"
+      },
+      {
+        "code": "1-5",
+        "title": "大米國小全校學生最喜歡的夜市小吃",
+        "categories": ["鹹酥雞", "章魚燒", "蚵仔煎", "臭豆腐", "蔥油餅"],
+        "values": [26, 10, 20, 12, 18],
+        "step": 2,
+        "max": 30,
+        "labelEvery": 5,
+        "xName": "種類",
+        "yName": "人數（人）"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "title": "光光國小四年A班學生上學方式",
+        "categories": ["騎腳踏車", "大眾運輸", "家人接送", "走路"],
+        "values": [9, 5, 6, 3],
+        "xName": "上學方式",
+        "yName": "人數（人）",
+        "perCell": 1,
+        "cells": 10
+      },
+      {
+        "code": "2-2",
+        "title": "光光國小四年A班學生上學方式",
+        "categories": ["騎腳踏車", "大眾運輸", "家人接送", "走路"],
+        "values": [6, 2, 7, 1],
+        "xName": "上學方式",
+        "yName": "人數（人）",
+        "perCell": 1,
+        "cells": 10
+      },
+      {
+        "code": "2-3",
+        "title": "光光國小四年A班學生上學方式",
+        "categories": ["騎腳踏車", "大眾運輸", "家人接送", "走路"],
+        "values": [8, 4, 4, 3],
+        "xName": "上學方式",
+        "yName": "人數（人）",
+        "perCell": 1,
+        "cells": 10
+      },
+      {
+        "code": "2-4",
+        "title": "光光國小四年A班學生上學方式",
+        "categories": ["騎腳踏車", "大眾運輸", "家人接送", "走路"],
+        "values": [7, 2, 5, 4],
+        "xName": "上學方式",
+        "yName": "人數（人）",
+        "perCell": 1,
+        "cells": 10
+      },
+      {
+        "code": "2-5",
+        "title": "光光國小四年A班學生上學方式",
+        "categories": ["騎腳踏車", "大眾運輸", "家人接送", "走路"],
+        "values": [3, 1, 5, 6],
+        "xName": "上學方式",
+        "yName": "人數（人）",
+        "perCell": 1,
+        "cells": 10
+      }
+    ]
+  ]
+}
