@@ -1,0 +1,322 @@
+{
+  "id": "MA41A1",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "看圖比比看，哪個體積比較大？"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1",
+        "A": {
+          "img": "1A.PNG",
+          "name": "足球"
+        },
+        "B": {
+          "img": "1B.PNG",
+          "name": "網球"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "6",
+        "A": {
+          "img": "6A.PNG",
+          "name": "西瓜"
+        },
+        "B": {
+          "img": "6B.PNG",
+          "name": "番茄"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "11",
+        "A": {
+          "img": "11A.PNG",
+          "name": "微波爐"
+        },
+        "B": {
+          "img": "11B.PNG",
+          "name": "冰箱"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "16",
+        "A": {
+          "img": "16A.PNG",
+          "name": "企鵝幼鳥"
+        },
+        "B": {
+          "img": "16B.PNG",
+          "name": "成年企鵝"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "21",
+        "A": {
+          "img": "21A.PNG",
+          "name": "杯子蛋糕"
+        },
+        "B": {
+          "img": "21B.PNG",
+          "name": "整個蛋糕"
+        },
+        "answer": "B"
+      }
+    ],
+    [
+      {
+        "code": "2",
+        "A": {
+          "img": "2A.PNG",
+          "name": "小手鼓"
+        },
+        "B": {
+          "img": "2B.PNG",
+          "name": "大型立鼓"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "7",
+        "A": {
+          "img": "7A.PNG",
+          "name": "小客車"
+        },
+        "B": {
+          "img": "7B.PNG",
+          "name": "遊覽車"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "12",
+        "A": {
+          "img": "12A.PNG",
+          "name": "青果"
+        },
+        "B": {
+          "img": "12B.PNG",
+          "name": "鳳梨"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "17",
+        "A": {
+          "img": "17A.PNG",
+          "name": "小罐洋芋片"
+        },
+        "B": {
+          "img": "17B.PNG",
+          "name": "大罐洋芋片"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "22",
+        "A": {
+          "img": "22A.PNG",
+          "name": "大杯手搖飲"
+        },
+        "B": {
+          "img": "22B.PNG",
+          "name": "小杯飲料"
+        },
+        "answer": "A"
+      }
+    ],
+    [
+      {
+        "code": "3",
+        "A": {
+          "img": "3A.PNG",
+          "name": "大盒裝飲料"
+        },
+        "B": {
+          "img": "3B.PNG",
+          "name": "小盒裝飲料"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "8",
+        "A": {
+          "img": "8A.PNG",
+          "name": "短保溫杯"
+        },
+        "B": {
+          "img": "8B.PNG",
+          "name": "高保溫瓶"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "13",
+        "A": {
+          "img": "13A.PNG",
+          "name": "象"
+        },
+        "B": {
+          "img": "13B.PNG",
+          "name": "貓"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "18",
+        "A": {
+          "img": "18A.PNG",
+          "name": "火龍果"
+        },
+        "B": {
+          "img": "18B.PNG",
+          "name": "草莓"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "23",
+        "A": {
+          "img": "23A.PNG",
+          "name": "筆電"
+        },
+        "B": {
+          "img": "23B.PNG",
+          "name": "手機"
+        },
+        "answer": "A"
+      }
+    ],
+    [
+      {
+        "code": "4",
+        "A": {
+          "img": "4A.PNG",
+          "name": "籃球"
+        },
+        "B": {
+          "img": "4B.PNG",
+          "name": "小黃球"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "9",
+        "A": {
+          "img": "9A.PNG",
+          "name": "小包面紙"
+        },
+        "B": {
+          "img": "9B.PNG",
+          "name": "大盒面紙"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "14",
+        "A": {
+          "img": "14A.PNG",
+          "name": "成年獅"
+        },
+        "B": {
+          "img": "14B.PNG",
+          "name": "幼獅"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "19",
+        "A": {
+          "img": "19A.PNG",
+          "name": "小型遊艇"
+        },
+        "B": {
+          "img": "19B.PNG",
+          "name": "大型郵輪"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "24",
+        "A": {
+          "img": "24A.PNG",
+          "name": "斑馬"
+        },
+        "B": {
+          "img": "24B.PNG",
+          "name": "兔子"
+        },
+        "answer": "A"
+      }
+    ],
+    [
+      {
+        "code": "5",
+        "A": {
+          "img": "5A.PNG",
+          "name": "小瓶飲料"
+        },
+        "B": {
+          "img": "5B.PNG",
+          "name": "大瓶可樂"
+        },
+        "answer": "B"
+      },
+      {
+        "code": "10",
+        "A": {
+          "img": "10A.PNG",
+          "name": "甜椒"
+        },
+        "B": {
+          "img": "10B.PNG",
+          "name": "小番茄"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "15",
+        "A": {
+          "img": "15A.PNG",
+          "name": "大牛奶壺"
+        },
+        "B": {
+          "img": "15B.PNG",
+          "name": "小牛奶盒"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "20",
+        "A": {
+          "img": "20A.PNG",
+          "name": "大型紅禮盒"
+        },
+        "B": {
+          "img": "20B.PNG",
+          "name": "小型紅禮盒"
+        },
+        "answer": "A"
+      },
+      {
+        "code": "25",
+        "A": {
+          "img": "25A.PNG",
+          "name": "小客車"
+        },
+        "B": {
+          "img": "25B.PNG",
+          "name": "卡車"
+        },
+        "answer": "B"
+      }
+    ]
+  ]
+}
