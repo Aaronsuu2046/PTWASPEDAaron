@@ -7,9 +7,16 @@
       </td>
     </tr>
     <tr class="EachRow">
-      <td v-for="(number, index) in Number" :key="index" class="EachBlanket">
+      <!-- 範本裡的 Number 會被當成全域的 Number，要用 $data.Number 才是元件的資料 -->
+      <td
+        v-for="(number, index) in $data.Number"
+        :key="index"
+        class="EachBlanket"
+      >
         <input
-          v-model="Number[index]"
+          v-model="$data.Number[index]"
+          maxlength="1"
+          inputmode="numeric"
           class="inside-input"
           type="text"
           @input="checkAnswer"
