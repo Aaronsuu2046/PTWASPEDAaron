@@ -7,10 +7,16 @@
     <div class="game-area">
       <!-- 題目：a × b ＝ □，走到正確答案後填上 -->
       <div class="question">
-        <span class="question__num">{{ gameData.a }}</span>
-        <span class="question__sign">×</span>
-        <span class="question__num">{{ gameData.b }}</span>
-        <span class="question__sign">＝</span>
+        <!-- 選填 gameData.text：文字題（例如估算），答案框接在後面 -->
+        <span v-if="gameData.text" class="question__text" data-question-text>
+          {{ gameData.text }}
+        </span>
+        <template v-else>
+          <span class="question__num">{{ gameData.a }}</span>
+          <span class="question__sign">×</span>
+          <span class="question__num">{{ gameData.b }}</span>
+          <span class="question__sign">＝</span>
+        </template>
         <span
           class="question__slot"
           :class="{ 'question__slot--done': status === 'correct' }"
@@ -86,7 +92,12 @@
           </div>
           <!-- 走錯：停止操作，可以再試一次 -->
           <div v-if="status === 'wrong'" class="overlay overlay--wrong">
-            <p class="overlay__text">
+            <p v-if="gameData.text" class="overlay__text">
+              走錯了！{{ hitValue }} 不是最接近的數，<br />{{
+                gameConfig.WrongHint || "再想一想，再試一次。"
+              }}
+            </p>
+            <p v-else class="overlay__text">
               走錯了！{{ gameData.a }} × {{ gameData.b }} 不是
               {{ hitValue }}，<br />想一想 {{ gameData.a }} 的乘法再試一次。
             </p>
@@ -179,8 +190,9 @@ function shuffle(list) {
   return result;
 }
 
-// 乘法迷宮選答共用版型（MA2056、MA2065、MA2066）
-// 題目 { code, a, b, answer, distractors[3] }；正解與 3 個干擾項隨機放在 4 個不同的死路盡頭
+// 迷宮選答共用版型（MA2056、MA2065、MA2066 乘法；MA2123 估算）
+// 題目 { code, a, b, answer, distractors[3] }；選填 text：改顯示文字題（不顯示 a × b），
+// 走錯的提示可用 GameConfig.WrongHint；正解與 3 個干擾項隨機放在 4 個不同的死路盡頭
 // 方向鍵／WASD／畫面方向鈕移動，碰到牆走不過去；走進答案區才判定：
 // 對了填上答案並換題，錯了停下來顯示提示，按「再試一次」回起點、答案區重新洗牌
 // 沿用四年級迷宮（MA4076）的地圖、角色、小幽靈與答案區元件：
@@ -341,7 +353,8 @@ export default {
     },
     fontSizeOf(value) {
       const len = String(value).length;
-      return len >= 3 ? 0.46 : len === 2 ? 0.66 : 0.72;
+      if (len >= 4) return 0.36;
+      return len === 3 ? 0.46 : len === 2 ? 0.66 : 0.72;
     },
     zoneState(zone) {
       if (zone.id !== this.hitZone) return "";
@@ -447,10 +460,13 @@ export default {
       this.releaseAll();
       this.hitValue = zone.value;
       this.hitZone = zone.id;
-      const { code, a, b, answer } = this.gameData;
+      const { code, a, b, answer, text } = this.gameData;
       const isCorrect = zone.value === answer;
+      const question = text
+        ? `${text}（正解 ${answer}`
+        : `${a}×${b}＝${answer}（`;
       this.$emit("add-record", [
-        `${code} ${a}×${b}＝${answer}（選項：${this.options.join("、")}）`,
+        `${code} ${question}${text ? "；" : ""}選項：${this.options.join("、")}）`,
         `走到 ${zone.value}`,
         isCorrect ? "正確" : "錯誤",
       ]);
@@ -523,6 +539,12 @@ export default {
     font-size: 2.4rem;
     font-weight: $font-bold;
     color: #333333;
+  }
+
+  &__text {
+    font-size: 2.1rem;
+    font-weight: $font-bold;
+    color: #0d47a1;
   }
 
   &__slot {
@@ -705,6 +727,10 @@ export default {
   .question {
     &__num {
       font-size: 2.2rem;
+    }
+
+    &__text {
+      font-size: 1.7rem;
     }
 
     &__slot {

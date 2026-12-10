@@ -1,0 +1,175 @@
+{
+  "id": "MA2123",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "估估看大約是多少"
+  },
+  "GameConfig": {
+    "Hint": "移動小精靈抵達最接近的數值",
+    "WrongHint": "想一想最接近哪一個整百，再試一次。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "text": "599大約是多少呢？",
+        "answer": 600,
+        "distractors": [500, 400, 700]
+      },
+      {
+        "code": "1-2",
+        "text": "398大約是多少呢？",
+        "answer": 400,
+        "distractors": [300, 298, 200]
+      },
+      {
+        "code": "1-3",
+        "text": "798大約是多少呢？",
+        "answer": 800,
+        "distractors": [700, 750, 850]
+      },
+      {
+        "code": "1-4",
+        "text": "699大約是多少呢？",
+        "answer": 700,
+        "distractors": [600, 999, 799]
+      },
+      {
+        "code": "1-5",
+        "text": "498大約是多少呢？",
+        "answer": 500,
+        "distractors": [400, 450, 598]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "text": "402大約是多少呢？",
+        "answer": 400,
+        "distractors": [398, 500, 202]
+      },
+      {
+        "code": "2-2",
+        "text": "101大約是多少呢？",
+        "answer": 100,
+        "distractors": [110, 111, 120]
+      },
+      {
+        "code": "2-3",
+        "text": "103大約是多少呢？",
+        "answer": 100,
+        "distractors": [300, 200, 130]
+      },
+      {
+        "code": "2-4",
+        "text": "701大約是多少呢？",
+        "answer": 700,
+        "distractors": [800, 600, 750]
+      },
+      {
+        "code": "2-5",
+        "text": "802大約是多少呢？",
+        "answer": 800,
+        "distractors": [700, 750, 820]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "text": "98大約是多少呢？",
+        "answer": 100,
+        "distractors": [198, 90, 190]
+      },
+      {
+        "code": "3-2",
+        "text": "99大約是多少呢？",
+        "answer": 100,
+        "distractors": [90, 89, 199]
+      },
+      {
+        "code": "3-3",
+        "text": "97大約是多少呢？",
+        "answer": 100,
+        "distractors": [110, 90, 89]
+      },
+      {
+        "code": "3-4",
+        "text": "99大約是多少呢？",
+        "answer": 100,
+        "distractors": [110, 90, 89]
+      },
+      {
+        "code": "3-5",
+        "text": "98大約是多少呢？",
+        "answer": 100,
+        "distractors": [118, 90, 88]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "text": "399 ＋ 100 大約是多少呢？",
+        "answer": 500,
+        "distractors": [400, 300, 600]
+      },
+      {
+        "code": "4-2",
+        "text": "298 ＋ 200 大約是多少呢？",
+        "answer": 500,
+        "distractors": [400, 450, 550]
+      },
+      {
+        "code": "4-3",
+        "text": "698 ＋ 200 大約是多少呢？",
+        "answer": 900,
+        "distractors": [800, 1000, 700]
+      },
+      {
+        "code": "4-4",
+        "text": "499 ＋ 300 大約是多少呢？",
+        "answer": 800,
+        "distractors": [700, 600, 900]
+      },
+      {
+        "code": "4-5",
+        "text": "797 ＋ 100 大約是多少呢？",
+        "answer": 900,
+        "distractors": [800, 1000, 997]
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "text": "201 ＋ 698 大約是多少呢？",
+        "answer": 900,
+        "distractors": [800, 850, 700]
+      },
+      {
+        "code": "5-2",
+        "text": "302 ＋ 399 大約是多少呢？",
+        "answer": 700,
+        "distractors": [600, 650, 551]
+      },
+      {
+        "code": "5-3",
+        "text": "601 ＋ 199 大約是多少呢？",
+        "answer": 800,
+        "distractors": [700, 750, 901]
+      },
+      {
+        "code": "5-4",
+        "text": "201 ＋ 498 大約是多少呢？",
+        "answer": 700,
+        "distractors": [650, 609, 709]
+      },
+      {
+        "code": "5-5",
+        "text": "402 ＋ 598 大約是多少呢？",
+        "answer": 1000,
+        "distractors": [100, 900, 990]
+      }
+    ]
+  ]
+}
