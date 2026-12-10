@@ -8,9 +8,30 @@
       <!-- 左側：鈔票 / 硬幣圖片 -->
       <div class="money-area">
         <transition name="fade" mode="out-in">
-          <!-- 關卡一答對後：顯示等值的萬元券 -->
-          <div v-if="showSuccessImage" key="success" class="success-display">
-            <img :src="getImgSrc('10000')" alt="10000元" class="success-img" />
+          <!-- 關卡一答對後：十張一千元 ＝ 一張萬元券（換鈔前後並排） -->
+          <div
+            v-if="showSuccessImage"
+            key="success"
+            class="success-display"
+            data-exchange
+          >
+            <div class="exchange">
+              <div class="exchange__thousands">
+                <img
+                  v-for="n in 10"
+                  :key="n"
+                  :src="getImgSrc('1000')"
+                  alt="1000元"
+                  class="exchange__bill"
+                />
+              </div>
+              <span class="exchange__eq">＝</span>
+              <img
+                :src="getImgSrc('10000')"
+                alt="10000元"
+                class="exchange__big"
+              />
+            </div>
             <p class="success-text">十張一千元 ＝ 一張萬元券！</p>
           </div>
 
@@ -92,10 +113,12 @@ export default {
     } else if (this.gameConfig?.IntroText?.Content) {
       this.gameIntroText = this.gameConfig.IntroText.Content;
     }
+    // 六欄定位板（十萬位～個位）；金額都小於十萬，答案從個位向左對齊，十萬位保留作位值參照
     this.boardConfig = {
-      Unit: ["萬", "千", "百", "十", "個"],
+      Unit: ["十萬位", "萬位", "千位", "百位", "十位", "個位"],
       Number: this.gameData.answer,
       isInput: true,
+      AlignRight: true,
     };
     emitter.on("submitAnswer", this.checkAnswer);
   },
@@ -118,9 +141,13 @@ export default {
     },
     onBoardClick(event) {
       const cell = event.target.closest?.(".number-board__cell--clickable");
-      if (cell) this.touched[cell.cellIndex] = true;
+      if (!cell) return;
+      this.touched[cell.cellIndex] = true;
+      // 改過的格子先拿掉紅框，下次送出再重新判斷
+      const board = this.$refs.board;
+      if (board?.wrongDigits) board.wrongDigits[cell.cellIndex] = false;
     },
-    // 答題紀錄：每一格帶位值，例如「萬3 千0 百2 十0 個0」；學生沒點過的格子標「未作答」
+    // 答題紀錄：每一格帶位值，例如「十萬位0 萬位3 千位0 百位2 十位0 個位0」；學生沒點過的格子標「未作答」
     describeBills() {
       const order = ["10000", "1000", "500", "100", "50", "10", "5", "1"];
       return order
@@ -163,6 +190,7 @@ export default {
       if (this.answered) return;
       if (this.boardReply) {
         this.answered = true;
+        if (this.$refs.board) this.$refs.board.showWrong = false;
         this.$emit("play-effect", "CorrectSound");
         this.record(true);
         if (this.gameData.successImage) {
@@ -185,6 +213,14 @@ export default {
 // 只用來接點擊事件，不影響定位板原本的版面
 .board-wrap {
   display: contents;
+}
+
+// 錯的格子加強提示（只影響本遊戲，不改共用定位板的預設樣式）
+.board-area :deep(.number-board__cell--wrong) {
+  color: #c62828;
+  background-color: #ffebee !important;
+  outline: 4px solid #e53935;
+  outline-offset: -4px;
 }
 
 .outer-container {
@@ -259,10 +295,39 @@ export default {
     height: 100%;
     gap: $gap--small;
 
-    .success-img {
-      max-height: 45%;
-      max-width: 80%;
-      object-fit: contain;
+    .exchange {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+
+      &__thousands {
+        width: 90%;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+      }
+
+      &__bill {
+        width: 100%;
+        object-fit: contain;
+        border-radius: 4px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      &__eq {
+        font-size: 3rem;
+        line-height: 1;
+        font-weight: $font-bold;
+        color: #e65100;
+      }
+
+      &__big {
+        width: 45%;
+        max-height: 140px;
+        object-fit: contain;
+      }
     }
 
     .success-text {
