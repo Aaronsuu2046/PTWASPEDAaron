@@ -1,0 +1,147 @@
+{
+  "id": "MA4012",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "使用文字方塊把讀法記下來"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "number": 2510,
+        "reading": "二千五百一十"
+      },
+      {
+        "code": "1-2",
+        "number": 2350,
+        "reading": "二千三百五十"
+      },
+      {
+        "code": "1-3",
+        "number": 1220,
+        "reading": "一千二百二十"
+      },
+      {
+        "code": "1-4",
+        "number": 3680,
+        "reading": "三千六百八十"
+      },
+      {
+        "code": "1-5",
+        "number": 5260,
+        "reading": "五千二百六十"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "number": 15201,
+        "reading": "一萬五千二百零一"
+      },
+      {
+        "code": "2-2",
+        "number": 28705,
+        "reading": "二萬八千七百零五"
+      },
+      {
+        "code": "2-3",
+        "number": 31402,
+        "reading": "三萬一千四百零二"
+      },
+      {
+        "code": "2-4",
+        "number": 86607,
+        "reading": "八萬六千六百零七"
+      },
+      {
+        "code": "2-5",
+        "number": 59304,
+        "reading": "五萬九千三百零四"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "number": 40853,
+        "reading": "四萬零八百五十三"
+      },
+      {
+        "code": "3-2",
+        "number": 23520,
+        "reading": "二萬三千五百二十"
+      },
+      {
+        "code": "3-3",
+        "number": 50463,
+        "reading": "五萬零四百六十三"
+      },
+      {
+        "code": "3-4",
+        "number": 71430,
+        "reading": "七萬一千四百三十"
+      },
+      {
+        "code": "3-5",
+        "number": 80765,
+        "reading": "八萬零七百六十五"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "number": 70036,
+        "reading": "七萬零三十六"
+      },
+      {
+        "code": "4-2",
+        "number": 10058,
+        "reading": "一萬零五十八"
+      },
+      {
+        "code": "4-3",
+        "number": 20032,
+        "reading": "二萬零三十二"
+      },
+      {
+        "code": "4-4",
+        "number": 50087,
+        "reading": "五萬零八十七"
+      },
+      {
+        "code": "4-5",
+        "number": 60074,
+        "reading": "六萬零七十四"
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "number": 51050,
+        "reading": "五萬一千零五十"
+      },
+      {
+        "code": "5-2",
+        "number": 40001,
+        "reading": "四萬零一"
+      },
+      {
+        "code": "5-3",
+        "number": 30080,
+        "reading": "三萬零八十"
+      },
+      {
+        "code": "5-4",
+        "number": 91005,
+        "reading": "九萬一千零五"
+      },
+      {
+        "code": "5-5",
+        "number": 30027,
+        "reading": "三萬零二十七"
+      }
+    ]
+  ]
+}
