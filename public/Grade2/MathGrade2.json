@@ -599,6 +599,13 @@
                 "Description": "橫式轉直式與三位數加法",
                 "Img": "MA2121.png",
                 "status": "ready"
+              },
+              {
+                "id": "MA2122",
+                "Name": "算式轉向大挑戰（減法）",
+                "Description": "橫式轉直式與三位數減法",
+                "Img": "MA2122.png",
+                "status": "ready"
               }
             ]
           }
