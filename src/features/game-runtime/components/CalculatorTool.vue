@@ -2,7 +2,10 @@
   <div
     v-if="visible"
     class="calculator-tool-overlay"
-    :class="{ 'calculator-tool-overlay--passthrough': activeTab === 'kidcalc' }"
+    :class="{
+      'calculator-tool-overlay--passthrough':
+        activeTab === 'kidcalc' || activeTab === 'board',
+    }"
   >
     <div class="tool-container">
       <!-- 功能內容區域 -->
@@ -36,6 +39,32 @@
           <KidCalculator backspace />
         </div>
 
+        <!-- 定位板（遊戲在 GameConfig.placeValueBoard 給欄名才有）：浮在右邊、可自己填數字確認，
+             不會代填答案，也不影響題目的作答進度；用 v-show 保留填到一半的內容 -->
+        <div
+          v-if="hasBoard"
+          v-show="activeTab === 'board'"
+          class="kid-calc-panel board-panel"
+          data-tool-board
+        >
+          <div class="kid-calc-panel__head">
+            <span>定位板：自己填數字看看</span>
+            <button
+              type="button"
+              class="kid-calc-panel__close"
+              @click="activeTab = 'none'"
+            >
+              收起定位板
+            </button>
+          </div>
+          <div class="board-panel__board">
+            <NumberBoardInput :key="boardKey" :component-config="boardConfig" />
+          </div>
+          <button type="button" class="board-panel__clear" @click="boardKey++">
+            全部清除
+          </button>
+        </div>
+
         <!-- 計算紙 -->
         <div v-if="activeTab === 'scratch'" class="scratch-panel">
           <ScratchSheets
@@ -66,6 +95,13 @@
                 @click="activeTab = 'kidcalc'"
               >
                 計算機
+              </button>
+              <button
+                v-if="hasBoard"
+                class="function-btn"
+                @click="activeTab = 'board'"
+              >
+                定位板
               </button>
               <button class="function-btn" @click="activeTab = 'scratch'">
                 畫筆
@@ -107,6 +143,14 @@
                 計算機
               </button>
               <button
+                v-if="hasBoard"
+                class="tool-btn"
+                :class="{ active: activeTab === 'board' }"
+                @click="activeTab = 'board'"
+              >
+                定位板
+              </button>
+              <button
                 class="tool-btn"
                 :class="{ active: activeTab === 'scratch' }"
                 @click="activeTab = 'scratch'"
@@ -137,6 +181,7 @@ import FloatingCalculator from "./FloatingCalculator.vue";
 import ScratchSheets from "./ScratchSheets.vue";
 import MultiplicationTable from "./MultiplicationTable.vue";
 import KidCalculator from "@/features/games-oneoff/Grade4/games/CalculatorQuestion/KidCalculator.vue";
+import NumberBoardInput from "@/components/NumberBoardInput.vue";
 
 // 四年級以上才有「計算機」（計算板仍保留給所有年級）
 const KID_CALCULATOR_MIN_GRADE = 4;
@@ -148,6 +193,7 @@ export default {
     ScratchSheets,
     MultiplicationTable,
     KidCalculator,
+    NumberBoardInput,
   },
   props: {
     visible: {
@@ -159,6 +205,11 @@ export default {
       type: Number,
       default: 0,
     },
+    // 選填：空白定位板的欄名（例如十萬位～個位）；有給才出現「定位板」
+    placeValueBoard: {
+      type: Array,
+      default: null,
+    },
   },
   emits: ["close", "saveCanvas"],
   data() {
@@ -166,11 +217,24 @@ export default {
       activeTab: "none",
       showFloatingCalculator: false,
       scratchBackground: null,
+      boardKey: 0,
     };
   },
   computed: {
     hasKidCalculator() {
       return this.grade >= KID_CALCULATOR_MIN_GRADE;
+    },
+    hasBoard() {
+      return (
+        Array.isArray(this.placeValueBoard) && this.placeValueBoard.length > 0
+      );
+    },
+    // NumberBoardInput 需要一個同欄數的數字才會排出格子；這裡只當空白板用，不比對答案
+    boardConfig() {
+      return {
+        Unit: [...this.placeValueBoard],
+        Number: Number("1".repeat(this.placeValueBoard.length)),
+      };
     },
   },
   watch: {
@@ -275,6 +339,46 @@ export default {
   :deep(.kid-calc) {
     flex: 1;
     min-height: 0;
+  }
+}
+
+.board-panel {
+  width: 26rem;
+  max-width: 50%;
+  margin-top: 4rem;
+  align-self: flex-start;
+
+  &__board {
+    height: 12rem;
+
+    :deep(.NumberBoard) {
+      height: 100%;
+      background-color: #ffffff;
+    }
+
+    :deep(.UnitEachBlanket) {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    :deep(.inside-input) {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      border: none;
+      background-color: #fffde7;
+    }
+  }
+
+  &__clear {
+    align-self: flex-end;
+    padding: 0.3rem 0.8rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #5d4037;
+    background-color: #ffe0b2;
+    border: none;
+    border-radius: 10px;
   }
 }
 
