@@ -16,75 +16,63 @@
         "code": "1-1",
         "items": [
           {
-            "shape": "rect",
+            "file": "Y_1.png",
             "closed": true
           },
           {
-            "shape": "rect",
+            "file": "Y_2.png",
+            "closed": true
+          },
+          {
+            "file": "Y_3.png",
+            "closed": true
+          },
+          {
+            "file": "Y_4.png",
+            "closed": true
+          },
+          {
+            "file": "Y_5.png",
+            "closed": true
+          },
+          {
+            "file": "Y_6.png",
+            "closed": true
+          },
+          {
+            "file": "Y_7.png",
+            "closed": true
+          },
+          {
+            "file": "Y_8.png",
+            "closed": true
+          },
+          {
+            "file": "Y_9.png",
+            "closed": true
+          },
+          {
+            "file": "Y_10.png",
+            "closed": true
+          },
+          {
+            "file": "N_1.png",
             "closed": false
           },
           {
-            "shape": "square",
-            "closed": true
-          },
-          {
-            "shape": "square",
+            "file": "N_2.png",
             "closed": false
           },
           {
-            "shape": "triangle",
-            "closed": true
-          },
-          {
-            "shape": "triangle",
+            "file": "N_3.png",
             "closed": false
           },
           {
-            "shape": "circle",
-            "closed": true
-          },
-          {
-            "shape": "circle",
+            "file": "N_4.png",
             "closed": false
           },
           {
-            "shape": "oval",
-            "closed": true
-          },
-          {
-            "shape": "oval",
-            "closed": false
-          },
-          {
-            "shape": "star",
-            "closed": true
-          },
-          {
-            "shape": "star",
-            "closed": false
-          },
-          {
-            "shape": "heart",
-            "closed": true
-          },
-          {
-            "shape": "heart",
-            "closed": false
-          },
-          {
-            "shape": "blob",
-            "closed": true
-          },
-          {
-            "shape": "blob",
-            "closed": false
-          },
-          {
-            "shape": "pentagon",
-            "closed": true
-          },
-          {
-            "shape": "pentagon",
+            "file": "N_5.png",
             "closed": false
           }
         ]
