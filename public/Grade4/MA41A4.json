@@ -1,0 +1,293 @@
+{
+  "id": "MA41A4",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "一個小正方體是 1 立方公分，數數看體積是多少立方公分？"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "img": "1-1.png",
+        "crop": [839, 807, 1590, 958],
+        "unit": {
+          "img": "1a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [],
+        "volume": 2
+      },
+      {
+        "code": "1-2",
+        "img": "1-2.png",
+        "crop": [650, 784, 2216, 1004],
+        "unit": {
+          "img": "1a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [],
+        "volume": 3
+      },
+      {
+        "code": "1-3",
+        "img": "1-3.png",
+        "crop": [650, 784, 2216, 1248],
+        "unit": {
+          "img": "1a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [],
+        "volume": 4
+      },
+      {
+        "code": "1-4",
+        "img": "1-4.png",
+        "crop": [350, 772, 2528, 1272],
+        "unit": {
+          "img": "1a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [],
+        "volume": 6
+      },
+      {
+        "code": "1-5",
+        "img": "1-5.png",
+        "crop": [276, 0, 2434, 1328],
+        "unit": {
+          "img": "1a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [],
+        "volume": 5
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "img": "2-1.png",
+        "crop": [0, 0, 3069, 1660],
+        "unit": {
+          "img": "2a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 3
+          },
+          {
+            "name": "下層",
+            "count": 4
+          }
+        ],
+        "volume": 7
+      },
+      {
+        "code": "2-2",
+        "img": "2-2.png",
+        "crop": [0, 0, 3129, 1733],
+        "unit": {
+          "img": "2a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 4
+          },
+          {
+            "name": "下層",
+            "count": 9
+          }
+        ],
+        "volume": 13
+      },
+      {
+        "code": "2-3",
+        "img": "2-3.png",
+        "crop": [0, 0, 2729, 1497],
+        "unit": {
+          "img": "2a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 4
+          },
+          {
+            "name": "下層",
+            "count": 4
+          }
+        ],
+        "volume": 8
+      },
+      {
+        "code": "2-4",
+        "img": "2-4.png",
+        "crop": [0, 0, 3114, 1609],
+        "unit": {
+          "img": "2a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 4
+          },
+          {
+            "name": "下層",
+            "count": 8
+          }
+        ],
+        "volume": 12
+      },
+      {
+        "code": "2-5",
+        "img": "2-5.png",
+        "crop": [0, 0, 3293, 1400],
+        "unit": {
+          "img": "2a.png",
+          "crop": [1159, 831, 956, 910]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 6
+          },
+          {
+            "name": "下層",
+            "count": 9
+          }
+        ],
+        "volume": 15
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "img": "3-1.png",
+        "crop": [0, 0, 3076, 2210],
+        "unit": {
+          "img": "3b.png",
+          "crop": [270, 150, 564, 644]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 1
+          },
+          {
+            "name": "中層",
+            "count": 3
+          },
+          {
+            "name": "下層",
+            "count": 9
+          }
+        ],
+        "volume": 13
+      },
+      {
+        "code": "3-2",
+        "img": "3-2.png",
+        "crop": [0, 0, 3285, 1993],
+        "unit": {
+          "img": "3b.png",
+          "crop": [270, 150, 564, 644]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 1
+          },
+          {
+            "name": "中層",
+            "count": 4
+          },
+          {
+            "name": "下層",
+            "count": 9
+          }
+        ],
+        "volume": 14
+      },
+      {
+        "code": "3-3",
+        "img": "3-3.png",
+        "crop": [0, 0, 2891, 2284],
+        "unit": {
+          "img": "3b.png",
+          "crop": [270, 150, 564, 644]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 1
+          },
+          {
+            "name": "中層",
+            "count": 7
+          },
+          {
+            "name": "下層",
+            "count": 8
+          }
+        ],
+        "volume": 16
+      },
+      {
+        "code": "3-4",
+        "img": "3-4.png",
+        "crop": [11, 0, 4599, 2919],
+        "unit": {
+          "img": "3b.png",
+          "crop": [270, 150, 564, 644]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 1
+          },
+          {
+            "name": "中層",
+            "count": 3
+          },
+          {
+            "name": "下層",
+            "count": 6
+          }
+        ],
+        "volume": 10
+      },
+      {
+        "code": "3-5",
+        "img": "3-5.png",
+        "crop": [0, 0, 4526, 3122],
+        "unit": {
+          "img": "3b.png",
+          "crop": [270, 150, 564, 644]
+        },
+        "layers": [
+          {
+            "name": "上層",
+            "count": 3
+          },
+          {
+            "name": "中層",
+            "count": 6
+          },
+          {
+            "name": "下層",
+            "count": 9
+          }
+        ],
+        "volume": 18
+      }
+    ]
+  ]
+}
