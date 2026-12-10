@@ -17,7 +17,7 @@
         :style="{ backgroundImage: `url(${ASSETS.background})` }"
       >
         <div
-          v-for="(pos, i) in HOLE_POSITIONS"
+          v-for="(pos, i) in holePositions"
           :key="i"
           class="hole"
           :style="{ left: `${pos.x}%`, top: `${pos.y}%`, zIndex: pos.z }"
@@ -77,7 +77,8 @@
           <template v-if="phase === 'ready'">
             <p class="panel__title">打擊有周界的地鼠！</p>
             <p class="panel__text">
-              點一下外框沒有缺口的圖形。打到 {{ passScore }} 個就過關。
+              {{ paceText }}。點一下外框沒有缺口的圖形，打到
+              {{ passScore }} 個就過關。
             </p>
             <button type="button" class="panel__btn" @click="startRound">
               開始
@@ -102,7 +103,6 @@
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
 import { getGameAssets, getSystemEffectAssets } from "@/lib/get-assets.js";
 
-const HOLE_COUNT = 6;
 const ASSETS = {
   background: getGameAssets("MA4062", "MA4062_background.png"),
   board: getGameAssets("MA4062", "MA4062_board.png"),
@@ -111,19 +111,36 @@ const ASSETS = {
 };
 // 土堆左上角位置（%）：後排在上、前排在下且與後排交錯，前排蓋在後排前面
 // 土堆寬是草地的 18%（高 27%），放大後兩排仍放得下
-const HOLE_POSITIONS = [
-  { x: 1.5, y: 43, z: 1 },
-  { x: 33.9, y: 43, z: 1 },
-  { x: 66.3, y: 43, z: 1 },
-  { x: 17.7, y: 73, z: 2 },
-  { x: 50.1, y: 73, z: 2 },
-  { x: 82, y: 73, z: 2 },
-];
+// 依該關的洞數選排法（3、4、6 個）
+const LAYOUTS = {
+  3: [
+    { x: 9, y: 58, z: 1 },
+    { x: 41, y: 58, z: 1 },
+    { x: 73, y: 58, z: 1 },
+  ],
+  4: [
+    { x: 17.7, y: 43, z: 1 },
+    { x: 64.3, y: 43, z: 1 },
+    { x: 1.5, y: 73, z: 2 },
+    { x: 80.5, y: 73, z: 2 },
+  ],
+  6: [
+    { x: 1.5, y: 43, z: 1 },
+    { x: 33.9, y: 43, z: 1 },
+    { x: 66.3, y: 43, z: 1 },
+    { x: 17.7, y: 73, z: 2 },
+    { x: 50.1, y: 73, z: 2 },
+    { x: 82, y: 73, z: 2 },
+  ],
+};
 const RISE_MS = 300;
-// 節奏（參考 MA3076）：同時最多 2 張，約 1.5～2.2 秒出一張，每張停留 3.5～5 秒
-const MAX_VISIBLE = 2;
-const SPAWN_MS = [1500, 2200];
-const STAY_MS = [3500, 5000];
+// 沒有設定時的節奏（參考 MA3076）：同時最多 2 張，約 1.5～2.2 秒出一張，每張停留 3.5～5 秒
+const DEFAULT_PACE = {
+  holes: 6,
+  maxVisible: 2,
+  spawnMs: [1500, 2200],
+  stayMs: [3500, 5000],
+};
 // 打中第 passScore 個有周界的圖形後，等勾勾回饋播完再結束
 const FINISH_MS = 600;
 const rand = (min, max) => min + Math.random() * (max - min);
@@ -132,7 +149,9 @@ const rand = (min, max) => min + Math.random() * (max - min);
 // 題目 { items: [{ file, closed }] }：正式圖庫 src/assets/games/MA2133/（Y_*＝有周界、N_*＝沒有周界），
 // closed＝外框完整閉合（有周界），依來源資料夾分類判分。
 // 打中有周界的圖形才累計；打到有缺口的給答錯回饋、不加分；沒有時間限制、不扣愛心。
-// 累計打中 passScore 個就停止出題並過關（之後的點擊不會再加分）
+// 累計打中 passScore 個就停止出題並過關（之後的點擊不會再加分）。
+// 每關可設定難度 { holes: 3｜4｜6, maxVisible, spawnMs: [最短, 最長], stayMs: [最短, 最長] }：
+// 洞越多、同時出現越多、出現越快、停留越短就越難
 export default {
   name: "MA2133",
   props: {
@@ -145,13 +164,13 @@ export default {
   data() {
     return {
       ASSETS,
-      HOLE_POSITIONS,
-      holes: Array(HOLE_COUNT).fill(null),
+      holes: [],
       phase: "ready",
       hits: 0,
       misses: 0,
       passed: false,
       wrongMsg: "",
+      openStreak: 0,
       keySeq: 0,
     };
   },
@@ -161,6 +180,16 @@ export default {
     },
     hintText() {
       return this.gameConfig?.Hint || "沒有缺口的圖形，就有周界。";
+    },
+    pace() {
+      return { ...DEFAULT_PACE, ...this.gameData };
+    },
+    holePositions() {
+      return LAYOUTS[this.pace.holes] || LAYOUTS[6];
+    },
+    paceText() {
+      const fast = this.pace.stayMs[1] <= 3000;
+      return `這一關有 ${this.holePositions.length} 個洞${fast ? "，地鼠跑得比較快" : ""}`;
     },
     passScore() {
       return this.gameConfig?.PassScore ?? 5;
@@ -192,24 +221,27 @@ export default {
     },
     startRound() {
       this.clearTimers();
-      this.holes = Array(HOLE_COUNT).fill(null);
+      this.holes = Array(this.holePositions.length).fill(null);
       this.hits = 0;
       this.misses = 0;
       this.passed = false;
       this.wrongMsg = "";
+      this.openStreak = 0;
       this.phase = "playing";
       this.spawn();
     },
-    // 隨機找空洞放題卡，隨機停留後縮回；同時最多 MAX_VISIBLE 張
+    // 隨機找空洞放題卡，隨機停留後縮回；同時最多 pace.maxVisible 張
     spawn() {
       if (this.phase !== "playing") return;
       const visible = this.holes.filter(Boolean).length;
       const empty = this.holes
         .map((h, i) => (h ? -1 : i))
         .filter((i) => i >= 0);
-      if (visible < MAX_VISIBLE && empty.length) {
+      if (visible < this.pace.maxVisible && empty.length) {
         const index = empty[Math.floor(Math.random() * empty.length)];
-        const want = Math.random() < 0.5;
+        // 稍微偏向有周界；連續 2 張沒有周界後，下一張一定有周界，避免等太久
+        const want = this.openStreak >= 2 || Math.random() < 0.6;
+        this.openStreak = want ? 0 : this.openStreak + 1;
         const pool = this.items.filter((it) => it.closed === want);
         const list = pool.length ? pool : this.items;
         const item = list[Math.floor(Math.random() * list.length)];
@@ -222,10 +254,10 @@ export default {
           () => {
             if (!this.holes[index]?.result) this.lower(index, key);
           },
-          rand(...STAY_MS)
+          rand(...this.pace.stayMs)
         );
       }
-      this.later(this.spawn, rand(...SPAWN_MS));
+      this.later(this.spawn, rand(...this.pace.spawnMs));
     },
     raise(index, key) {
       const hole = this.holes[index];
@@ -293,7 +325,7 @@ export default {
       this.phase = "done";
       this.passed = this.hits >= this.passScore;
       this.later(() => {
-        this.holes = Array(HOLE_COUNT).fill(null);
+        this.holes = Array(this.holePositions.length).fill(null);
       }, 600);
       if (this.passed) {
         this.$emit("play-effect", "CorrectSound");

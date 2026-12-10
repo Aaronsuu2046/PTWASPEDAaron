@@ -1,7 +1,7 @@
 {
   "id": "MA2133",
   "GameType": "SelfDefine",
-  "TotalLevel": 1,
+  "TotalLevel": 5,
   "IntroText": {
     "Type": "PlainText",
     "Content": "打擊有周界的地鼠"
@@ -14,6 +14,294 @@
     [
       {
         "code": "1-1",
+        "holes": 3,
+        "maxVisible": 1,
+        "spawnMs": [1800, 2400],
+        "stayMs": [4500, 6000],
+        "items": [
+          {
+            "file": "Y_1.png",
+            "closed": true
+          },
+          {
+            "file": "Y_2.png",
+            "closed": true
+          },
+          {
+            "file": "Y_3.png",
+            "closed": true
+          },
+          {
+            "file": "Y_4.png",
+            "closed": true
+          },
+          {
+            "file": "Y_5.png",
+            "closed": true
+          },
+          {
+            "file": "Y_6.png",
+            "closed": true
+          },
+          {
+            "file": "Y_7.png",
+            "closed": true
+          },
+          {
+            "file": "Y_8.png",
+            "closed": true
+          },
+          {
+            "file": "Y_9.png",
+            "closed": true
+          },
+          {
+            "file": "Y_10.png",
+            "closed": true
+          },
+          {
+            "file": "N_1.png",
+            "closed": false
+          },
+          {
+            "file": "N_2.png",
+            "closed": false
+          },
+          {
+            "file": "N_3.png",
+            "closed": false
+          },
+          {
+            "file": "N_4.png",
+            "closed": false
+          },
+          {
+            "file": "N_5.png",
+            "closed": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "holes": 4,
+        "maxVisible": 2,
+        "spawnMs": [1500, 2200],
+        "stayMs": [3500, 5000],
+        "items": [
+          {
+            "file": "Y_1.png",
+            "closed": true
+          },
+          {
+            "file": "Y_2.png",
+            "closed": true
+          },
+          {
+            "file": "Y_3.png",
+            "closed": true
+          },
+          {
+            "file": "Y_4.png",
+            "closed": true
+          },
+          {
+            "file": "Y_5.png",
+            "closed": true
+          },
+          {
+            "file": "Y_6.png",
+            "closed": true
+          },
+          {
+            "file": "Y_7.png",
+            "closed": true
+          },
+          {
+            "file": "Y_8.png",
+            "closed": true
+          },
+          {
+            "file": "Y_9.png",
+            "closed": true
+          },
+          {
+            "file": "Y_10.png",
+            "closed": true
+          },
+          {
+            "file": "N_1.png",
+            "closed": false
+          },
+          {
+            "file": "N_2.png",
+            "closed": false
+          },
+          {
+            "file": "N_3.png",
+            "closed": false
+          },
+          {
+            "file": "N_4.png",
+            "closed": false
+          },
+          {
+            "file": "N_5.png",
+            "closed": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "holes": 4,
+        "maxVisible": 2,
+        "spawnMs": [1000, 1500],
+        "stayMs": [2300, 3000],
+        "items": [
+          {
+            "file": "Y_1.png",
+            "closed": true
+          },
+          {
+            "file": "Y_2.png",
+            "closed": true
+          },
+          {
+            "file": "Y_3.png",
+            "closed": true
+          },
+          {
+            "file": "Y_4.png",
+            "closed": true
+          },
+          {
+            "file": "Y_5.png",
+            "closed": true
+          },
+          {
+            "file": "Y_6.png",
+            "closed": true
+          },
+          {
+            "file": "Y_7.png",
+            "closed": true
+          },
+          {
+            "file": "Y_8.png",
+            "closed": true
+          },
+          {
+            "file": "Y_9.png",
+            "closed": true
+          },
+          {
+            "file": "Y_10.png",
+            "closed": true
+          },
+          {
+            "file": "N_1.png",
+            "closed": false
+          },
+          {
+            "file": "N_2.png",
+            "closed": false
+          },
+          {
+            "file": "N_3.png",
+            "closed": false
+          },
+          {
+            "file": "N_4.png",
+            "closed": false
+          },
+          {
+            "file": "N_5.png",
+            "closed": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "holes": 6,
+        "maxVisible": 2,
+        "spawnMs": [1100, 1600],
+        "stayMs": [2500, 3000],
+        "items": [
+          {
+            "file": "Y_1.png",
+            "closed": true
+          },
+          {
+            "file": "Y_2.png",
+            "closed": true
+          },
+          {
+            "file": "Y_3.png",
+            "closed": true
+          },
+          {
+            "file": "Y_4.png",
+            "closed": true
+          },
+          {
+            "file": "Y_5.png",
+            "closed": true
+          },
+          {
+            "file": "Y_6.png",
+            "closed": true
+          },
+          {
+            "file": "Y_7.png",
+            "closed": true
+          },
+          {
+            "file": "Y_8.png",
+            "closed": true
+          },
+          {
+            "file": "Y_9.png",
+            "closed": true
+          },
+          {
+            "file": "Y_10.png",
+            "closed": true
+          },
+          {
+            "file": "N_1.png",
+            "closed": false
+          },
+          {
+            "file": "N_2.png",
+            "closed": false
+          },
+          {
+            "file": "N_3.png",
+            "closed": false
+          },
+          {
+            "file": "N_4.png",
+            "closed": false
+          },
+          {
+            "file": "N_5.png",
+            "closed": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "holes": 6,
+        "maxVisible": 3,
+        "spawnMs": [800, 1200],
+        "stayMs": [1800, 2400],
         "items": [
           {
             "file": "Y_1.png",
