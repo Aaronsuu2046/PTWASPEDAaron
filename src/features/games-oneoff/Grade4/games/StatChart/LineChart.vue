@@ -84,6 +84,68 @@
       :data-point="i"
       :data-value="v"
     />
+    <!-- 選填第二條線（例如最低溫） -->
+    <template v-if="values2">
+      <polyline
+        :points="values2.map((v, i) => `${xpos(i)},${ypos(v)}`).join(' ')"
+        fill="none"
+        :stroke="color2"
+        stroke-width="4"
+        stroke-linejoin="round"
+        pointer-events="none"
+      />
+      <circle
+        v-for="(v, i) in values2"
+        :key="`q${i}`"
+        :cx="xpos(i)"
+        :cy="ypos(v)"
+        r="6"
+        :fill="color2"
+        stroke="#ffffff"
+        stroke-width="2"
+        :data-point2="i"
+        :data-value="v"
+      />
+    </template>
+    <!-- 選填：在點旁邊標數值 -->
+    <template v-if="showValues">
+      <text
+        v-for="(v, i) in values"
+        :key="`tv${i}`"
+        :x="xpos(i)"
+        :y="ypos(v) - 11"
+        class="val"
+        :fill="color"
+      >
+        {{ v }}
+      </text>
+      <template v-if="values2">
+        <text
+          v-for="(v, i) in values2"
+          :key="`tw${i}`"
+          :x="xpos(i)"
+          :y="ypos(v) + 26"
+          class="val"
+          :fill="color2"
+        >
+          {{ v }}
+        </text>
+      </template>
+    </template>
+    <!-- 選填圖例 -->
+    <g v-if="legend.length">
+      <g v-for="(name, j) in legend" :key="`lg${j}`">
+        <line
+          :x1="PR - 170 + j * 90"
+          y1="10"
+          :x2="PR - 146 + j * 90"
+          y2="10"
+          :stroke="j ? color2 : color"
+          stroke-width="4"
+        />
+        <text :x="PR - 140 + j * 90" y="16" class="legend">{{ name }}</text>
+      </g>
+    </g>
     <text
       v-for="(l, i) in labels"
       :key="`l${i}`"
@@ -105,7 +167,7 @@ const PR = W - 30;
 const PT = 18;
 const PB = H - 46;
 
-// 統計圖共用的折線圖（MA40A4）
+// 統計圖共用的折線圖（MA40A4、MA40A5）
 // labels：橫軸各點的名稱；values：各點數量；yMin～yMax 是縱軸範圍，step 是每一小格的量，
 // labelEvery 是每幾格標一次刻度；yMin 大於 0 時縱軸底部畫波浪線（省略 0～yMin）
 export default {
@@ -118,6 +180,11 @@ export default {
     step: { type: Number, default: 1 },
     labelEvery: { type: Number, default: 5 },
     color: { type: String, default: "#e53935" },
+    // 選填：第二條線的數值與顏色、點旁標數值、圖例名稱（不給時和原本一樣只有一條線）
+    values2: { type: Array, default: null },
+    color2: { type: String, default: "#1e88e5" },
+    showValues: { type: Boolean, default: false },
+    legend: { type: Array, default: () => [] },
   },
   data() {
     return { W, H, PL, PR, PT, PB };
@@ -167,6 +234,18 @@ export default {
   font-weight: 700;
   fill: #263238;
   text-anchor: middle;
+}
+
+.val {
+  font-size: 17px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+.legend {
+  font-size: 16px;
+  font-weight: 700;
+  fill: #263238;
 }
 
 .cat--dense {
