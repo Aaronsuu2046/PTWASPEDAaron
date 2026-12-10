@@ -200,6 +200,8 @@ const COLORS = {
 };
 // 圖形隨機轉一個角度，讓學生練習把尺轉到不同方向
 const TILTS = [-30, -15, 0, 15, 30];
+// 題目有 rotate（第 5 關）：一定要轉，底邊（紅邊）不能和畫面底部平行
+const ROTATED_TILTS = [-35, -25, 25, 35];
 const DRAG_THRESHOLD = 6;
 
 const rotate = ([x, y], deg) => {
@@ -208,7 +210,7 @@ const rotate = ([x, y], deg) => {
 };
 
 // 圖形驗證所－旋轉尺量邊長
-// 題目 { code, question, kind, shape: "triangle"｜"rect", edges: [{ color, cm }], answer: "是"｜"不是" }
+// 題目 { code, question, kind, shape: "triangle"｜"rect", edges: [{ color, cm }], answer: "是"｜"不是", rotate? }
 // 三角形依紅、藍、黃三邊長構圖；四邊形四個直角，紅、紫、藍、黃依周界順序排列。
 // 圖上不標長度，用 0～10 公分的尺量：拖尺身移動、拖圓鈕或按「轉」旋轉，點一下彩色的邊尺會自動對準。
 // 量尺只是輔助，送出時判「是／不是」
@@ -302,7 +304,8 @@ export default {
   },
   methods: {
     reset() {
-      this.tilt = TILTS[Math.floor(Math.random() * TILTS.length)];
+      const tilts = this.gameData.rotate ? ROTATED_TILTS : TILTS;
+      this.tilt = tilts[Math.floor(Math.random() * tilts.length)];
       this.resetRuler();
       this.picked = null;
       this.wrongPick = null;
