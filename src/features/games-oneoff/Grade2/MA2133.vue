@@ -40,9 +40,12 @@
               @pointerdown.prevent="whack(i)"
             >
               <span class="mole__card">
-                <PerimeterShape
-                  :shape="holes[i].item.shape"
-                  :closed="holes[i].item.closed"
+                <img
+                  :src="imageOf(holes[i].item.file)"
+                  :alt="holes[i].item.file"
+                  class="mole__shape"
+                  :data-file="holes[i].item.file"
+                  draggable="false"
                 />
                 <span v-if="holes[i].result === 'hit'" class="mole__mark"
                   >✔</span
@@ -98,7 +101,6 @@
 <script>
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
 import { getGameAssets, getSystemEffectAssets } from "@/lib/get-assets.js";
-import PerimeterShape, { SHAPES } from "./components/PerimeterShape.vue";
 
 const HOLE_COUNT = 6;
 const ASSETS = {
@@ -127,12 +129,12 @@ const FINISH_MS = 600;
 const rand = (min, max) => min + Math.random() * (max - min);
 
 // 哪些圖形有周界？－打地鼠（地鼠、土堆、草地沿用 MA4062 的圖與出題節奏）
-// 題目 { items: [{ shape, closed }] }：closed＝外框完整閉合（有周界）。
+// 題目 { items: [{ file, closed }] }：正式圖庫 src/assets/games/MA2133/（Y_*＝有周界、N_*＝沒有周界），
+// closed＝外框完整閉合（有周界），依來源資料夾分類判分。
 // 打中有周界的圖形才累計；打到有缺口的給答錯回饋、不加分；沒有時間限制、不扣愛心。
 // 累計打中 passScore 個就停止出題並過關（之後的點擊不會再加分）
 export default {
   name: "MA2133",
-  components: { PerimeterShape },
   props: {
     gameData: { type: Object, required: true },
     gameId: { type: String, required: true },
@@ -251,14 +253,16 @@ export default {
         // 無法播放音效時不影響遊戲
       }
     },
+    imageOf(file) {
+      return getGameAssets("MA2133", file);
+    },
     whack(index) {
       const hole = this.holes[index];
       if (this.phase !== "playing" || !hole || !hole.up || hole.result) return;
       const ok = hole.item.closed;
       this.setHole(index, { ...hole, result: ok ? "hit" : "miss" });
-      const name = SHAPES[hole.item.shape]?.name || hole.item.shape;
       this.$emit("add-record", [
-        `${ok ? "" : "有缺口的"}${name}：${ok ? "有" : "沒有"}周界`,
+        `${hole.item.file}：${ok ? "有" : "沒有"}周界`,
         "點擊",
         ok ? "正確" : "錯誤",
       ]);
@@ -268,7 +272,7 @@ export default {
         this.playSound("CorrectAnswer.mp3");
       } else {
         this.misses += 1;
-        this.wrongMsg = `這個${name}的外框有缺口，沒有周界喔！`;
+        this.wrongMsg = "這個圖形的外框有缺口，沒有周界喔！";
         this.later(() => {
           this.wrongMsg = "";
         }, 2500);
@@ -435,6 +439,17 @@ export default {
     border: 5px solid #8d6e63;
     border-radius: 16px;
     box-shadow: 0 4px 0 #6d4c41;
+  }
+
+  // 圖片固定在題卡內等比縮放，瘦高的圖不會把題卡撐高
+  &__shape {
+    position: absolute;
+    inset: 8%;
+    width: 84%;
+    height: 84%;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
   }
 
   &__body {
