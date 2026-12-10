@@ -1,0 +1,445 @@
+{
+  "id": "MA41A3",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "數一數，用了幾個積木？"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1",
+        "ask": "大",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目1-甲.PNG",
+            "count": 2
+          },
+          {
+            "name": "乙",
+            "img": "題目1-乙.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "5",
+        "ask": "大",
+        "answer": "丙",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目5-甲.PNG",
+            "count": 2
+          },
+          {
+            "name": "丙",
+            "img": "題目5-丙.PNG",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "code": "9",
+        "ask": "小",
+        "answer": "戊",
+        "shapes": [
+          {
+            "name": "丙",
+            "img": "題目9-丙.PNG",
+            "count": 7
+          },
+          {
+            "name": "戊",
+            "img": "題目9-戊.PNG",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "code": "13",
+        "ask": "小",
+        "answer": "丙",
+        "shapes": [
+          {
+            "name": "丙",
+            "img": "題目13-丙.PNG",
+            "count": 3
+          },
+          {
+            "name": "己",
+            "img": "題目13-己.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "17",
+        "ask": "大",
+        "answer": "戊",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目17-甲.PNG",
+            "count": 3
+          },
+          {
+            "name": "戊",
+            "img": "題目17-戊.PNG",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "code": "21",
+        "ask": "小",
+        "answer": "甲",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目21-甲.PNG",
+            "count": 2
+          },
+          {
+            "name": "丁",
+            "img": "題目21-丁.PNG",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "code": "25",
+        "ask": "大",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "乙",
+            "img": "題目25-乙.PNG",
+            "count": 4
+          },
+          {
+            "name": "戊",
+            "img": "題目25-戊.PNG",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2",
+        "ask": "大",
+        "answer": "丁",
+        "shapes": [
+          {
+            "name": "丙",
+            "img": "題目2-丙.PNG",
+            "count": 5
+          },
+          {
+            "name": "丁",
+            "img": "題目2-丁.PNG",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "code": "6",
+        "ask": "大",
+        "answer": "丁",
+        "shapes": [
+          {
+            "name": "戊",
+            "img": "題目6-戊.PNG",
+            "count": 3
+          },
+          {
+            "name": "丁",
+            "img": "題目6-丁.PNG",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "code": "10",
+        "ask": "小",
+        "answer": "丁",
+        "shapes": [
+          {
+            "name": "丙",
+            "img": "題目10-丙.PNG",
+            "count": 7
+          },
+          {
+            "name": "丁",
+            "img": "題目10-丁.PNG",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "code": "14",
+        "ask": "小",
+        "answer": "丁",
+        "shapes": [
+          {
+            "name": "戊",
+            "img": "題目14-戊.PNG",
+            "count": 5
+          },
+          {
+            "name": "丁",
+            "img": "題目14-丁.PNG",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "code": "18",
+        "ask": "大",
+        "answer": "戊",
+        "shapes": [
+          {
+            "name": "乙",
+            "img": "題目18-乙.PNG",
+            "count": 4
+          },
+          {
+            "name": "戊",
+            "img": "題目18-戊.PNG",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "code": "22",
+        "ask": "小",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "乙",
+            "img": "題目22-乙.PNG",
+            "count": 4
+          },
+          {
+            "name": "戊",
+            "img": "題目22-戊.PNG",
+            "count": 5
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3",
+        "ask": "大",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "戊",
+            "img": "題目3-戊.PNG",
+            "count": 3
+          },
+          {
+            "name": "乙",
+            "img": "題目3-乙.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "7",
+        "ask": "小",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目7-甲.PNG",
+            "count": 5
+          },
+          {
+            "name": "乙",
+            "img": "題目7-乙.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "11",
+        "ask": "小",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "乙",
+            "img": "題目11-乙.PNG",
+            "count": 4
+          },
+          {
+            "name": "丙",
+            "img": "題目11-丙.PNG",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "code": "15",
+        "ask": "大",
+        "answer": "己",
+        "shapes": [
+          {
+            "name": "丁",
+            "img": "題目15-丁.PNG",
+            "count": 3
+          },
+          {
+            "name": "己",
+            "img": "題目15-己.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "19",
+        "ask": "大",
+        "answer": "戊",
+        "shapes": [
+          {
+            "name": "戊",
+            "img": "題目19-戊.PNG",
+            "count": 5
+          },
+          {
+            "name": "己",
+            "img": "題目19-己.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "23",
+        "ask": "小",
+        "answer": "己",
+        "shapes": [
+          {
+            "name": "丙",
+            "img": "題目23-丙.PNG",
+            "count": 5
+          },
+          {
+            "name": "己",
+            "img": "題目23-己.PNG",
+            "count": 4
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "4",
+        "ask": "大",
+        "answer": "戊",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目4-甲.PNG",
+            "count": 2
+          },
+          {
+            "name": "戊",
+            "img": "題目4-戊.PNG",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "code": "8",
+        "ask": "小",
+        "answer": "甲",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目8-甲.PNG",
+            "count": 5
+          },
+          {
+            "name": "丙",
+            "img": "題目8-丙.PNG",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "code": "12",
+        "ask": "小",
+        "answer": "甲",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目12-甲.PNG",
+            "count": 3
+          },
+          {
+            "name": "乙",
+            "img": "題目12-乙.PNG",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "code": "16",
+        "ask": "大",
+        "answer": "戊",
+        "shapes": [
+          {
+            "name": "丙",
+            "img": "題目16-丙.PNG",
+            "count": 3
+          },
+          {
+            "name": "戊",
+            "img": "題目16-戊.PNG",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "code": "20",
+        "ask": "大",
+        "answer": "乙",
+        "shapes": [
+          {
+            "name": "乙",
+            "img": "題目20-乙.PNG",
+            "count": 4
+          },
+          {
+            "name": "丙",
+            "img": "題目20-丙.PNG",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "code": "24",
+        "ask": "大",
+        "answer": "丁",
+        "shapes": [
+          {
+            "name": "甲",
+            "img": "題目24-甲.PNG",
+            "count": 3
+          },
+          {
+            "name": "丁",
+            "img": "題目24-丁.PNG",
+            "count": 6
+          }
+        ]
+      }
+    ]
+  ]
+}
