@@ -145,6 +145,7 @@
       ref="calculatorTool"
       :visible="calculatorToolVisible"
       :grade="Number(Grade) || 0"
+      :place-value-board="GameConfig?.placeValueBoard || null"
       @close="calculatorToolVisible = false"
       @save-canvas="saveCanvasBackground"
     />
