@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">梯形與一條對角線</title>
+<path d="M85 31 L202 31 L202 117 L30 117 Z" fill="#fce7a0" stroke="#314863" stroke-width="2.8" />
+<path d="M85 31 L202 117" fill="none" stroke="#9d5725" stroke-width="3" stroke-dasharray="8 5"/>
+</svg>

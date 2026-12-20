@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">平行四邊形與一條對角線</title>
+<path d="M65 31 L211 31 L177 117 L31 117 Z" fill="#fce7a0" stroke="#314863" stroke-width="2.8" />
+<path d="M65 31 L177 117" fill="none" stroke="#9d5725" stroke-width="3" stroke-dasharray="8 5"/>
+</svg>

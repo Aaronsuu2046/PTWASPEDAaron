@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">複合圖形 1-3，尺寸單位為公分</title>
+<path d="M240.278 60 L322.5 60 L322.5 245 L137.5 245 L137.5 142.222 L240.278 142.222 Z" fill="#d9cef0" stroke="#314863" stroke-width="2.8" />
+<path d="M240.28 60.00 L240.28 37.00 M322.50 60.00 L322.50 37.00 M240.28 42.00 L322.50 42.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="281.39" y="35.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">4</text>
+<path d="M322.50 60.00 L345.50 60.00 M322.50 142.22 L345.50 142.22 M340.50 60.00 L340.50 142.22" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="355.50" y="107.11" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">4</text>
+<path d="M137.50 142.22 L114.50 142.22 M137.50 245.00 L114.50 245.00 M119.50 142.22 L119.50 245.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="104.50" y="199.61" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">5</text>
+<path d="M137.50 245.00 L137.50 268.00 M322.50 245.00 L322.50 268.00 M137.50 263.00 L322.50 263.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="230.00" y="278.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">9</text>
+<text x="230.00" y="316.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">cm</text>
+</svg>
