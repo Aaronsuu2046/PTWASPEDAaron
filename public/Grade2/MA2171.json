@@ -1,0 +1,240 @@
+{
+  "id": "MA2171",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "把衣物掛到指定的衣桿上"
+  },
+  "GameConfig": {
+    "Hint": "把衣物掛到對應的標籤衣桿上"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "rails": [
+          {
+            "label": "上半身",
+            "items": ["Tshirt01.png", "Tshirt02.png", "sleeves04.png"]
+          },
+          {
+            "label": "下半身",
+            "items": [
+              "short04.png",
+              "short01.png",
+              "pants03.png",
+              "short03.png"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1-2",
+        "rails": [
+          {
+            "label": "上半身",
+            "items": ["sleeves02.png", "sleeves03.png", "Tshirt02.png"]
+          },
+          {
+            "label": "下半身",
+            "items": [
+              "pants02.png",
+              "pants05.png",
+              "short02.png",
+              "short04.png"
+            ]
+          }
+        ]
+      },
+      {
+        "code": "1-3",
+        "rails": [
+          {
+            "label": "上半身",
+            "items": [
+              "sleeves01.png",
+              "Tshirt02.png",
+              "sleeves03.png",
+              "sleeves04.png"
+            ]
+          },
+          {
+            "label": "下半身",
+            "items": ["pants05.png", "pants02.png", "short04.png"]
+          }
+        ]
+      },
+      {
+        "code": "1-4",
+        "rails": [
+          {
+            "label": "上半身",
+            "items": [
+              "sleeves04.png",
+              "Tshirt04.png",
+              "Tshirt05.png",
+              "sleeves01.png"
+            ]
+          },
+          {
+            "label": "下半身",
+            "items": ["short03.png", "pants01.png", "short01.png"]
+          }
+        ]
+      },
+      {
+        "code": "1-5",
+        "rails": [
+          {
+            "label": "上半身",
+            "items": ["Tshirt03.png", "Tshirt01.png", "Tshirt02.png"]
+          },
+          {
+            "label": "下半身",
+            "items": [
+              "short02.png",
+              "pants03.png",
+              "short04.png",
+              "short03.png"
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "rails": [
+          {
+            "label": "長袖",
+            "items": ["sleeves01.png", "sleeves02.png"]
+          },
+          {
+            "label": "短袖",
+            "items": ["Tshirt01.png", "Tshirt05.png"]
+          }
+        ]
+      },
+      {
+        "code": "2-2",
+        "rails": [
+          {
+            "label": "長袖",
+            "items": ["sleeves03.png", "sleeves04.png"]
+          },
+          {
+            "label": "短袖",
+            "items": ["Tshirt03.png", "Tshirt04.png"]
+          }
+        ]
+      },
+      {
+        "code": "2-3",
+        "rails": [
+          {
+            "label": "長袖",
+            "items": ["sleeves04.png", "sleeves02.png"]
+          },
+          {
+            "label": "短袖",
+            "items": ["Tshirt03.png", "Tshirt01.png"]
+          }
+        ]
+      },
+      {
+        "code": "2-4",
+        "rails": [
+          {
+            "label": "長袖",
+            "items": ["sleeves03.png", "sleeves01.png"]
+          },
+          {
+            "label": "短袖",
+            "items": ["Tshirt02.png", "Tshirt05.png"]
+          }
+        ]
+      },
+      {
+        "code": "2-5",
+        "rails": [
+          {
+            "label": "長袖",
+            "items": ["sleeves04.png", "sleeves01.png"]
+          },
+          {
+            "label": "短袖",
+            "items": ["Tshirt01.png", "Tshirt04.png"]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "rails": [
+          {
+            "label": "短褲",
+            "items": ["short04.png", "short03.png"]
+          },
+          {
+            "label": "長褲",
+            "items": ["pants05.png", "pants03.png"]
+          }
+        ]
+      },
+      {
+        "code": "3-2",
+        "rails": [
+          {
+            "label": "短褲",
+            "items": ["short02.png", "short03.png"]
+          },
+          {
+            "label": "長褲",
+            "items": ["pants01.png", "pants02.png"]
+          }
+        ]
+      },
+      {
+        "code": "3-3",
+        "rails": [
+          {
+            "label": "短褲",
+            "items": ["short01.png", "short04.png"]
+          },
+          {
+            "label": "長褲",
+            "items": ["pants01.png", "pants05.png"]
+          }
+        ]
+      },
+      {
+        "code": "3-4",
+        "rails": [
+          {
+            "label": "短褲",
+            "items": ["short04.png", "short02.png"]
+          },
+          {
+            "label": "長褲",
+            "items": ["pants02.png", "pants03.png"]
+          }
+        ]
+      },
+      {
+        "code": "3-5",
+        "rails": [
+          {
+            "label": "短褲",
+            "items": ["short01.png", "short02.png"]
+          },
+          {
+            "label": "長褲",
+            "items": ["pants01.png", "pants02.png"]
+          }
+        ]
+      }
+    ]
+  ]
+}
