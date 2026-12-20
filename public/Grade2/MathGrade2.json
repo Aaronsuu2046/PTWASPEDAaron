@@ -702,6 +702,47 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "標籤我來貼",
+            "Games": [
+              {
+                "id": "MA2143",
+                "Name": "標籤我來貼",
+                "Description": "看月曆拖曳製造與有效日期",
+                "Img": "MA2143.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "5 - 乘法",
+        "Section": [
+          {
+            "Title": "10 的乘法",
+            "Games": [
+              {
+                "id": "MA2151",
+                "Name": "10 的乘法",
+                "Description": "硬幣密碼鎖與乘法表",
+                "Img": "MA2151.png",
+                "status": "ready"
+              }
+            ]
+          },
+          {
+            "Title": "0 與 1 乘法狂飆賽",
+            "Games": [
+              {
+                "id": "MA2152",
+                "Name": "0 與 1 乘法狂飆賽",
+                "Description": "雙車道選答",
+                "Img": "MA2152.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
