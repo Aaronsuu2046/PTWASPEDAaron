@@ -880,6 +880,23 @@
             ]
           }
         ]
+      },
+      {
+        "Title": "9 - 分數",
+        "Section": [
+          {
+            "Title": "平分成 2 份",
+            "Games": [
+              {
+                "id": "MA2191",
+                "Name": "平分成 2 份",
+                "Description": "選取平分的切線",
+                "Img": "MA2191.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
       }
     ]
   }
