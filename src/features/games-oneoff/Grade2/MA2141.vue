@@ -8,9 +8,7 @@
       <!-- 年曆：點一下放大查閱 -->
       <div class="calendar-panel">
         <div class="calendar-head">
-          <span class="calendar-head__year" data-year
-            >民國 {{ rocYear }} 年（西元 {{ year }} 年）</span
-          >
+          <span class="calendar-head__tip">點月份可以放大看</span>
           <button
             type="button"
             class="zoom-btn"
@@ -20,17 +18,24 @@
             🔍 放大
           </button>
         </div>
-        <div class="year-grid" data-year-grid>
-          <button
-            v-for="m in 12"
-            :key="m"
-            type="button"
-            class="year-grid__cell"
-            :aria-label="`放大 ${m} 月`"
-            @click="openZoom(m)"
-          >
-            <MonthCalendar :year="year" :month="m" />
-          </button>
+        <div class="calendar-fit">
+          <div class="calendar-img" data-year-grid>
+            <img
+              :src="calendarSrc"
+              alt="中華民國 115 年（西元 2026 年）年曆"
+              draggable="false"
+            />
+            <button
+              v-for="m in 12"
+              :key="m"
+              type="button"
+              class="month-zone"
+              :style="zoneStyle(m)"
+              :aria-label="`放大 ${m} 月`"
+              :data-month-zone="m"
+              @click="openZoom(m)"
+            />
+          </div>
         </div>
       </div>
 
@@ -83,9 +88,9 @@
             >
               ← 看全年
             </button>
-            <span class="zoom__title"
-              >民國 {{ rocYear }} 年（西元 {{ year }} 年）</span
-            >
+            <span class="zoom__title">{{
+              zoomMonth ? `${zoomMonth} 月` : "點月份可以看大圖"
+            }}</span>
             <button
               type="button"
               class="zoom__btn zoom__btn--close"
@@ -116,17 +121,24 @@
               ▶
             </button>
           </div>
-          <div v-else class="zoom__grid">
-            <button
-              v-for="m in 12"
-              :key="m"
-              type="button"
-              class="year-grid__cell"
-              :data-zoom-month="m"
-              @click="zoomMonth = m"
-            >
-              <MonthCalendar :year="year" :month="m" large />
-            </button>
+          <div v-else class="calendar-fit zoom__full">
+            <div class="calendar-img">
+              <img
+                :src="calendarSrc"
+                alt="中華民國 115 年（西元 2026 年）年曆"
+                draggable="false"
+              />
+              <button
+                v-for="m in 12"
+                :key="m"
+                type="button"
+                class="month-zone"
+                :style="zoneStyle(m)"
+                :aria-label="`看 ${m} 月`"
+                :data-zoom-month="m"
+                @click="zoomMonth = m"
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -136,13 +148,18 @@
 
 <script>
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
+import { getGameAssets } from "@/lib/get-assets.js";
 import MonthCalendar from "./components/MonthCalendar.vue";
 
 const LETTERS = ["A", "B"];
 
+// 官方年曆圖（736×520）上 12 個月的位置（%）：上排 1～6 月、下排 7～12 月
+const ZONE = { left: 2.4, colW: 15.85, top: [23, 60.5], height: [35.5, 38] };
+
 // 年曆大揭密：看同一張民國 115 年（西元 2026 年）的 12 個月年曆，二選一後按送出判定
 // 題目 { code, question, options: [A, B], answer }；選擇可更換，送出才判定
-// 年曆依 GameConfig.Year 用真實日期排出（星期日為首欄），可點年曆放大，放大後可再點月份看單月
+// 年曆用行政院人事行政總處的官方圖（GameConfig.CalendarImage，放在 src/assets/games/MA2141/）
+// 點年曆或「放大」看大圖；點某個月（圖上的透明熱區）會用 GameConfig.Year 的真實日期畫出單月大圖，字比原圖清楚
 // 選填 GameConfig.WrongHint：答錯時的提示
 export default {
   name: "MA2141",
@@ -172,8 +189,11 @@ export default {
     year() {
       return this.gameConfig?.Year || 2026;
     },
-    rocYear() {
-      return this.year - 1911;
+    calendarSrc() {
+      return getGameAssets(
+        "MA2141",
+        this.gameConfig?.CalendarImage || "calendar115.png"
+      );
     },
     levelNo() {
       return String(this.gameData.code || "").split("-")[0];
@@ -186,6 +206,16 @@ export default {
     emitter.off("submitAnswer", this.checkAnswer);
   },
   methods: {
+    zoneStyle(m) {
+      const row = m <= 6 ? 0 : 1;
+      const col = (m - 1) % 6;
+      return {
+        left: `${ZONE.left + col * ZONE.colW}%`,
+        top: `${ZONE.top[row]}%`,
+        width: `${ZONE.colW}%`,
+        height: `${ZONE.height[row]}%`,
+      };
+    },
     openZoom(month) {
       this.zoom = true;
       this.zoomMonth = month;
@@ -280,8 +310,8 @@ export default {
   justify-content: space-between;
   gap: 0.5rem;
 
-  &__year {
-    font-size: 1.35rem;
+  &__tip {
+    font-size: 1.2rem;
     font-weight: $font-bold;
     color: #bf360c;
   }
@@ -297,27 +327,41 @@ export default {
   padding: 0.2rem 0.9rem;
 }
 
-.year-grid {
+.calendar-fit {
   flex: 1;
   min-height: 0;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-template-rows: repeat(3, minmax(0, 1fr));
-  gap: 0.35rem;
-  --cal-font: clamp(0.6rem, min(0.95vw, 1.45vh), 0.82rem);
+  container-type: size;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-  &__cell {
-    display: flex;
-    min-height: 0;
-    min-width: 0;
-    padding: 0;
-    border: none;
-    background: none;
-    cursor: zoom-in;
+.calendar-img {
+  position: relative;
+  width: min(100cqw, calc(100cqh * 736 / 520));
+  aspect-ratio: 736 / 520;
 
-    > * {
-      flex: 1;
-    }
+  img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 10px;
+    user-select: none;
+  }
+}
+
+.month-zone {
+  position: absolute;
+  padding: 0;
+  border: 3px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  cursor: zoom-in;
+
+  &:hover,
+  &:focus-visible {
+    border-color: #ff9800;
+    background: rgba(255, 152, 0, 0.08);
   }
 }
 
@@ -468,28 +512,6 @@ export default {
     }
   }
 
-  &__grid {
-    flex: 1;
-    min-height: 0;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: repeat(3, minmax(0, 1fr));
-    gap: 0.6rem;
-    --cal-font: clamp(0.8rem, min(1.45vw, 2.15vh), 1.35rem);
-
-    .year-grid__cell {
-      display: flex;
-      min-height: 0;
-      padding: 0;
-      border: none;
-      background: none;
-
-      > * {
-        flex: 1;
-      }
-    }
-  }
-
   &__single {
     flex: 1;
     min-height: 0;
@@ -529,8 +551,8 @@ export default {
     font-size: 1.45rem;
   }
 
-  .calendar-head__year {
-    font-size: 1.15rem;
+  .calendar-head__tip {
+    font-size: 1.05rem;
   }
 }
 </style>

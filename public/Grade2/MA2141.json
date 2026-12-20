@@ -8,6 +8,7 @@
   },
   "GameConfig": {
     "Year": 2026,
+    "CalendarImage": "calendar115.png",
     "WrongHint": "再看一次年曆找找看，可以點年曆放大。"
   },
   "Questions": [
