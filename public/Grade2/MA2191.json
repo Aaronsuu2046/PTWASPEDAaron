@@ -1,0 +1,228 @@
+{
+  "id": "MA2191",
+  "GameType": "SelfDefine",
+  "TotalLevel": 2,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "把一個物品分成2份，看看是不是每一份都一樣大。"
+  },
+  "GameConfig": {
+    "Hint": "平分就是每個人分到的一樣多。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "item": "fruit-tart",
+        "name": "水果塔",
+        "lines": [
+          {
+            "line": [
+              [120, 8],
+              [120, 172]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [37, 123],
+              [203, 123]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "1-2",
+        "item": "pizza",
+        "name": "披薩",
+        "lines": [
+          {
+            "line": [
+              [53, 23],
+              [187, 157]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [214, 115],
+              [26, 115]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "1-3",
+        "item": "chocolate",
+        "name": "巧克力",
+        "lines": [
+          {
+            "line": [
+              [23, 90],
+              [217, 90]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [161, 36],
+              [161, 144]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "1-4",
+        "item": "sandwich",
+        "name": "三明治",
+        "lines": [
+          {
+            "line": [
+              [120, 13],
+              [120, 157]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [44, 108],
+              [196, 108]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "1-5",
+        "item": "square-snack",
+        "name": "方形點心",
+        "lines": [
+          {
+            "line": [
+              [54, 24],
+              [186, 156]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [143, 24],
+              [143, 156]
+            ],
+            "equal": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "item": "rectangle",
+        "name": "長方形",
+        "lines": [
+          {
+            "line": [
+              [18, 36],
+              [222, 144]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [18, 106],
+              [222, 106]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "2-2",
+        "item": "trapezoid",
+        "name": "梯形",
+        "lines": [
+          {
+            "line": [
+              [120, 25],
+              [120, 154]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [30, 96],
+              [210, 96]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "2-3",
+        "item": "heart",
+        "name": "愛心",
+        "lines": [
+          {
+            "line": [
+              [120, 23],
+              [120, 163]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [30, 80],
+              [210, 80]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "2-4",
+        "item": "rhombus",
+        "name": "菱形",
+        "lines": [
+          {
+            "line": [
+              [23, 90],
+              [217, 90]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [156, 31],
+              [156, 148]
+            ],
+            "equal": false
+          }
+        ]
+      },
+      {
+        "code": "2-5",
+        "item": "ellipse",
+        "name": "橢圓",
+        "lines": [
+          {
+            "line": [
+              [120, 22],
+              [120, 158]
+            ],
+            "equal": true
+          },
+          {
+            "line": [
+              [22, 111],
+              [218, 111]
+            ],
+            "equal": false
+          }
+        ]
+      }
+    ]
+  ]
+}

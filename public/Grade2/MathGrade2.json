@@ -837,6 +837,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "立體形體觀察家",
+            "Games": [
+              {
+                "id": "MA2173",
+                "Name": "立體形體觀察家",
+                "Description": "數面、邊與頂點",
+                "Img": "MA2173.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       },
@@ -863,6 +875,23 @@
                 "Name": "分一分一樣多",
                 "Description": "平均分配",
                 "Img": "MA2182.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "9 - 分數",
+        "Section": [
+          {
+            "Title": "平分成 2 份",
+            "Games": [
+              {
+                "id": "MA2191",
+                "Name": "平分成 2 份",
+                "Description": "選取平分的切線",
+                "Img": "MA2191.png",
                 "status": "ready"
               }
             ]
