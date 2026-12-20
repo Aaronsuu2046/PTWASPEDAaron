@@ -825,6 +825,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "分一分一樣多",
+            "Games": [
+              {
+                "id": "MA2182",
+                "Name": "分一分一樣多",
+                "Description": "平均分配",
+                "Img": "MA2182.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
