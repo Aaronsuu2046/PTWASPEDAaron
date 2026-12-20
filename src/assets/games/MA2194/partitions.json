@@ -1,0 +1,18 @@
+{
+  "viewBox": "0 0 240 180",
+  "rectangle": {
+    "x": 30,
+    "y": 47,
+    "width": 180,
+    "height": 86
+  },
+  "circle": {
+    "cx": 120,
+    "cy": 90,
+    "radius": 69,
+    "startAngle": -90
+  },
+  "fill": "#ffb567",
+  "unfilled": "#e9f3fc",
+  "level4Fill": "randomize part index once per question; preserve on retry and while sorting"
+}

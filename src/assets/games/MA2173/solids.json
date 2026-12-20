@@ -1,0 +1,62 @@
+[
+  {
+    "assetPrefix": "yellow-cube",
+    "dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 1
+    },
+    "answers": [
+      6,
+      6,
+      "正方體",
+      12,
+      8
+    ]
+  },
+  {
+    "assetPrefix": "yellow-cuboid",
+    "dimensions": {
+      "width": 1.6,
+      "depth": 1,
+      "height": 1
+    },
+    "answers": [
+      6,
+      2,
+      "長方體",
+      12,
+      8
+    ]
+  },
+  {
+    "assetPrefix": "green-cuboid",
+    "dimensions": {
+      "width": 1.65,
+      "depth": 0.9,
+      "height": 1.2
+    },
+    "answers": [
+      6,
+      0,
+      "長方體",
+      12,
+      8
+    ]
+  },
+  {
+    "assetPrefix": "green-cube",
+    "dimensions": {
+      "width": 1,
+      "depth": 1,
+      "height": 1
+    },
+    "answers": [
+      6,
+      6,
+      "正方體",
+      12,
+      8
+    ]
+  }
+]
