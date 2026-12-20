@@ -50,44 +50,34 @@
             <span v-for="p in PLACES" :key="p.key">{{ p.label }}</span>
           </div>
           <div class="place__cells">
-            <button
+            <DigitWheel
               v-for="p in PLACES"
               :key="p.key"
-              type="button"
-              class="place__box"
-              :class="{
-                'place__box--active': active === p.key && !answered,
-                'place__box--wrong': wrongPlaces.includes(p.key),
-                'place__box--correct': answered,
-              }"
+              :model-value="values[p.key]"
+              :name="p.key"
+              :label="p.label"
+              :wrong="wrongPlaces.includes(p.key)"
+              :correct="answered"
+              :disabled="answered"
               :data-place="p.key"
-              data-pad-field
-              :aria-label="`${p.label}`"
-              @click="activate($event, p.key)"
-            >
-              {{ values[p.key] ?? "" }}
-            </button>
+              @update:model-value="setPlace(p.key, $event)"
+            />
           </div>
+          <p class="place__tip">點數字加 1，按住上下拖或滾動滾輪可以調整</p>
         </div>
       </div>
 
       <p v-if="feedback" class="feedback" :class="{ 'feedback--ok': answered }">
         {{ feedback }}
       </p>
-
-      <FieldPad
-        :field="active && !answered ? activeEl : null"
-        @press="press"
-        @close="active = null"
-      />
     </div>
   </div>
 </template>
 
 <script>
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
-import FieldPad from "../Grade4/games/Common/FieldPad.vue";
 import BaseTenBlocks from "./components/BaseTenBlocks.vue";
+import DigitWheel from "./components/DigitWheel.vue";
 
 const PLACES = [
   { key: "h", label: "百位" },
@@ -101,9 +91,10 @@ const MERGE_MS = 700;
 // 幾個百、幾個十、幾個一－定位板與十進位換算
 // 題目 { code, hundreds, tens, ones, answer }；積木可以「10 個一換 1 條十」「10 條十換 1 個百」（不能換回來），
 // 換算只是輔助、總量不變；判定定位板百、十、個三格（空位值要填 0）
+// 定位板是三個 0～9 數字輪（DigitWheel）：沒轉過的格子顯示灰色虛線框，轉回 0 也算已填
 export default {
   name: "MA2016",
-  components: { FieldPad, BaseTenBlocks },
+  components: { BaseTenBlocks, DigitWheel },
   props: {
     gameData: { type: Object, required: true },
     gameId: { type: String, required: true },
@@ -118,9 +109,7 @@ export default {
       counts: { hundreds, tens, ones },
       merging: null,
       unit: 16,
-      values: {},
-      active: null,
-      activeEl: null,
+      values: { h: null, t: null, o: null },
       wrongPlaces: [],
       answered: false,
       feedback: "",
@@ -214,23 +203,10 @@ export default {
         this.merging = null;
       }, MERGE_MS);
     },
-    activate(event, key) {
+    setPlace(key, value) {
       if (this.answered) return;
-      this.active = key;
-      this.activeEl = event.currentTarget;
-    },
-    // 每格只放一個數字，按新的數字就換掉
-    press(key) {
-      if (this.answered || !this.active) return;
-      const k = this.active;
-      let next = this.values[k];
-      if (key === "clear" || key === "←") next = undefined;
-      else if (/^\d$/.test(key)) next = key;
-      const values = { ...this.values };
-      if (next === undefined) delete values[k];
-      else values[k] = next;
-      this.values = values;
-      this.wrongPlaces = this.wrongPlaces.filter((p) => p !== k);
+      this.values = { ...this.values, [key]: value };
+      this.wrongPlaces = this.wrongPlaces.filter((p) => p !== key);
       this.feedback = "";
     },
     boardText(pick) {
@@ -239,7 +215,7 @@ export default {
     checkAnswer() {
       if (this.answered) return;
       const empty = PLACES.map((p) => p.key).filter(
-        (k) => this.values[k] === undefined
+        (k) => this.values[k] === null
       );
       if (empty.length) {
         this.wrongPlaces = empty;
@@ -247,7 +223,7 @@ export default {
         return;
       }
       this.wrongPlaces = PLACES.map((p) => p.key).filter(
-        (k) => Number(this.values[k]) !== this.digits[k]
+        (k) => this.values[k] !== this.digits[k]
       );
       const isCorrect = this.wrongPlaces.length === 0;
       const { code, answer } = this.gameData;
@@ -256,7 +232,6 @@ export default {
         this.boardText((k) => this.values[k]),
         isCorrect ? "正確" : "錯誤",
       ]);
-      this.active = null;
       if (isCorrect) {
         this.answered = true;
         this.feedback = "答對了！";
@@ -392,33 +367,18 @@ export default {
     color: #6d4c41;
   }
 
-  &__box {
-    height: 5.6rem;
-    font-size: 3rem;
+  &__cells {
+    justify-items: center;
+    --wheel-size: 4.6rem;
+  }
+
+  &__tip {
+    max-width: 16.5rem;
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font-size: 1rem;
     font-weight: $font-bold;
-    color: #0d47a1;
-    background-color: #ffffff;
-    border: 4px dashed #fb8c00;
-    border-radius: 14px;
-    cursor: pointer;
-
-    &--active {
-      border-style: solid;
-      border-color: #1e88e5;
-      box-shadow: 0 0 0 4px #90caf9;
-    }
-
-    &--wrong {
-      border-style: solid;
-      border-color: #e53935;
-      background-color: #ffebee;
-    }
-
-    &--correct {
-      border-style: solid;
-      border-color: #43a047;
-      background-color: #e8f5e9;
-    }
+    color: #8d6e63;
   }
 }
 
@@ -449,9 +409,12 @@ export default {
       grid-template-columns: repeat(3, 4.2rem);
     }
 
-    &__box {
-      height: 4.6rem;
-      font-size: 2.5rem;
+    &__cells {
+      --wheel-size: 3.9rem;
+    }
+
+    &__tip {
+      max-width: 13.6rem;
     }
   }
 
