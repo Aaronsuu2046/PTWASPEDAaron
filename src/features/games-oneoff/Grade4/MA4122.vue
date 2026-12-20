@@ -60,6 +60,15 @@
             </text>
           </template>
 
+          <!-- 三角板吸附用：每個交點一個隱形的角（頂點在交點，兩邊沿著經過它的線） -->
+          <polygon
+            v-for="(pts, i) in snapCorners"
+            :key="`snap-${i}`"
+            :points="pts"
+            data-snap-vertex="1"
+            class="figure__snap"
+          />
+
           <!-- 學生圈的位置 -->
           <circle
             v-for="i in circled"
@@ -78,6 +87,7 @@
           ref="setSquare"
           :start-x="24"
           :start-y="figureHeight - 12"
+          snap-selector=".figure__polygon, .figure__snap"
           @tap="onTap"
         />
       </div>
@@ -92,7 +102,9 @@
 
         <div class="tools">
           <p class="tools__title">三角板</p>
-          <p class="tools__hint">拖曳移動，按鈕旋轉</p>
+          <p class="tools__hint">
+            拖曳移動，按鈕旋轉；直角靠近頂點或交點放開就會自動貼齊
+          </p>
           <div class="tools__buttons">
             <button type="button" class="tool" @click="rotate(-15)">
               左轉
@@ -141,6 +153,37 @@ export default {
       return (
         this.introText?.Content || "利用三角板找出互相垂直的線，並將直角圈起來"
       );
+    },
+    // 線段交會的題目：找出經過每個交點的兩條線，做成「線上一點－交點－另一條線上一點」的角
+    snapCorners() {
+      if (this.gameData.kind === "polygon") return [];
+      const corners = [];
+      this.gameData.candidates.forEach((c) => {
+        const dirs = [];
+        (this.gameData.lines || []).forEach(({ seg }) => {
+          const [x1, y1, x2, y2] = seg;
+          const len = Math.hypot(x2 - x1, y2 - y1);
+          if (!len) return;
+          const cross = Math.abs(
+            (x2 - x1) * (c.y - y1) - (y2 - y1) * (c.x - x1)
+          );
+          if (cross / len > 3) return;
+          // 往線段較長的那一端取方向，避免交點剛好在端點
+          const far =
+            Math.hypot(x1 - c.x, y1 - c.y) > Math.hypot(x2 - c.x, y2 - c.y)
+              ? [x1, y1]
+              : [x2, y2];
+          const d = Math.hypot(far[0] - c.x, far[1] - c.y);
+          if (d) dirs.push([(far[0] - c.x) / d, (far[1] - c.y) / d]);
+        });
+        if (dirs.length < 2) return;
+        const [u, v] = dirs;
+        const r = 30;
+        corners.push(
+          `${c.x + u[0] * r},${c.y + u[1] * r} ${c.x},${c.y} ${c.x + v[0] * r},${c.y + v[1] * r}`
+        );
+      });
+      return corners;
     },
     polygonPoints() {
       return this.gameData.points.map((p) => p.join(",")).join(" ");
@@ -305,6 +348,12 @@ export default {
     height: 100%;
     cursor: pointer;
     touch-action: manipulation;
+  }
+
+  &__snap {
+    fill: none;
+    stroke: none;
+    pointer-events: none;
   }
 
   &__polygon {

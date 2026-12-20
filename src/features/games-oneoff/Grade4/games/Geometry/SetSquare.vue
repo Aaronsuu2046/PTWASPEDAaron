@@ -132,7 +132,10 @@ export default {
           const p = pts.getItem(i).matrixTransform(ctm);
           list.push([p.x - ox, p.y - oy]);
         }
+        // 選填 data-snap-vertex：只吸附這個頂點（例如線段交點用的隱形輔助多邊形）
+        const only = poly.dataset?.snapVertex;
         list.forEach((v, i) => {
+          if (only !== undefined && i !== Number(only)) return;
           const dir = (w) =>
             wrap((Math.atan2(w[1] - v[1], w[0] - v[0]) * 180) / Math.PI);
           targets.push({

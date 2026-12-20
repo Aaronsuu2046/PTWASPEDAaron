@@ -39,7 +39,12 @@
         <!-- 題目與空格：點空格後點選項，或把選項拖到空格 -->
         <p class="question">
           <template v-for="(part, i) in gameData.parts" :key="`p-${i}`">
-            <span v-if="part !== null">{{ part }}</span>
+            <template v-if="part !== null">
+              <template v-for="(seg, k) in segParts(part)" :key="`p-${i}-${k}`">
+                <span v-if="seg.seg" class="seg">{{ seg.text }}</span>
+                <span v-else>{{ seg.text }}</span>
+              </template>
+            </template>
             <button
               v-else
               type="button"
@@ -53,7 +58,12 @@
               :data-blank="blankIndex(i)"
               @click="onBlankClick(blankIndex(i))"
             >
-              {{ values[blankIndex(i)] || "\u3000" }}
+              <span v-if="isSeg(values[blankIndex(i)])" class="seg">{{
+                values[blankIndex(i)]
+              }}</span>
+              <template v-else>{{
+                values[blankIndex(i)] || "\u3000"
+              }}</template>
             </button>
           </template>
         </p>
@@ -71,20 +81,14 @@
             @pointercancel="cancelDrag"
             @click="onOptionClick(option)"
           >
-            {{ option }}
+            <span v-if="isSeg(option)" class="seg">{{ option }}</span>
+            <template v-else>{{ option }}</template>
           </button>
         </div>
         <p class="hint-line">
           點空格再點答案，也可以把答案拖到空格；點已填的空格可清除
         </p>
         <p v-if="feedback" class="feedback">{{ feedback }}</p>
-
-        <button type="button" class="hint-toggle" @click="showHint = !showHint">
-          {{ showHint ? "收起提示" : "看提示" }}
-        </button>
-        <ul v-if="showHint" class="hints">
-          <li v-for="hint in HINTS" :key="hint">{{ hint }}</li>
-        </ul>
       </div>
     </div>
 
@@ -93,7 +97,8 @@
       class="drag-ghost option"
       :style="{ left: `${drag.x}px`, top: `${drag.y}px` }"
     >
-      {{ drag.option }}
+      <span v-if="isSeg(drag.option)" class="seg">{{ drag.option }}</span>
+      <template v-else>{{ drag.option }}</template>
     </div>
   </div>
 </template>
@@ -105,6 +110,20 @@ const DRAG_THRESHOLD = 8;
 // A 左上、B 左下、C 右下、D 右上
 const POINTS = { A: [80, 45], B: [40, 205], C: [300, 215], D: [265, 35] };
 
+// 線段名稱（兩個大寫字母）上方加橫線，「邊 AB」寫成 A̅B̅（腳本註解）
+const SEGMENT = /(?:邊\s*)?([A-Z]{2})(?![A-Z])/g;
+
+// 提示放在右側功能區「點我看提示」（圖示待芳汶繪製）
+const HINT = {
+  title: "四邊形的構成要素",
+  groups: [
+    { title: "對邊", rules: ["相對的兩條邊，稱為對邊。"] },
+    { title: "鄰邊", rules: ["共用頂點的兩條邊，稱為鄰邊。"] },
+    { title: "對角", rules: ["相對的兩個角，稱為對角。"] },
+    { title: "對角線", rules: ["相對頂點的連線，稱為對角線。"] },
+  ],
+};
+
 // 認識四邊形的構成要素：鄰邊、對邊、對角、對角線
 // parts：題目文字，null 為空格；answers 依空格順序；anyOrder 時答案順序可互換
 export default {
@@ -115,22 +134,15 @@ export default {
     gameConfig: { type: Object, default: () => ({}) },
     introText: { type: Object, default: null },
   },
-  emits: ["play-effect", "next-question", "add-record"],
+  emits: ["play-effect", "next-question", "add-record", "side-hint"],
   data() {
     return {
       POINTS,
       LABELS: { A: [66, 36], B: [24, 222], C: [316, 232], D: [280, 28] },
-      HINTS: [
-        "相對的兩條邊，稱為對邊。",
-        "共用頂點的兩條邊，稱為鄰邊。",
-        "相對的兩個角，稱為對角。",
-        "相對頂點的連線，稱為對角線。",
-      ],
       values: this.gameData.answers.map(() => ""),
       active: 0,
       wrongBlanks: [],
       feedback: "",
-      showHint: false,
       answered: false,
       drag: null,
       hoverBlank: null,
@@ -171,10 +183,29 @@ export default {
   created() {
     emitter.on("submitAnswer", this.checkAnswer);
   },
+  mounted() {
+    this.$emit("side-hint", HINT);
+  },
   beforeUnmount() {
     emitter.off("submitAnswer", this.checkAnswer);
+    this.$emit("side-hint", null);
   },
   methods: {
+    isSeg(text) {
+      return /^[A-Z]{2}$/.test(text || "");
+    },
+    // 把文字拆成一般文字與線段名稱；「邊 AB」只留 AB（加上橫線）
+    segParts(text) {
+      const parts = [];
+      let last = 0;
+      for (const m of text.matchAll(SEGMENT)) {
+        if (m.index > last) parts.push({ text: text.slice(last, m.index) });
+        parts.push({ text: m[1], seg: true });
+        last = m.index + m[0].length;
+      }
+      if (last < text.length) parts.push({ text: text.slice(last) });
+      return parts;
+    },
     // parts 中第 i 項是第幾個空格
     blankIndex(i) {
       return this.gameData.parts.slice(0, i).filter((p) => p === null).length;
@@ -461,29 +492,6 @@ export default {
   color: #c62828;
 }
 
-.hint-toggle {
-  align-self: flex-start;
-  height: 2.8rem;
-  padding: 0 1.2rem;
-  font-size: 1.2rem;
-  font-weight: $font-bold;
-  color: #ffffff;
-  background-color: #29b6f6;
-  border: none;
-  border-radius: 12px;
-  cursor: pointer;
-}
-
-.hints {
-  margin: 0;
-  padding: 0.6rem 1rem 0.6rem 2rem;
-  font-size: 1.2rem;
-  line-height: 1.6;
-  background-color: #ffffff;
-  border: 3px solid #b3e5fc;
-  border-radius: 12px;
-}
-
 .drag-ghost {
   position: fixed;
   z-index: 1000;
@@ -503,5 +511,12 @@ export default {
   .question {
     font-size: 1.7rem;
   }
+}
+
+.seg {
+  display: inline-block;
+  padding-top: 0.08em;
+  line-height: 1.1;
+  border-top: 0.09em solid currentColor;
 }
 </style>

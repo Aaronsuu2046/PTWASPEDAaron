@@ -11,9 +11,8 @@
       <div class="board">
         <MatchPairs
           ref="match"
-          :left="gameData.left"
-          :right="gameData.right"
-          compact
+          :left="left"
+          :right="right"
           @change="feedback = ''"
         />
       </div>
@@ -26,7 +25,9 @@
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
 import MatchPairs from "./games/Geometry/MatchPairs.vue";
 
-// 分割四邊形：沿對角線剪開後兩個三角形的關係，5 個四邊形配 5 個敘述
+// 分割四邊形：沿對角線剪開後兩個三角形的關係
+// 依審查意見只有一關，每次從 5 組裡隨機抽 3 組（GameConfig.PickCount 可改），畫面不擠
+const PICK_COUNT = 3;
 export default {
   name: "MA4126",
   components: { MatchPairs },
@@ -38,9 +39,32 @@ export default {
   },
   emits: ["play-effect", "next-question", "add-record"],
   data() {
-    return { feedback: "", answered: false };
+    const { left, answer } = this.gameData;
+    const count = Math.min(
+      this.gameConfig?.PickCount || PICK_COUNT,
+      left.length
+    );
+    const ids = [...left.map((l) => l.id)];
+    for (let i = ids.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [ids[i], ids[j]] = [ids[j], ids[i]];
+    }
+    const picked = left.filter((l) => ids.slice(0, count).includes(l.id));
+    return {
+      picked,
+      pickedAnswer: Object.fromEntries(picked.map((l) => [l.id, answer[l.id]])),
+      feedback: "",
+      answered: false,
+    };
   },
   computed: {
+    left() {
+      return this.picked;
+    },
+    right() {
+      const ids = Object.values(this.pickedAnswer);
+      return this.gameData.right.filter((r) => ids.includes(r.id));
+    },
     gameIntroText() {
       return (
         this.introText?.Content ||
@@ -60,7 +84,8 @@ export default {
     },
     checkAnswer() {
       if (this.answered) return;
-      const { left, right, answer } = this.gameData;
+      const { left, right } = this;
+      const answer = this.pickedAnswer;
       const result = this.$refs.match.check(answer);
       const isCorrect = result.complete && result.wrong.length === 0;
       if (!result.complete)
