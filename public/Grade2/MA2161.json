@@ -1,0 +1,236 @@
+{
+  "id": "MA2161",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "想想看，生活中這些物品的實際長度會不會超過1公尺？"
+  },
+  "GameConfig": {
+    "Hint": "1公尺(m)=100公分(cm)"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1",
+        "pick": 3,
+        "items": [
+          {
+            "id": "board",
+            "name": "黑板",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "bus",
+            "name": "公車",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "seesaw",
+            "name": "蹺蹺板",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "door",
+            "name": "教室門框",
+            "measure": "高度",
+            "over": true
+          },
+          {
+            "id": "fridge",
+            "name": "冰箱",
+            "measure": "高度",
+            "over": true
+          },
+          {
+            "id": "pencil",
+            "name": "鉛筆",
+            "measure": "橫向長度",
+            "over": false
+          },
+          {
+            "id": "book",
+            "name": "書本",
+            "measure": "橫向長度",
+            "over": false
+          },
+          {
+            "id": "bag",
+            "name": "書包",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "bottle",
+            "name": "水壺",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "stool",
+            "name": "板凳",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "cone",
+            "name": "交通錐",
+            "measure": "高度",
+            "over": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2",
+        "pick": 3,
+        "items": [
+          {
+            "id": "board",
+            "name": "黑板",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "bus",
+            "name": "公車",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "seesaw",
+            "name": "蹺蹺板",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "door",
+            "name": "教室門框",
+            "measure": "高度",
+            "over": true
+          },
+          {
+            "id": "fridge",
+            "name": "冰箱",
+            "measure": "高度",
+            "over": true
+          },
+          {
+            "id": "pencil",
+            "name": "鉛筆",
+            "measure": "橫向長度",
+            "over": false
+          },
+          {
+            "id": "book",
+            "name": "書本",
+            "measure": "橫向長度",
+            "over": false
+          },
+          {
+            "id": "bag",
+            "name": "書包",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "bottle",
+            "name": "水壺",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "stool",
+            "name": "板凳",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "cone",
+            "name": "交通錐",
+            "measure": "高度",
+            "over": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3",
+        "pick": 3,
+        "items": [
+          {
+            "id": "board",
+            "name": "黑板",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "bus",
+            "name": "公車",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "seesaw",
+            "name": "蹺蹺板",
+            "measure": "橫向長度",
+            "over": true
+          },
+          {
+            "id": "door",
+            "name": "教室門框",
+            "measure": "高度",
+            "over": true
+          },
+          {
+            "id": "fridge",
+            "name": "冰箱",
+            "measure": "高度",
+            "over": true
+          },
+          {
+            "id": "pencil",
+            "name": "鉛筆",
+            "measure": "橫向長度",
+            "over": false
+          },
+          {
+            "id": "book",
+            "name": "書本",
+            "measure": "橫向長度",
+            "over": false
+          },
+          {
+            "id": "bag",
+            "name": "書包",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "bottle",
+            "name": "水壺",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "stool",
+            "name": "板凳",
+            "measure": "高度",
+            "over": false
+          },
+          {
+            "id": "cone",
+            "name": "交通錐",
+            "measure": "高度",
+            "over": false
+          }
+        ]
+      }
+    ]
+  ]
+}
