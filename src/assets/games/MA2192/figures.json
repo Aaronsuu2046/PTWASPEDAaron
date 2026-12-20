@@ -1,0 +1,118 @@
+{
+  "3": [
+    {
+      "asset": "3-circle-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "3-strip-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "3-circle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "3-strip-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "3-triangle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "3-polygon-equal.svg",
+      "equal": true
+    }
+  ],
+  "4": [
+    {
+      "asset": "4-circle-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "4-strip-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "4-circle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "4-strip-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "4-triangle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "4-triangle-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "4-grid-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "4-diamond-equal.svg",
+      "equal": true
+    }
+  ],
+  "5": [
+    {
+      "asset": "5-circle-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "5-strip-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "5-circle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "5-strip-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "5-triangle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "5-polygon-equal.svg",
+      "equal": true
+    }
+  ],
+  "6": [
+    {
+      "asset": "6-circle-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "6-strip-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "6-circle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "6-strip-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "6-triangle-unequal.svg",
+      "equal": false
+    },
+    {
+      "asset": "6-polygon-equal.svg",
+      "equal": true
+    },
+    {
+      "asset": "6-grid-equal.svg",
+      "equal": true
+    }
+  ]
+}
