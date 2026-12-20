@@ -895,6 +895,30 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "找出平分圖形",
+            "Games": [
+              {
+                "id": "MA2192",
+                "Name": "找出平分圖形",
+                "Description": "是非題",
+                "Img": "MA2192.png",
+                "status": "ready"
+              }
+            ]
+          },
+          {
+            "Title": "分數塗色",
+            "Games": [
+              {
+                "id": "MA2193",
+                "Name": "分數塗色",
+                "Description": "點選等分與辨識色紙",
+                "Img": "MA2193.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
