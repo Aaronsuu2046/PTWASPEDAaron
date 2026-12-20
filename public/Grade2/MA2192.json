@@ -1,0 +1,428 @@
+{
+  "id": "MA2192",
+  "GameType": "TrueFalseGame",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "看一看圖形的分法，找出被平分的圖形。"
+  },
+  "GameConfig": {
+    "GlobalTitle": "下面的圖形有平分嗎？"
+  },
+  "Hint": {},
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "Question": "這個圓形被分成了 3 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "1-1 3 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "3-circle-equal.svg",
+              "Alt": "分成 3 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "1-2",
+        "Question": "這個長條被分成了 3 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "1-2 3 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "3-strip-equal.svg",
+              "Alt": "分成 3 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "1-3",
+        "Question": "這個圓形被分成了 3 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "1-3 3 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "3-circle-unequal.svg",
+              "Alt": "分成 3 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "1-4",
+        "Question": "這個長條被分成了 3 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "1-4 3 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "3-strip-unequal.svg",
+              "Alt": "分成 3 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "1-5",
+        "Question": "這個三角形被分成了 3 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "1-5 3 份的三角形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "3-triangle-unequal.svg",
+              "Alt": "分成 3 份的三角形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "1-6",
+        "Question": "這個多邊形被分成了 3 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "1-6 3 份的多邊形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "3-polygon-equal.svg",
+              "Alt": "分成 3 份的多邊形"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "Question": "這個圓形被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "2-1 4 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-circle-equal.svg",
+              "Alt": "分成 4 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-2",
+        "Question": "這個長條被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "2-2 4 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-strip-equal.svg",
+              "Alt": "分成 4 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-3",
+        "Question": "這個圓形被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "2-3 4 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-circle-unequal.svg",
+              "Alt": "分成 4 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-4",
+        "Question": "這個長條被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "2-4 4 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-strip-unequal.svg",
+              "Alt": "分成 4 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-5",
+        "Question": "這個三角形被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "2-5 4 份的三角形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-triangle-unequal.svg",
+              "Alt": "分成 4 份的三角形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-6",
+        "Question": "這個三角形被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "2-6 4 份的三角形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-triangle-equal.svg",
+              "Alt": "分成 4 份的三角形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-7",
+        "Question": "這個長方形被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "2-7 4 份的長方形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-grid-equal.svg",
+              "Alt": "分成 4 份的長方形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "2-8",
+        "Question": "這個菱形被分成了 4 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "2-8 4 份的菱形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "4-diamond-equal.svg",
+              "Alt": "分成 4 份的菱形"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "Question": "這個圓形被分成了 5 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "3-1 5 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "5-circle-equal.svg",
+              "Alt": "分成 5 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "3-2",
+        "Question": "這個長條被分成了 5 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "3-2 5 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "5-strip-equal.svg",
+              "Alt": "分成 5 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "3-3",
+        "Question": "這個圓形被分成了 5 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "3-3 5 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "5-circle-unequal.svg",
+              "Alt": "分成 5 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "3-4",
+        "Question": "這個長條被分成了 5 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "3-4 5 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "5-strip-unequal.svg",
+              "Alt": "分成 5 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "3-5",
+        "Question": "這個三角形被分成了 5 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "3-5 5 份的三角形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "5-triangle-unequal.svg",
+              "Alt": "分成 5 份的三角形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "3-6",
+        "Question": "這個多邊形被分成了 5 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "3-6 5 份的多邊形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "5-polygon-equal.svg",
+              "Alt": "分成 5 份的多邊形"
+            }
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "Question": "這個圓形被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "4-1 6 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-circle-equal.svg",
+              "Alt": "分成 6 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "4-2",
+        "Question": "這個長條被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "4-2 6 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-strip-equal.svg",
+              "Alt": "分成 6 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "4-3",
+        "Question": "這個圓形被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "4-3 6 份的圓形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-circle-unequal.svg",
+              "Alt": "分成 6 份的圓形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "4-4",
+        "Question": "這個長條被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "4-4 6 份的長條有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-strip-unequal.svg",
+              "Alt": "分成 6 份的長條"
+            }
+          }
+        ]
+      },
+      {
+        "code": "4-5",
+        "Question": "這個三角形被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": false,
+        "RecordText": "4-5 6 份的三角形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-triangle-unequal.svg",
+              "Alt": "分成 6 份的三角形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "4-6",
+        "Question": "這個多邊形被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "4-6 6 份的多邊形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-polygon-equal.svg",
+              "Alt": "分成 6 份的多邊形"
+            }
+          }
+        ]
+      },
+      {
+        "code": "4-7",
+        "Question": "這個長方形被分成了 6 份。平分就是每個人分到的一樣多。",
+        "Answer": true,
+        "RecordText": "4-7 6 份的長方形有平分嗎？",
+        "SlotComponents": [
+          {
+            "Name": "ImageContainer",
+            "Data": {
+              "Src": "6-grid-equal.svg",
+              "Alt": "分成 6 份的長方形"
+            }
+          }
+        ]
+      }
+    ]
+  ]
+}
