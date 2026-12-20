@@ -1,0 +1,126 @@
+{
+  "id": "MA2153",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "先滾球，再算算看"
+  },
+  "GameConfig": {
+    "Hint": "依照題目，回答問題"
+  },
+  "Questions": [
+    [
+      {
+        "code": "L1",
+        "step": 1,
+        "groups": [
+          {
+            "group": 1,
+            "counts": [9, 0, 3]
+          },
+          {
+            "group": 2,
+            "counts": [6, 6, 0]
+          },
+          {
+            "group": 3,
+            "counts": [0, 7, 5]
+          },
+          {
+            "group": 4,
+            "counts": [4, 0, 8]
+          },
+          {
+            "group": 5,
+            "counts": [5, 7, 0]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L2",
+        "step": 2,
+        "groups": [
+          {
+            "group": 1,
+            "counts": [9, 0, 3]
+          },
+          {
+            "group": 2,
+            "counts": [6, 6, 0]
+          },
+          {
+            "group": 3,
+            "counts": [0, 7, 5]
+          },
+          {
+            "group": 4,
+            "counts": [4, 0, 8]
+          },
+          {
+            "group": 5,
+            "counts": [5, 7, 0]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L3",
+        "step": 3,
+        "groups": [
+          {
+            "group": 1,
+            "counts": [9, 0, 3]
+          },
+          {
+            "group": 2,
+            "counts": [6, 6, 0]
+          },
+          {
+            "group": 3,
+            "counts": [0, 7, 5]
+          },
+          {
+            "group": 4,
+            "counts": [4, 0, 8]
+          },
+          {
+            "group": 5,
+            "counts": [5, 7, 0]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L4",
+        "step": 4,
+        "groups": [
+          {
+            "group": 1,
+            "counts": [9, 0, 3]
+          },
+          {
+            "group": 2,
+            "counts": [6, 6, 0]
+          },
+          {
+            "group": 3,
+            "counts": [0, 7, 5]
+          },
+          {
+            "group": 4,
+            "counts": [4, 0, 8]
+          },
+          {
+            "group": 5,
+            "counts": [5, 7, 0]
+          }
+        ]
+      }
+    ]
+  ]
+}
