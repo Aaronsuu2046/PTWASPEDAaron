@@ -60,12 +60,42 @@
 
         <!-- 做法：每一步都是「數 運算 數 = 數」；點格子會在旁邊出現對應的輸入板 -->
         <div class="work-block">
+          <!-- 選填 rounds：先取概數（原數 ≈ □），再列橫式 -->
+          <template v-if="gameData.rounds">
+            <div class="work-row work-row--round-title">
+              <span class="work-label">做法：</span>
+              <span class="work-round-title">{{ gameData.roundTitle }}</span>
+            </div>
+            <div
+              v-for="(r, k) in gameData.rounds"
+              :key="`round-${k}`"
+              class="work-row"
+            >
+              <span class="work-label"></span>
+              <span class="work-num">{{ r.from }}</span>
+              <span class="work-sign">≈</span>
+              <button
+                type="button"
+                class="fill-box"
+                :class="boxClass(`round${k}`, false)"
+                :data-key="`round${k}`"
+                data-pad-field
+                aria-label="概數"
+                @click="activate(`round${k}`)"
+              >
+                {{ display(`round${k}`) }}
+              </button>
+              <span v-if="r.unit" class="work-unit">{{ r.unit }}</span>
+            </div>
+          </template>
           <div
             v-for="(step, s) in gameData.steps"
             :key="`step-${s}`"
             class="work-row"
           >
-            <span class="work-label">{{ s === 0 ? "做法：" : "" }}</span>
+            <span class="work-label">{{
+              s === 0 && !gameData.rounds ? "做法：" : ""
+            }}</span>
             <template v-for="part in stepParts(step)" :key="`${s}-${part}`">
               <span v-if="part === 'eq'" class="work-sign">=</span>
               <span v-else-if="part === 'dots'" class="work-sign">…</span>
@@ -81,6 +111,12 @@
               >
                 {{ display(`s${s}${part}`) }}
               </button>
+              <!-- 選填 step.suffix：每個數後面固定的字（例如「萬」） -->
+              <span
+                v-if="step.suffix && ['a', 'b', 'result'].includes(part)"
+                class="work-unit"
+                >{{ step.suffix }}</span
+              >
             </template>
           </div>
 
@@ -251,6 +287,8 @@ const MAX_LENGTH = 7;
 // 選填 answers: [{ prefix, value, unit }]：答案分成好幾格，取代 answer／unit
 // 選填 figure.shape "scene"：依題意畫的情境圖（SceneFigure）
 // 選填 figure.shape "decimal"：小數加減應用題的物品圖與長條圖（DecimalScene）
+// 選填 rounds: [{ from, value, unit? }]＋roundTitle：做法先列「原數 ≈ □」取概數（逐格核對），再列橫式
+// 選填 step.suffix（例如 "萬"）：橫式每個數後面固定顯示的字
 // 選填 scratch（例如 "vertical"）：可打開直式計算紙，用學生在做法填的算式畫加減乘除直式，不計分；
 // 好幾步時跟著目前填的那一步，也可以自己切換
 export default {
@@ -301,6 +339,7 @@ export default {
     // 題目（做法或答案）有小數時才顯示小數點鍵
     allowDecimal() {
       const nums = [this.gameData.answer];
+      (this.gameData.rounds || []).forEach((r) => nums.push(r.value));
       (this.gameData.answers || []).forEach((ans) => nums.push(ans.value));
       this.gameData.steps.forEach((step) =>
         nums.push(step.a, step.b, step.result, step.remainder)
@@ -331,7 +370,7 @@ export default {
     },
     // 依填寫順序排列的格子，用來在選完符號後自動跳到下一格
     fieldOrder() {
-      const keys = [];
+      const keys = (this.gameData.rounds || []).map((_, k) => `round${k}`);
       this.gameData.steps.forEach((_, s) => {
         ["a", "op", "b", "result", "rem"].forEach((part) => {
           if (part === "rem" && !this.hasRemainder(this.gameData.steps[s]))
@@ -473,6 +512,10 @@ export default {
         this.gameData.stepCheck === "consistent"
           ? this.findInconsistentSteps()
           : this.findStepMismatches();
+      (this.gameData.rounds || []).forEach((r, k) => {
+        if (!this.sameNumber(this.values[`round${k}`], r.value))
+          wrong.unshift(`round${k}`);
+      });
       if (this.gameData.answers) {
         this.gameData.answers.forEach((ans, k) => {
           if (!this.sameNumber(this.values[`answer${k}`], ans.value))
@@ -562,21 +605,32 @@ export default {
         answers
           .map((ans, k) => `${ans.prefix || ""}${pickValue(ans, k)}${ans.unit}`)
           .join("，");
-      const expected = `${this.formatSteps((step) => ({
-        ...step,
-        rem: step.remainder,
-      }))}，答：${
+      const rounds = this.gameData.rounds || [];
+      const roundText = (pick) =>
+        rounds.length
+          ? `${rounds
+              .map((r, k) => `${r.from}≈${pick(r, k) || "_"}${r.unit || ""}`)
+              .join("、")}；`
+          : "";
+      const expected = `${roundText((r) => r.value)}${this.formatSteps(
+        (step) => ({
+          ...step,
+          rem: step.remainder,
+        })
+      )}，答：${
         answers
           ? answerText((ans) => ans.value)
           : `${this.gameData.answer} ${this.gameData.unit}`
       }`;
-      const actual = `${this.formatSteps((_, s) => ({
-        a: this.values[`s${s}a`],
-        op: this.values[`s${s}op`],
-        b: this.values[`s${s}b`],
-        result: this.values[`s${s}result`],
-        rem: this.values[`s${s}rem`],
-      }))}，答：${
+      const actual = `${roundText((_, k) => this.values[`round${k}`])}${this.formatSteps(
+        (_, s) => ({
+          a: this.values[`s${s}a`],
+          op: this.values[`s${s}op`],
+          b: this.values[`s${s}b`],
+          result: this.values[`s${s}result`],
+          rem: this.values[`s${s}rem`],
+        })
+      )}，答：${
         answers
           ? answerText((_, k) => this.values[`answer${k}`] || "_")
           : `${this.values.answer || "_"} ${
@@ -595,6 +649,9 @@ export default {
         };
         (this.gameData.answers || []).forEach((ans, k) => {
           filled[`answer${k}`] = String(ans.value);
+        });
+        (this.gameData.rounds || []).forEach((r, k) => {
+          filled[`round${k}`] = String(r.value);
         });
         // consistent 模式保留學生自己的等價做法，其餘顯示標準做法
         const keepOwn = this.gameData.stepCheck === "consistent";
@@ -943,6 +1000,16 @@ export default {
 .work-unit {
   font-size: 1.8rem;
   white-space: nowrap;
+}
+
+.work-num {
+  font-size: 2rem;
+  color: #333333;
+}
+
+.work-round-title {
+  font-size: 1.4rem;
+  color: #6d4c41;
 }
 
 // 多格答案放不下時整組換行，文字本身不拆開
