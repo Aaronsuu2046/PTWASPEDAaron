@@ -1,0 +1,339 @@
+{
+  "id": "MA2181",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "將物品按照規定的數量進行分裝，再回答問題。"
+  },
+  "GameConfig": {
+    "Hint": "數一數，一份要幾個？看看全部可以裝成幾份。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "text": "有10顆棉花糖，每5顆串成一串，可以串成幾串？",
+        "mode": "pack",
+        "total": 10,
+        "cap": 5,
+        "answer": 2,
+        "unit": "串",
+        "containerName": "叉子",
+        "item": "marshmallow",
+        "container": "fork"
+      },
+      {
+        "code": "1-2",
+        "text": "有15顆棉花糖，每5顆串成一串，可以串成幾串？",
+        "mode": "pack",
+        "total": 15,
+        "cap": 5,
+        "answer": 3,
+        "unit": "串",
+        "containerName": "叉子",
+        "item": "marshmallow",
+        "container": "fork"
+      },
+      {
+        "code": "1-3",
+        "text": "有8顆棉花糖，每2顆串成一串，可以串成幾串？",
+        "mode": "pack",
+        "total": 8,
+        "cap": 2,
+        "answer": 4,
+        "unit": "串",
+        "containerName": "叉子",
+        "item": "marshmallow",
+        "container": "fork"
+      },
+      {
+        "code": "1-4",
+        "text": "有10顆棉花糖，每2顆串成一串，可以串成幾串？",
+        "mode": "pack",
+        "total": 10,
+        "cap": 2,
+        "answer": 5,
+        "unit": "串",
+        "containerName": "叉子",
+        "item": "marshmallow",
+        "container": "fork"
+      },
+      {
+        "code": "1-5",
+        "text": "有9顆棉花糖，每3顆串成一串，可以串成幾串？",
+        "mode": "pack",
+        "total": 9,
+        "cap": 3,
+        "answer": 3,
+        "unit": "串",
+        "containerName": "叉子",
+        "item": "marshmallow",
+        "container": "fork"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "text": "有12顆甜甜圈，每2顆裝成一盤，可以裝成幾盤？",
+        "mode": "pack",
+        "total": 12,
+        "cap": 2,
+        "answer": 6,
+        "unit": "盤",
+        "containerName": "盤子",
+        "item": "donut",
+        "container": "plate"
+      },
+      {
+        "code": "2-2",
+        "text": "有12顆甜甜圈，每3顆裝成一盤，可以裝成幾盤？",
+        "mode": "pack",
+        "total": 12,
+        "cap": 3,
+        "answer": 4,
+        "unit": "盤",
+        "containerName": "盤子",
+        "item": "donut",
+        "container": "plate"
+      },
+      {
+        "code": "2-3",
+        "text": "有12顆甜甜圈，每4顆裝成一盤，可以裝成幾盤？",
+        "mode": "pack",
+        "total": 12,
+        "cap": 4,
+        "answer": 3,
+        "unit": "盤",
+        "containerName": "盤子",
+        "item": "donut",
+        "container": "plate"
+      },
+      {
+        "code": "2-4",
+        "text": "有8顆甜甜圈，每2顆裝成一盤，可以裝成幾盤？",
+        "mode": "pack",
+        "total": 8,
+        "cap": 2,
+        "answer": 4,
+        "unit": "盤",
+        "containerName": "盤子",
+        "item": "donut",
+        "container": "plate"
+      },
+      {
+        "code": "2-5",
+        "text": "有18顆甜甜圈，每3顆裝成一盤，可以裝成幾盤？",
+        "mode": "pack",
+        "total": 18,
+        "cap": 3,
+        "answer": 6,
+        "unit": "盤",
+        "containerName": "盤子",
+        "item": "donut",
+        "container": "plate"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "text": "有18顆雞蛋，每9顆裝成一盒，可以裝成幾盒？",
+        "mode": "pack",
+        "total": 18,
+        "cap": 9,
+        "answer": 2,
+        "unit": "盒",
+        "containerName": "蛋盒",
+        "item": "egg",
+        "container": "carton9",
+        "grid": [3, 3]
+      },
+      {
+        "code": "3-2",
+        "text": "有24顆雞蛋，每8顆裝成一盒，可以裝成幾盒？",
+        "mode": "pack",
+        "total": 24,
+        "cap": 8,
+        "answer": 3,
+        "unit": "盒",
+        "containerName": "蛋盒",
+        "item": "egg",
+        "container": "carton8",
+        "grid": [4, 2]
+      },
+      {
+        "code": "3-3",
+        "text": "有24顆雞蛋，每6顆裝成一盒，可以裝成幾盒？",
+        "mode": "pack",
+        "total": 24,
+        "cap": 6,
+        "answer": 4,
+        "unit": "盒",
+        "containerName": "蛋盒",
+        "item": "egg",
+        "container": "carton6",
+        "grid": [3, 2]
+      },
+      {
+        "code": "3-4",
+        "text": "有18顆雞蛋，每6顆裝成一盒，可以裝成幾盒？",
+        "mode": "pack",
+        "total": 18,
+        "cap": 6,
+        "answer": 3,
+        "unit": "盒",
+        "containerName": "蛋盒",
+        "item": "egg",
+        "container": "carton6",
+        "grid": [3, 2]
+      },
+      {
+        "code": "3-5",
+        "text": "有16顆雞蛋，每8顆裝成一盒，可以裝成幾盒？",
+        "mode": "pack",
+        "total": 16,
+        "cap": 8,
+        "answer": 2,
+        "unit": "盒",
+        "containerName": "蛋盒",
+        "item": "egg",
+        "container": "carton8",
+        "grid": [4, 2]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "text": "3顆糯米糰子串成一串，27顆糯米糰子可以串成幾串？",
+        "mode": "group",
+        "total": 27,
+        "cap": 3,
+        "answer": 9,
+        "unit": "串",
+        "containerName": "托盤",
+        "item": "group3",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "4-2",
+        "text": "3顆糯米糰子串成一串，24顆糯米糰子可以串成幾串？",
+        "mode": "group",
+        "total": 24,
+        "cap": 3,
+        "answer": 8,
+        "unit": "串",
+        "containerName": "托盤",
+        "item": "group3",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "4-3",
+        "text": "3顆糯米糰子串成一串，21顆糯米糰子可以串成幾串？",
+        "mode": "group",
+        "total": 21,
+        "cap": 3,
+        "answer": 7,
+        "unit": "串",
+        "containerName": "托盤",
+        "item": "group3",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "4-4",
+        "text": "3顆糯米糰子串成一串，18顆糯米糰子可以串成幾串？",
+        "mode": "group",
+        "total": 18,
+        "cap": 3,
+        "answer": 6,
+        "unit": "串",
+        "containerName": "托盤",
+        "item": "group3",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "4-5",
+        "text": "3顆糯米糰子串成一串，15顆糯米糰子可以串成幾串？",
+        "mode": "group",
+        "total": 15,
+        "cap": 3,
+        "answer": 5,
+        "unit": "串",
+        "containerName": "托盤",
+        "item": "group3",
+        "container": "tray",
+        "maxGroups": 10
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "text": "串一條吊飾需要9顆珠子，45顆珠子可以串成幾條吊飾？",
+        "mode": "group",
+        "total": 45,
+        "cap": 9,
+        "answer": 5,
+        "unit": "條",
+        "containerName": "托盤",
+        "item": "group9",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "5-2",
+        "text": "串一條吊飾需要9顆珠子，36顆珠子可以串成幾條吊飾？",
+        "mode": "group",
+        "total": 36,
+        "cap": 9,
+        "answer": 4,
+        "unit": "條",
+        "containerName": "托盤",
+        "item": "group9",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "5-3",
+        "text": "串一條吊飾需要7顆珠子，35顆珠子可以串成幾條吊飾？",
+        "mode": "group",
+        "total": 35,
+        "cap": 7,
+        "answer": 5,
+        "unit": "條",
+        "containerName": "托盤",
+        "item": "group7",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "5-4",
+        "text": "串一條吊飾需要7顆珠子，28顆珠子可以串成幾條吊飾？",
+        "mode": "group",
+        "total": 28,
+        "cap": 7,
+        "answer": 4,
+        "unit": "條",
+        "containerName": "托盤",
+        "item": "group7",
+        "container": "tray",
+        "maxGroups": 10
+      },
+      {
+        "code": "5-5",
+        "text": "串一條吊飾需要8顆珠子，48顆珠子可以串成幾條吊飾？",
+        "mode": "group",
+        "total": 48,
+        "cap": 8,
+        "answer": 6,
+        "unit": "條",
+        "containerName": "托盤",
+        "item": "group8",
+        "container": "tray",
+        "maxGroups": 10
+      }
+    ]
+  ]
+}
