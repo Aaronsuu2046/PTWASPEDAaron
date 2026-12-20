@@ -86,6 +86,13 @@ export default {
     emitter.off("submitAnswer", this.checkAnswer);
   },
   methods: {
+    // 作答紀錄：題目有 RecordText（選填）時寫題目文字與 O／X，否則維持原本的 [正解, 作答, 結果]
+    recordRow(answer, result) {
+      const { RecordText, Answer } = this.gameData;
+      if (!RecordText) return [Answer, answer, result];
+      const ox = (v) => (v === true ? "O" : v === false ? "X" : "未作答");
+      return [`${RecordText}（正解：${ox(Answer)}）`, ox(answer), result];
+    },
     Select(index) {
       if (index === 0) {
         this.TFSelect[0] = true;
@@ -101,12 +108,12 @@ export default {
       const answer = this.Answer;
       if (answer === this.gameData.Answer) {
         this.$emit("play-effect", "CorrectSound");
-        this.$emit("add-record", [this.gameData.Answer, answer, "甇?Ⅱ"]);
+        this.$emit("add-record", this.recordRow(answer, "正確"));
         this.$emit("next-question");
         console.log("check answer : True");
       } else {
         this.$emit("play-effect", "WrongSound");
-        this.$emit("add-record", [this.gameData.Answer, answer, "?航炊"]);
+        this.$emit("add-record", this.recordRow(answer, "錯誤"));
         console.log("check answer : False");
       }
     },
@@ -208,6 +215,3 @@ button {
   scale: 1.1;
 }
 </style>
-
-
-
