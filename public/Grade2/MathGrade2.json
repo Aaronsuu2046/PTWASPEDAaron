@@ -755,6 +755,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "用不同算式表示",
+            "Games": [
+              {
+                "id": "MA2154",
+                "Name": "用不同算式表示",
+                "Description": "看圖填乘法交換律",
+                "Img": "MA2154.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
