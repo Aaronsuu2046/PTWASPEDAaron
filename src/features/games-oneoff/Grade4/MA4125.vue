@@ -6,10 +6,10 @@
 
     <div class="game-area">
       <p class="hint">
-        點左邊再點右邊就會連線，也可以從左邊拖到右邊；點已連線的左邊可以重連
+        點右邊的答案卡，再點左邊的空格（也可以直接拖過去）；點已放好的空格可以拿回來
       </p>
       <div class="board">
-        <MatchPairs
+        <SlotPairs
           ref="match"
           :left="gameData.left"
           :right="gameData.right"
@@ -23,12 +23,21 @@
 
 <script>
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
-import MatchPairs from "./games/Geometry/MatchPairs.vue";
+import SlotPairs from "./games/Geometry/SlotPairs.vue";
 
 // 認識各類四邊形及其性質：圖形配名稱、圖形配性質、性質配名稱，每組 3 個配對
+const SHAPE_NAMES = {
+  square: "正方形",
+  rectangle: "長方形",
+  rhombus: "菱形",
+  parallelogram: "平行四邊形",
+  trapezoid: "梯形",
+};
+
+// 依審查意見改為配對題（比照 MA3181）：把答案卡放進題目旁的空格，不是連連看
 export default {
   name: "MA4125",
-  components: { MatchPairs },
+  components: { SlotPairs },
   props: {
     gameData: { type: Object, required: true },
     gameId: { type: String, required: true },
@@ -52,7 +61,9 @@ export default {
   },
   methods: {
     describe(item) {
-      return item.kind === "shape" ? item.shape : item.text;
+      return item.kind === "shape"
+        ? `${SHAPE_NAMES[item.shape] || item.shape}圖`
+        : item.text;
     },
     checkAnswer() {
       if (this.answered) return;
@@ -60,13 +71,14 @@ export default {
       const result = this.$refs.match.check(answer);
       const isCorrect = result.complete && result.wrong.length === 0;
       if (!result.complete)
-        this.feedback = "還有沒連到的，每一個都要連一條線喔！";
-      else if (!isCorrect) this.feedback = "紅色虛線連錯了，點左邊重新連看看！";
+        this.feedback = "還有空格沒放，每個空格都要放一張答案卡喔！";
+      else if (!isCorrect)
+        this.feedback = "紅色的空格放錯了，點一下拿回來再放放看！";
       const text = (pairs) =>
         left
           .map((l) => {
             const r = right.find((x) => x.id === pairs[l.id]);
-            return `${this.describe(l)}→${r ? this.describe(r) : "未連"}`;
+            return `${this.describe(l)}→${r ? this.describe(r) : "未放"}`;
           })
           .join("；");
       this.$emit("add-record", [

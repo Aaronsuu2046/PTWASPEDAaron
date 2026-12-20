@@ -30,11 +30,6 @@
               {{ line.name }}
             </text>
           </g>
-          <path
-            v-if="gameData.rightMark"
-            :d="rightMarkPath"
-            class="figure__right-mark"
-          />
         </svg>
         <SetSquare ref="setSquare" :start-x="24" :start-y="figureHeight - 12" />
       </div>
@@ -102,22 +97,6 @@ export default {
   computed: {
     gameIntroText() {
       return this.introText?.Content || "直線 L 和直線 M 有沒有互相垂直？";
-    },
-    // 兩線交點處的直角記號（只有題目要求時才畫）
-    rightMarkPath() {
-      const [l, m] = this.gameData.lines.map((line) => line.seg);
-      const cross = this.intersection(l, m);
-      const unit = (s) => {
-        const len = Math.hypot(s[2] - s[0], s[3] - s[1]);
-        return [(s[2] - s[0]) / len, (s[3] - s[1]) / len];
-      };
-      const [ux, uy] = unit(l);
-      const [vx, vy] = unit(m);
-      const k = 14;
-      const a = [cross.x + ux * k, cross.y + uy * k];
-      const b = [cross.x + (ux + vx) * k, cross.y + (uy + vy) * k];
-      const c = [cross.x + vx * k, cross.y + vy * k];
-      return `M ${a[0]} ${a[1]} L ${b[0]} ${b[1]} L ${c[0]} ${c[1]}`;
     },
   },
   created() {
@@ -257,12 +236,6 @@ export default {
     &--M {
       fill: #c62828;
     }
-  }
-
-  &__right-mark {
-    fill: none;
-    stroke: #333333;
-    stroke-width: 2.5;
   }
 }
 
