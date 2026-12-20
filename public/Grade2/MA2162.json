@@ -1,0 +1,546 @@
+{
+  "id": "MA2162",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "移動物件，並完成公尺和公分的換算。"
+  },
+  "GameConfig": {
+    "Hint": "1公尺=100公分"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "mode": "stack",
+        "height": 100,
+        "label": "1公尺",
+        "parts": [
+          {
+            "text": "1公尺＝"
+          },
+          {
+            "blank": 100
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "mode": "stack",
+        "height": 150,
+        "label": "1公尺50公分",
+        "parts": [
+          {
+            "text": "1公尺50公分＝"
+          },
+          {
+            "blank": 150
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "2-2",
+        "mode": "stack",
+        "height": 120,
+        "label": "1公尺20公分",
+        "parts": [
+          {
+            "text": "1公尺20公分＝"
+          },
+          {
+            "blank": 120
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "2-3",
+        "mode": "stack",
+        "height": 130,
+        "label": "1公尺30公分",
+        "parts": [
+          {
+            "text": "1公尺30公分＝"
+          },
+          {
+            "blank": 130
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "2-4",
+        "mode": "stack",
+        "height": 110,
+        "label": "1公尺10公分",
+        "parts": [
+          {
+            "text": "1公尺10公分＝"
+          },
+          {
+            "blank": 110
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "2-5",
+        "mode": "stack",
+        "height": 140,
+        "label": "1公尺40公分",
+        "parts": [
+          {
+            "text": "1公尺40公分＝"
+          },
+          {
+            "blank": 140
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "mode": "tape",
+        "item": "aquarium",
+        "question": "測測看，魚缸的長度",
+        "length": 109,
+        "frameAtAnswer": true,
+        "parts": [
+          {
+            "text": "109"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 9
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "3-2",
+        "mode": "tape",
+        "item": "aquarium",
+        "question": "測測看，魚缸的長度",
+        "length": 110,
+        "frameAtAnswer": true,
+        "parts": [
+          {
+            "text": "110"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 10
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "3-3",
+        "mode": "tape",
+        "item": "aquarium",
+        "question": "測測看，魚缸的長度",
+        "length": 105,
+        "frameAtAnswer": true,
+        "parts": [
+          {
+            "text": "105"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 5
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "3-4",
+        "mode": "tape",
+        "item": "aquarium",
+        "question": "測測看，魚缸的長度",
+        "length": 103,
+        "frameAtAnswer": true,
+        "parts": [
+          {
+            "text": "103"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 3
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "3-5",
+        "mode": "tape",
+        "item": "aquarium",
+        "question": "測測看，魚缸的長度",
+        "length": 106,
+        "frameAtAnswer": true,
+        "parts": [
+          {
+            "text": "106"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 6
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "mode": "tape",
+        "item": "cabinet",
+        "question": "測測看，櫃子的長度",
+        "length": 138,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "text": "138"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 38
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "4-2",
+        "mode": "tape",
+        "item": "cabinet",
+        "question": "測測看，櫃子的長度",
+        "length": 123,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "text": "123"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 23
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "4-3",
+        "mode": "tape",
+        "item": "cabinet",
+        "question": "測測看，櫃子的長度",
+        "length": 119,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "text": "119"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 19
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "4-4",
+        "mode": "tape",
+        "item": "cabinet",
+        "question": "測測看，櫃子的長度",
+        "length": 127,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "text": "127"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 27
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "4-5",
+        "mode": "tape",
+        "item": "cabinet",
+        "question": "測測看，櫃子的長度",
+        "length": 131,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "text": "131"
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 31
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "mode": "tape",
+        "item": "tv",
+        "question": "測測看，電視的長度",
+        "length": 110,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "blank": 110
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 10
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "5-2",
+        "mode": "tape",
+        "item": "tv",
+        "question": "測測看，電視的長度",
+        "length": 121,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "blank": 121
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 21
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "5-3",
+        "mode": "tape",
+        "item": "tv",
+        "question": "測測看，電視的長度",
+        "length": 132,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "blank": 132
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 32
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "5-4",
+        "mode": "tape",
+        "item": "tv",
+        "question": "測測看，電視的長度",
+        "length": 143,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "blank": 143
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 43
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      },
+      {
+        "code": "5-5",
+        "mode": "tape",
+        "item": "tv",
+        "question": "測測看，電視的長度",
+        "length": 154,
+        "frameAtAnswer": false,
+        "parts": [
+          {
+            "blank": 154
+          },
+          {
+            "text": "公分＝"
+          },
+          {
+            "blank": 1
+          },
+          {
+            "text": "公尺"
+          },
+          {
+            "blank": 54
+          },
+          {
+            "text": "公分"
+          }
+        ]
+      }
+    ]
+  ]
+}
