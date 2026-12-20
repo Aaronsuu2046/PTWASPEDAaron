@@ -1,0 +1,110 @@
+{
+  "id": "MA2173",
+  "GameType": "SelfDefine",
+  "TotalLevel": 2,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "觀察立體圖形，回答問題"
+  },
+  "GameConfig": {
+    "Hint": "按照問題，算一算"
+  },
+  "Questions": [
+    [
+      {
+        "code": "L1",
+        "step": 1,
+        "groups": [
+          {
+            "group": 1,
+            "asset": "yellow-cube",
+            "name": "黃色正方體",
+            "faces": 6,
+            "squares": 6,
+            "kind": "正方體",
+            "edges": 12,
+            "vertices": 8
+          },
+          {
+            "group": 2,
+            "asset": "yellow-cuboid",
+            "name": "黃色長方體",
+            "faces": 6,
+            "squares": 2,
+            "kind": "長方體",
+            "edges": 12,
+            "vertices": 8
+          },
+          {
+            "group": 3,
+            "asset": "green-cuboid",
+            "name": "綠色長方體",
+            "faces": 6,
+            "squares": 0,
+            "kind": "長方體",
+            "edges": 12,
+            "vertices": 8
+          },
+          {
+            "group": 4,
+            "asset": "green-cube",
+            "name": "綠色正方體",
+            "faces": 6,
+            "squares": 6,
+            "kind": "正方體",
+            "edges": 12,
+            "vertices": 8
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L2",
+        "step": 2,
+        "groups": [
+          {
+            "group": 1,
+            "asset": "yellow-cube",
+            "name": "黃色正方體",
+            "faces": 6,
+            "squares": 6,
+            "kind": "正方體",
+            "edges": 12,
+            "vertices": 8
+          },
+          {
+            "group": 2,
+            "asset": "yellow-cuboid",
+            "name": "黃色長方體",
+            "faces": 6,
+            "squares": 2,
+            "kind": "長方體",
+            "edges": 12,
+            "vertices": 8
+          },
+          {
+            "group": 3,
+            "asset": "green-cuboid",
+            "name": "綠色長方體",
+            "faces": 6,
+            "squares": 0,
+            "kind": "長方體",
+            "edges": 12,
+            "vertices": 8
+          },
+          {
+            "group": 4,
+            "asset": "green-cube",
+            "name": "綠色正方體",
+            "faces": 6,
+            "squares": 6,
+            "kind": "正方體",
+            "edges": 12,
+            "vertices": 8
+          }
+        ]
+      }
+    ]
+  ]
+}

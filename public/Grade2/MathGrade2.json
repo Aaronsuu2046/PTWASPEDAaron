@@ -837,6 +837,18 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "立體形體觀察家",
+            "Games": [
+              {
+                "id": "MA2173",
+                "Name": "立體形體觀察家",
+                "Description": "數面、邊與頂點",
+                "Img": "MA2173.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       },
