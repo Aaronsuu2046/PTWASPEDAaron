@@ -8,40 +8,28 @@
       <p v-if="hintText" class="tip">{{ hintText }}</p>
 
       <div class="main">
-        <!-- 左：一組圖案 × 份數（密碼鎖 1～9），下面畫出同樣份數的圖組；只是觀察輔助，不計分 -->
+        <!-- 左：一組圖案 × 份數（0～9 數字輪，預設 1），下面畫出同樣份數的圖組；只是觀察輔助，不計分 -->
         <div class="observe" data-pad-avoid>
           <div class="observe__head">
             <div class="one-group">
               <CountGroup :kind="icon" />
             </div>
             <span class="observe__sign">×</span>
-            <div class="lock" role="group" aria-label="份數">
-              <button
-                type="button"
-                class="lock__btn"
-                data-lock="up"
-                aria-label="份數加 1"
-                @click="spin(1)"
-              >
-                ▲
-              </button>
-              <span class="lock__digit" data-lock-value>{{ groups }}</span>
-              <button
-                type="button"
-                class="lock__btn"
-                data-lock="down"
-                aria-label="份數減 1"
-                @click="spin(-1)"
-              >
-                ▼
-              </button>
-            </div>
+            <DigitWheel
+              v-model="groups"
+              class="lock"
+              name="groups"
+              label="份數"
+              data-lock
+            />
             <span class="observe__unit">份</span>
           </div>
           <div
             class="observe__groups"
-            :style="{ '--cols': Math.min(groups, PER_ROW) }"
+            :style="{ '--cols': Math.max(1, Math.min(groups, PER_ROW)) }"
+            :data-groups="groups"
           >
+            <p v-if="groups === 0" class="observe__empty">0 份，沒有圖案</p>
             <div v-for="i in groups" :key="i" class="group-cell" data-group>
               <CountGroup :kind="icon" />
             </div>
@@ -98,17 +86,18 @@
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
 import FieldPad from "../../Grade4/games/Common/FieldPad.vue";
 import CountGroup from "../components/CountGroup.vue";
+import DigitWheel from "../components/DigitWheel.vue";
 
 const PER_ROW = 5;
 const MAX_LENGTH = 2;
 
 // 乘法表共用版型（MA2052～MA2055、MA2061～MA2064）
 // GameConfig { Icon（CountGroup 的 kind）, Hint }；題目 { code, rows: [{ a, b, p, blank }] }
-// 左邊份數用密碼鎖 1～9 調整（預設 1），即時畫出同樣份數的圖組，每列最多 5 組；
+// 左邊份數用 0～9 數字輪 DigitWheel 調整（預設 1；點一下加 1、上下拖或滾輪加減），即時畫出同樣份數的圖組，每列最多 5 組；
 // 送出只檢查右邊空格（各格分別判定，答錯標出錯格），左邊不列入判定
 export default {
   name: "TimesTable",
-  components: { FieldPad, CountGroup },
+  components: { FieldPad, CountGroup, DigitWheel },
   props: {
     gameData: { type: Object, required: true },
     gameConfig: { type: Object, default: () => ({}) },
@@ -149,10 +138,6 @@ export default {
     emitter.off("submitAnswer", this.checkAnswer);
   },
   methods: {
-    // 密碼鎖：1～9 循環
-    spin(step) {
-      this.groups = ((this.groups - 1 + step + 9) % 9) + 1;
-    },
     activate(event, r) {
       if (this.answered) return;
       this.active = r;
@@ -320,38 +305,17 @@ export default {
 }
 
 .lock {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0.2rem;
-  background-color: #37474f;
-  border-radius: 14px;
+  --wheel-size: 4rem;
+}
 
-  &__btn {
-    width: 3.4rem;
-    height: 2rem;
-    font-size: 1.1rem;
-    color: #ffffff;
-    background-color: #546e7a;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-
-    &:active {
-      background-color: #78909c;
-    }
-  }
-
-  &__digit {
-    width: 3.4rem;
-    margin: 0.2rem 0;
-    font-size: 2.4rem;
-    line-height: 1.2;
-    text-align: center;
-    color: #263238;
-    background-color: #ffffff;
-    border-radius: 8px;
-  }
+.observe__empty {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0.6rem 0;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: $font-bold;
+  color: #8d6e63;
 }
 
 .table {
