@@ -1,7 +1,8 @@
 <template>
   <div class="outer-container">
-    <div class="title">
-      <p>{{ gameIntroText }}</p>
+    <!-- 選填 questionAsTitle：題目文字放在最上面（淡橘底黑字），取代灰底說明文字 -->
+    <div class="title" :class="{ 'title--question': questionAsTitle }">
+      <p>{{ questionAsTitle ? gameData.question : gameIntroText }}</p>
     </div>
 
     <div class="game-area">
@@ -11,7 +12,11 @@
       >
         <div class="top-row">
           <!-- 題目文字：輸入板盡量不要蓋住 -->
-          <p v-if="gameData.question" class="question-text" data-pad-avoid>
+          <p
+            v-if="gameData.question && !questionAsTitle"
+            class="question-text"
+            data-pad-avoid
+          >
             {{ gameData.question }}
           </p>
           <!-- 計算紙：畫筆或定位版直式，只是算算看，不計分 -->
@@ -27,7 +32,10 @@
 
         <div
           class="main-row"
-          :class="{ 'main-row--scene': gameData.scene && !scratchOpen }"
+          :class="{
+            'main-row--scene':
+              (gameData.scene || gameData.figure) && !scratchOpen,
+          }"
         >
           <div class="work-col">
             <!-- 遞等式：每一列是固定文字與空格，點空格出現輸入板 -->
@@ -96,6 +104,13 @@
             v-if="gameData.scene && !scratchOpen"
             class="scene"
             :scene="gameData.scene"
+          />
+          <!-- 選填 figure：長方形／正方形、拼合圖形、磁磚圖（和應用題共用的圖） -->
+          <component
+            :is="figureComponent"
+            v-else-if="figureComponent && !scratchOpen"
+            class="scene scene--figure"
+            :figure="gameData.figure"
           />
         </div>
       </div>
@@ -256,6 +271,9 @@ import FieldPad from "../Common/FieldPad.vue";
 import VerticalScratch from "../Vertical/VerticalScratch.vue";
 import DivisionFill from "../Vertical/DivisionFill.vue";
 import MixedScene from "./MixedScene.vue";
+import RectFigure from "../WordProblemQuestion/RectFigure.vue";
+import CompositeFigure from "../WordProblemQuestion/CompositeFigure.vue";
+import TileFigure from "../WordProblemQuestion/TileFigure.vue";
 
 const OPS = ["+", "-", "×", "÷"];
 // 空格裡的運算符號顯示成和題目一樣的全形字
@@ -276,6 +294,9 @@ const MAX_LENGTH = 6;
 // （符號也要學生填時，直式跟著學生填的符號，不會先洩漏答案）
 // 選填 answers: [{ prefix, value, unit }]：答案列；選填 question：題目文字（應用題）
 // 選填 scene：情境圖（MixedScene），放在題目右邊
+// 選填 figure：{ shape: "rect" | "square" | "composite" | "tiles", ... }（應用題共用的圖），放在算式右邊
+// 選填 swaps: [[0, 1]]：這兩格的數可以互換（例如 12×16 也可寫 16×12）
+// prop questionAsTitle：題目文字取代上方說明文字
 // GameConfig.Hint：答錯時的提示；GameConfig.TimesTable: true 時計算紙多一個「九九表」分頁
 // 定位版的步驟是除法時用 DivisionFill 畫除法直式
 export default {
@@ -286,11 +307,15 @@ export default {
     VerticalScratch,
     DivisionFill,
     MixedScene,
+    RectFigure,
+    CompositeFigure,
+    TileFigure,
   },
   props: {
     gameData: { type: Object, required: true },
     gameConfig: { type: Object, default: () => ({}) },
     introText: { type: Object, default: null },
+    questionAsTitle: { type: Boolean, default: false },
   },
   emits: ["play-effect", "next-question", "add-record"],
   data() {
@@ -331,6 +356,13 @@ export default {
             return { key, value: m[1], isOp: OPS.includes(m[1]) };
           })
       );
+    },
+    figureComponent() {
+      const shape = this.gameData.figure?.shape;
+      if (!shape) return null;
+      if (shape === "composite") return "CompositeFigure";
+      if (shape === "tiles") return "TileFigure";
+      return "RectFigure";
     },
     blanks() {
       return this.parsedLines.flat().filter((part) => part.key);
@@ -470,7 +502,22 @@ export default {
     },
     findWrongKeys() {
       const wrong = [];
+      // swaps：兩格的數互換也算對（兩格都要對上互換後的數）
+      const swapped = new Set();
+      (this.gameData.swaps || []).forEach(([i, j]) => {
+        const a = this.blanks[i];
+        const b = this.blanks[j];
+        if (!a || !b) return;
+        if (
+          this.sameNumber(this.values[a.key], b.value) &&
+          this.sameNumber(this.values[b.key], a.value)
+        ) {
+          swapped.add(a.key);
+          swapped.add(b.key);
+        }
+      });
       this.blanks.forEach((b) => {
+        if (swapped.has(b.key)) return;
         const v = this.values[b.key];
         const ok = b.isOp ? v === b.value : this.sameNumber(v, b.value);
         if (!ok) wrong.push(b.key);
@@ -548,6 +595,17 @@ export default {
       font-size: $text-large;
       font-weight: $font-bold;
       margin: 0;
+    }
+
+    &--question {
+      background-color: #fff8e1;
+      border: 3px solid #ffcc80;
+      color: #212121;
+
+      p {
+        line-height: 1.5;
+        text-align: center;
+      }
     }
   }
 }

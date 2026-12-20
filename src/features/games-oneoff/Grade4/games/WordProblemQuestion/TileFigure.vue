@@ -3,7 +3,7 @@
     class="tile-figure"
     :viewBox="`0 0 ${VIEW_W} ${VIEW_H}`"
     role="img"
-    :aria-label="`磁磚圖，每一小格是 1 ${figure.cellUnit}，藍色是完好的磁磚`"
+    :aria-label="`磁磚圖，每一小格是 1 ${figure.cellUnit}，藍色是完好的磁磚，白色是損壞搬走的地方`"
   >
     <g v-for="(row, r) in figure.grid" :key="`r-${r}`">
       <g
@@ -17,22 +17,6 @@
           class="tile-figure__cell"
           :class="{ 'tile-figure__cell--good': cell }"
         />
-        <template v-if="!cell">
-          <line
-            :x1="size * 0.25"
-            :y1="size * 0.25"
-            :x2="size * 0.75"
-            :y2="size * 0.75"
-            class="tile-figure__cross"
-          />
-          <line
-            :x1="size * 0.75"
-            :y1="size * 0.25"
-            :x2="size * 0.25"
-            :y2="size * 0.75"
-            class="tile-figure__cross"
-          />
-        </template>
       </g>
     </g>
     <text :x="VIEW_W / 2" :y="VIEW_H - 10" class="tile-figure__legend">
@@ -42,7 +26,7 @@
 </template>
 
 <script>
-// 磁磚格子圖：grid 以 1 表示完好的磁磚（藍色）、0 表示破掉的磁磚（打叉）
+// 磁磚格子圖：grid 以 1 表示完好的磁磚（藍色）、0 表示損壞已搬走的地方（白色空格）
 export default {
   name: "TileFigure",
   props: {
