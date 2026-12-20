@@ -1,0 +1,878 @@
+{
+  "id": "MA2172",
+  "GameType": "SelfDefine",
+  "TotalLevel": 2,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "觀察物件，進行分類"
+  },
+  "GameConfig": {
+    "Hint": "觀察貼紙，按照標籤分類"
+  },
+  "Questions": [
+    [
+      {
+        "code": "L1",
+        "step": 1,
+        "groups": [
+          {
+            "group": 1,
+            "by": "color",
+            "categories": [
+              {
+                "label": "淺藍色",
+                "value": "light-blue"
+              },
+              {
+                "label": "粉紅色",
+                "value": "pink"
+              }
+            ],
+            "subs": [
+              {
+                "label": "淺藍星星",
+                "parent": 0,
+                "color": "light-blue",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "淺藍愛心",
+                "parent": 0,
+                "color": "light-blue",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "粉紅星星",
+                "parent": 1,
+                "color": "pink",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "粉紅愛心",
+                "parent": 1,
+                "color": "pink",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s1",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s2",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s3",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s4",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s5",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s6",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s7",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s8",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s9",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              }
+            ]
+          },
+          {
+            "group": 2,
+            "by": "shape",
+            "categories": [
+              {
+                "label": "星星",
+                "value": "star"
+              },
+              {
+                "label": "愛心",
+                "value": "heart"
+              }
+            ],
+            "subs": [
+              {
+                "label": "星星淺藍",
+                "parent": 0,
+                "color": "light-blue",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "星星粉紅",
+                "parent": 0,
+                "color": "pink",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "愛心淺藍",
+                "parent": 1,
+                "color": "light-blue",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "愛心粉紅",
+                "parent": 1,
+                "color": "pink",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s1",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s2",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s3",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s4",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s5",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s6",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s7",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s8",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s9",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              }
+            ]
+          },
+          {
+            "group": 3,
+            "by": "shape",
+            "categories": [
+              {
+                "label": "星星",
+                "value": "star"
+              },
+              {
+                "label": "愛心",
+                "value": "heart"
+              }
+            ],
+            "subs": [
+              {
+                "label": "星星綠",
+                "parent": 0,
+                "color": "green",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "星星黃",
+                "parent": 0,
+                "color": "yellow",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "愛心綠",
+                "parent": 1,
+                "color": "green",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "愛心黃",
+                "parent": 1,
+                "color": "yellow",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s1",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s2",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s3",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s4",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s5",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s6",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s7",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s8",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s9",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              }
+            ]
+          },
+          {
+            "group": 4,
+            "by": "color",
+            "categories": [
+              {
+                "label": "綠色",
+                "value": "green"
+              },
+              {
+                "label": "黃色",
+                "value": "yellow"
+              }
+            ],
+            "subs": [
+              {
+                "label": "綠星星",
+                "parent": 0,
+                "color": "green",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "綠愛心",
+                "parent": 0,
+                "color": "green",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "黃星星",
+                "parent": 1,
+                "color": "yellow",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "黃愛心",
+                "parent": 1,
+                "color": "yellow",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s1",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s2",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s3",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s4",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s5",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s6",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s7",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s8",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s9",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L2",
+        "step": 2,
+        "groups": [
+          {
+            "group": 1,
+            "by": "color",
+            "categories": [
+              {
+                "label": "淺藍色",
+                "value": "light-blue"
+              },
+              {
+                "label": "粉紅色",
+                "value": "pink"
+              }
+            ],
+            "subs": [
+              {
+                "label": "淺藍星星",
+                "parent": 0,
+                "color": "light-blue",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "淺藍愛心",
+                "parent": 0,
+                "color": "light-blue",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "粉紅星星",
+                "parent": 1,
+                "color": "pink",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "粉紅愛心",
+                "parent": 1,
+                "color": "pink",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s1",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s2",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s3",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s4",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s5",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s6",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s7",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s8",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s9",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              }
+            ]
+          },
+          {
+            "group": 2,
+            "by": "shape",
+            "categories": [
+              {
+                "label": "星星",
+                "value": "star"
+              },
+              {
+                "label": "愛心",
+                "value": "heart"
+              }
+            ],
+            "subs": [
+              {
+                "label": "星星淺藍",
+                "parent": 0,
+                "color": "light-blue",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "星星粉紅",
+                "parent": 0,
+                "color": "pink",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "愛心淺藍",
+                "parent": 1,
+                "color": "light-blue",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "愛心粉紅",
+                "parent": 1,
+                "color": "pink",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s1",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s2",
+                "color": "light-blue",
+                "shape": "star",
+                "file": "star-light-blue.svg"
+              },
+              {
+                "id": "s3",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s4",
+                "color": "pink",
+                "shape": "star",
+                "file": "star-pink.svg"
+              },
+              {
+                "id": "s5",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s6",
+                "color": "light-blue",
+                "shape": "heart",
+                "file": "heart-light-blue.svg"
+              },
+              {
+                "id": "s7",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s8",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              },
+              {
+                "id": "s9",
+                "color": "pink",
+                "shape": "heart",
+                "file": "heart-pink.svg"
+              }
+            ]
+          },
+          {
+            "group": 3,
+            "by": "shape",
+            "categories": [
+              {
+                "label": "星星",
+                "value": "star"
+              },
+              {
+                "label": "愛心",
+                "value": "heart"
+              }
+            ],
+            "subs": [
+              {
+                "label": "星星綠",
+                "parent": 0,
+                "color": "green",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "星星黃",
+                "parent": 0,
+                "color": "yellow",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "愛心綠",
+                "parent": 1,
+                "color": "green",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "愛心黃",
+                "parent": 1,
+                "color": "yellow",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s1",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s2",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s3",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s4",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s5",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s6",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s7",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s8",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s9",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              }
+            ]
+          },
+          {
+            "group": 4,
+            "by": "color",
+            "categories": [
+              {
+                "label": "綠色",
+                "value": "green"
+              },
+              {
+                "label": "黃色",
+                "value": "yellow"
+              }
+            ],
+            "subs": [
+              {
+                "label": "綠星星",
+                "parent": 0,
+                "color": "green",
+                "shape": "star",
+                "count": 3
+              },
+              {
+                "label": "綠愛心",
+                "parent": 0,
+                "color": "green",
+                "shape": "heart",
+                "count": 2
+              },
+              {
+                "label": "黃星星",
+                "parent": 1,
+                "color": "yellow",
+                "shape": "star",
+                "count": 2
+              },
+              {
+                "label": "黃愛心",
+                "parent": 1,
+                "color": "yellow",
+                "shape": "heart",
+                "count": 3
+              }
+            ],
+            "stickers": [
+              {
+                "id": "s0",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s1",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s2",
+                "color": "green",
+                "shape": "star",
+                "file": "star-green.svg"
+              },
+              {
+                "id": "s3",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s4",
+                "color": "green",
+                "shape": "heart",
+                "file": "heart-green.svg"
+              },
+              {
+                "id": "s5",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s6",
+                "color": "yellow",
+                "shape": "star",
+                "file": "star-yellow.svg"
+              },
+              {
+                "id": "s7",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s8",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              },
+              {
+                "id": "s9",
+                "color": "yellow",
+                "shape": "heart",
+                "file": "heart-yellow.svg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}
