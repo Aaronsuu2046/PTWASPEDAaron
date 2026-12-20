@@ -106,6 +106,12 @@
             :scene="gameData.scene"
           />
           <!-- 選填 figure：長方形／正方形、拼合圖形、磁磚圖（和應用題共用的圖） -->
+          <img
+            v-else-if="figureImage && !scratchOpen"
+            class="scene scene--figure scene--image"
+            :src="figureImage"
+            :alt="gameData.figure.alt || ''"
+          />
           <component
             :is="figureComponent"
             v-else-if="figureComponent && !scratchOpen"
@@ -271,6 +277,7 @@ import FieldPad from "../Common/FieldPad.vue";
 import VerticalScratch from "../Vertical/VerticalScratch.vue";
 import DivisionFill from "../Vertical/DivisionFill.vue";
 import MixedScene from "./MixedScene.vue";
+import { getGameAssets } from "@/lib/get-assets.js";
 import RectFigure from "../WordProblemQuestion/RectFigure.vue";
 import CompositeFigure from "../WordProblemQuestion/CompositeFigure.vue";
 import TileFigure from "../WordProblemQuestion/TileFigure.vue";
@@ -294,7 +301,8 @@ const MAX_LENGTH = 6;
 // （符號也要學生填時，直式跟著學生填的符號，不會先洩漏答案）
 // 選填 answers: [{ prefix, value, unit }]：答案列；選填 question：題目文字（應用題）
 // 選填 scene：情境圖（MixedScene），放在題目右邊
-// 選填 figure：{ shape: "rect" | "square" | "composite" | "tiles", ... }（應用題共用的圖），放在算式右邊
+// 選填 figure：{ shape: "rect" | "square" | "composite" | "tiles", ... }（應用題共用的圖），放在算式右邊；
+//   { shape: "image", game, file, alt }：用 src/assets/games/<game>/<file> 的正式插圖
 // 選填 swaps: [[0, 1]]：這兩格的數可以互換（例如 12×16 也可寫 16×12）
 // prop questionAsTitle：題目文字取代上方說明文字
 // GameConfig.Hint：答錯時的提示；GameConfig.TimesTable: true 時計算紙多一個「九九表」分頁
@@ -357,9 +365,13 @@ export default {
           })
       );
     },
+    figureImage() {
+      const f = this.gameData.figure;
+      return f?.shape === "image" ? getGameAssets(f.game, f.file) : "";
+    },
     figureComponent() {
       const shape = this.gameData.figure?.shape;
-      if (!shape) return null;
+      if (!shape || shape === "image") return null;
       if (shape === "composite") return "CompositeFigure";
       if (shape === "tiles") return "TileFigure";
       return "RectFigure";
@@ -670,6 +682,11 @@ export default {
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
+}
+
+.scene--image {
+  object-fit: contain;
+  max-height: 22rem;
 }
 
 .scene {

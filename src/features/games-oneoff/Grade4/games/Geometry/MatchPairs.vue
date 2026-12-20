@@ -47,8 +47,15 @@
         @pointercancel="cancelDrag"
         @click="onLeftClick(item.id)"
       >
+        <!-- 選填 image：正式插圖，取代程式畫的四邊形 -->
+        <img
+          v-if="item.image"
+          :src="item.image"
+          :alt="item.alt || ''"
+          class="match__img"
+        />
         <QuadShape
-          v-if="item.kind === 'shape'"
+          v-else-if="item.kind === 'shape'"
           :shape="item.shape"
           :diagonal="item.diagonal"
         />
@@ -71,8 +78,15 @@
         @click="onRightClick(item.id)"
       >
         <span class="match__dot match__dot--right" />
+        <!-- 選填 image：正式插圖，取代程式畫的四邊形 -->
+        <img
+          v-if="item.image"
+          :src="item.image"
+          :alt="item.alt || ''"
+          class="match__img"
+        />
         <QuadShape
-          v-if="item.kind === 'shape'"
+          v-else-if="item.kind === 'shape'"
           :shape="item.shape"
           :diagonal="item.diagonal"
         />
@@ -413,5 +427,11 @@ export default {
       }
     }
   }
+}
+
+.match__img {
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
 }
 </style>
