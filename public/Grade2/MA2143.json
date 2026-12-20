@@ -1,0 +1,675 @@
+{
+  "id": "MA2143",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "查看月曆，找出指定天數前、後的日期。"
+  },
+  "GameConfig": {
+    "Year": 2025,
+    "Hint": "從指定日期開始圈起來。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "find": "valid",
+        "known": {
+          "m": 9,
+          "d": 9
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 9,
+            "d": 12
+          },
+          {
+            "m": 9,
+            "d": 13
+          }
+        ],
+        "answer": {
+          "m": 9,
+          "d": 12
+        },
+        "months": [9],
+        "food": "toast"
+      },
+      {
+        "code": "1-2",
+        "find": "valid",
+        "known": {
+          "m": 9,
+          "d": 2
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 9,
+            "d": 5
+          },
+          {
+            "m": 9,
+            "d": 6
+          }
+        ],
+        "answer": {
+          "m": 9,
+          "d": 6
+        },
+        "months": [9],
+        "food": "toast"
+      },
+      {
+        "code": "1-3",
+        "find": "valid",
+        "known": {
+          "m": 9,
+          "d": 6
+        },
+        "days": 6,
+        "period": "6 天",
+        "stickers": [
+          {
+            "m": 9,
+            "d": 11
+          },
+          {
+            "m": 9,
+            "d": 12
+          }
+        ],
+        "answer": {
+          "m": 9,
+          "d": 11
+        },
+        "months": [9],
+        "food": "toast"
+      },
+      {
+        "code": "1-4",
+        "find": "valid",
+        "known": {
+          "m": 9,
+          "d": 13
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 9,
+            "d": 17
+          },
+          {
+            "m": 9,
+            "d": 16
+          }
+        ],
+        "answer": {
+          "m": 9,
+          "d": 16
+        },
+        "months": [9],
+        "food": "toast"
+      },
+      {
+        "code": "1-5",
+        "find": "valid",
+        "known": {
+          "m": 9,
+          "d": 22
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 9,
+            "d": 26
+          },
+          {
+            "m": 9,
+            "d": 27
+          }
+        ],
+        "answer": {
+          "m": 9,
+          "d": 26
+        },
+        "months": [9],
+        "food": "toast"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "find": "mfg",
+        "known": {
+          "m": 3,
+          "d": 11
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 3,
+            "d": 6
+          },
+          {
+            "m": 3,
+            "d": 7
+          }
+        ],
+        "answer": {
+          "m": 3,
+          "d": 7
+        },
+        "months": [3],
+        "food": "cake"
+      },
+      {
+        "code": "2-2",
+        "find": "mfg",
+        "known": {
+          "m": 3,
+          "d": 29
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 3,
+            "d": 26
+          },
+          {
+            "m": 3,
+            "d": 25
+          }
+        ],
+        "answer": {
+          "m": 3,
+          "d": 26
+        },
+        "months": [3],
+        "food": "cake"
+      },
+      {
+        "code": "2-3",
+        "find": "mfg",
+        "known": {
+          "m": 3,
+          "d": 19
+        },
+        "days": 3,
+        "period": "3 天",
+        "stickers": [
+          {
+            "m": 3,
+            "d": 16
+          },
+          {
+            "m": 3,
+            "d": 17
+          }
+        ],
+        "answer": {
+          "m": 3,
+          "d": 17
+        },
+        "months": [3],
+        "food": "cake"
+      },
+      {
+        "code": "2-4",
+        "find": "mfg",
+        "known": {
+          "m": 3,
+          "d": 10
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 3,
+            "d": 7
+          },
+          {
+            "m": 3,
+            "d": 8
+          }
+        ],
+        "answer": {
+          "m": 3,
+          "d": 7
+        },
+        "months": [3],
+        "food": "cake"
+      },
+      {
+        "code": "2-5",
+        "find": "mfg",
+        "known": {
+          "m": 3,
+          "d": 26
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 3,
+            "d": 21
+          },
+          {
+            "m": 3,
+            "d": 22
+          }
+        ],
+        "answer": {
+          "m": 3,
+          "d": 22
+        },
+        "months": [3],
+        "food": "cake"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "find": "valid",
+        "known": {
+          "m": 4,
+          "d": 29
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 5,
+            "d": 1
+          },
+          {
+            "m": 5,
+            "d": 2
+          }
+        ],
+        "answer": {
+          "m": 5,
+          "d": 2
+        },
+        "months": [4, 5],
+        "food": "toast"
+      },
+      {
+        "code": "3-2",
+        "find": "valid",
+        "known": {
+          "m": 4,
+          "d": 27
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 4,
+            "d": 30
+          },
+          {
+            "m": 5,
+            "d": 1
+          }
+        ],
+        "answer": {
+          "m": 5,
+          "d": 1
+        },
+        "months": [4, 5],
+        "food": "toast"
+      },
+      {
+        "code": "3-3",
+        "find": "valid",
+        "known": {
+          "m": 4,
+          "d": 30
+        },
+        "days": 6,
+        "period": "6 天",
+        "stickers": [
+          {
+            "m": 5,
+            "d": 5
+          },
+          {
+            "m": 5,
+            "d": 6
+          }
+        ],
+        "answer": {
+          "m": 5,
+          "d": 5
+        },
+        "months": [4, 5],
+        "food": "toast"
+      },
+      {
+        "code": "3-4",
+        "find": "valid",
+        "known": {
+          "m": 4,
+          "d": 30
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 5,
+            "d": 4
+          },
+          {
+            "m": 5,
+            "d": 3
+          }
+        ],
+        "answer": {
+          "m": 5,
+          "d": 3
+        },
+        "months": [4, 5],
+        "food": "toast"
+      },
+      {
+        "code": "3-5",
+        "find": "valid",
+        "known": {
+          "m": 4,
+          "d": 28
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 5,
+            "d": 2
+          },
+          {
+            "m": 5,
+            "d": 3
+          }
+        ],
+        "answer": {
+          "m": 5,
+          "d": 2
+        },
+        "months": [4, 5],
+        "food": "toast"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "find": "mfg",
+        "known": {
+          "m": 7,
+          "d": 3
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 6,
+            "d": 28
+          },
+          {
+            "m": 6,
+            "d": 29
+          }
+        ],
+        "answer": {
+          "m": 6,
+          "d": 29
+        },
+        "months": [6, 7],
+        "food": "cake"
+      },
+      {
+        "code": "4-2",
+        "find": "mfg",
+        "known": {
+          "m": 7,
+          "d": 1
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 6,
+            "d": 28
+          },
+          {
+            "m": 6,
+            "d": 29
+          }
+        ],
+        "answer": {
+          "m": 6,
+          "d": 28
+        },
+        "months": [6, 7],
+        "food": "cake"
+      },
+      {
+        "code": "4-3",
+        "find": "mfg",
+        "known": {
+          "m": 7,
+          "d": 2
+        },
+        "days": 3,
+        "period": "3 天",
+        "stickers": [
+          {
+            "m": 6,
+            "d": 29
+          },
+          {
+            "m": 6,
+            "d": 30
+          }
+        ],
+        "answer": {
+          "m": 6,
+          "d": 30
+        },
+        "months": [6, 7],
+        "food": "cake"
+      },
+      {
+        "code": "4-4",
+        "find": "mfg",
+        "known": {
+          "m": 7,
+          "d": 3
+        },
+        "days": 4,
+        "period": "4 天",
+        "stickers": [
+          {
+            "m": 6,
+            "d": 30
+          },
+          {
+            "m": 6,
+            "d": 29
+          }
+        ],
+        "answer": {
+          "m": 6,
+          "d": 30
+        },
+        "months": [6, 7],
+        "food": "cake"
+      },
+      {
+        "code": "4-5",
+        "find": "mfg",
+        "known": {
+          "m": 7,
+          "d": 1
+        },
+        "days": 5,
+        "period": "5 天",
+        "stickers": [
+          {
+            "m": 6,
+            "d": 26
+          },
+          {
+            "m": 6,
+            "d": 27
+          }
+        ],
+        "answer": {
+          "m": 6,
+          "d": 27
+        },
+        "months": [6, 7],
+        "food": "cake"
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "find": "valid",
+        "known": {
+          "m": 10,
+          "d": 5
+        },
+        "days": 7,
+        "period": "1 星期",
+        "stickers": [
+          {
+            "m": 10,
+            "d": 11
+          },
+          {
+            "m": 10,
+            "d": 12
+          }
+        ],
+        "answer": {
+          "m": 10,
+          "d": 11
+        },
+        "months": [10],
+        "food": "toast"
+      },
+      {
+        "code": "5-2",
+        "find": "valid",
+        "known": {
+          "m": 10,
+          "d": 14
+        },
+        "days": 7,
+        "period": "1 星期",
+        "stickers": [
+          {
+            "m": 10,
+            "d": 21
+          },
+          {
+            "m": 10,
+            "d": 20
+          }
+        ],
+        "answer": {
+          "m": 10,
+          "d": 20
+        },
+        "months": [10],
+        "food": "toast"
+      },
+      {
+        "code": "5-3",
+        "find": "mfg",
+        "known": {
+          "m": 10,
+          "d": 25
+        },
+        "days": 7,
+        "period": "1 星期",
+        "stickers": [
+          {
+            "m": 10,
+            "d": 18
+          },
+          {
+            "m": 10,
+            "d": 19
+          }
+        ],
+        "answer": {
+          "m": 10,
+          "d": 19
+        },
+        "months": [10],
+        "food": "cake"
+      },
+      {
+        "code": "5-4",
+        "find": "mfg",
+        "known": {
+          "m": 10,
+          "d": 8
+        },
+        "days": 7,
+        "period": "1 星期",
+        "stickers": [
+          {
+            "m": 10,
+            "d": 1
+          },
+          {
+            "m": 10,
+            "d": 2
+          }
+        ],
+        "answer": {
+          "m": 10,
+          "d": 2
+        },
+        "months": [10],
+        "food": "cake"
+      },
+      {
+        "code": "5-5",
+        "find": "mfg",
+        "known": {
+          "m": 10,
+          "d": 30
+        },
+        "days": 7,
+        "period": "1 星期",
+        "stickers": [
+          {
+            "m": 10,
+            "d": 23
+          },
+          {
+            "m": 10,
+            "d": 24
+          }
+        ],
+        "answer": {
+          "m": 10,
+          "d": 24
+        },
+        "months": [10],
+        "food": "cake"
+      }
+    ]
+  ]
+}
