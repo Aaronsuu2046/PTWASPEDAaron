@@ -810,6 +810,23 @@
             ]
           }
         ]
+      },
+      {
+        "Title": "8 - 分裝與平分",
+        "Section": [
+          {
+            "Title": "裝一裝剛剛好",
+            "Games": [
+              {
+                "id": "MA2181",
+                "Name": "裝一裝剛剛好",
+                "Description": "按指定數量分裝",
+                "Img": "MA2181.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
       }
     ]
   }
