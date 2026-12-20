@@ -153,7 +153,7 @@ export default {
     left: 50%;
     transform: translate(-50%, -0.15em);
     white-space: nowrap;
-    font-size: 0.62em;
+    font-size: 0.74em;
     font-weight: 700;
     color: #e65100;
     background: #fff8e1;
