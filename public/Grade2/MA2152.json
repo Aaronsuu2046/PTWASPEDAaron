@@ -1,0 +1,247 @@
+{
+  "id": "MA2152",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "移動賽車，前往正確的選項"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "1",
+        "bank": [
+          {
+            "code": "1-1",
+            "left": "0 × 5",
+            "op": "＝",
+            "right": "□",
+            "options": ["0", "5"],
+            "answer": "0"
+          },
+          {
+            "code": "1-2",
+            "left": "0 × 1",
+            "op": "＝",
+            "right": "□",
+            "options": ["1", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "1-3",
+            "left": "0 × 8",
+            "op": "＝",
+            "right": "□",
+            "options": ["8", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "1-4",
+            "left": "0 × 6",
+            "op": "＝",
+            "right": "□",
+            "options": ["0", "6"],
+            "answer": "0"
+          },
+          {
+            "code": "1-5",
+            "left": "0 × 3",
+            "op": "＝",
+            "right": "□",
+            "options": ["0", "3"],
+            "answer": "0"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2",
+        "bank": [
+          {
+            "code": "2-1",
+            "left": "0 × 4",
+            "op": "＝",
+            "right": "□",
+            "options": ["0", "4"],
+            "answer": "0"
+          },
+          {
+            "code": "2-2",
+            "left": "0 × 2",
+            "op": "＝",
+            "right": "□",
+            "options": ["2", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "2-3",
+            "left": "0 × 7",
+            "op": "＝",
+            "right": "□",
+            "options": ["7", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "2-4",
+            "left": "0 × 9",
+            "op": "＝",
+            "right": "□",
+            "options": ["0", "9"],
+            "answer": "0"
+          },
+          {
+            "code": "2-5",
+            "left": "0 × 9",
+            "op": "＝",
+            "right": "□",
+            "options": ["9", "0"],
+            "answer": "0"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3",
+        "bank": [
+          {
+            "code": "3-1",
+            "left": "1 × 4",
+            "op": "＝",
+            "right": "□",
+            "options": ["1", "4"],
+            "answer": "4"
+          },
+          {
+            "code": "3-2",
+            "left": "1 × 2",
+            "op": "＝",
+            "right": "□",
+            "options": ["2", "12"],
+            "answer": "2"
+          },
+          {
+            "code": "3-3",
+            "left": "1 × 7",
+            "op": "＝",
+            "right": "□",
+            "options": ["7", "17"],
+            "answer": "7"
+          },
+          {
+            "code": "3-4",
+            "left": "1 × 9",
+            "op": "＝",
+            "right": "□",
+            "options": ["1", "9"],
+            "answer": "9"
+          },
+          {
+            "code": "3-5",
+            "left": "1 × 9",
+            "op": "＝",
+            "right": "□",
+            "options": ["9", "19"],
+            "answer": "9"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "4",
+        "bank": [
+          {
+            "code": "4-1",
+            "left": "1 × 5",
+            "op": "＝",
+            "right": "□",
+            "options": ["15", "5"],
+            "answer": "5"
+          },
+          {
+            "code": "4-2",
+            "left": "1 × 1",
+            "op": "＝",
+            "right": "□",
+            "options": ["11", "1"],
+            "answer": "1"
+          },
+          {
+            "code": "4-3",
+            "left": "1 × 8",
+            "op": "＝",
+            "right": "□",
+            "options": ["8", "9"],
+            "answer": "8"
+          },
+          {
+            "code": "4-4",
+            "left": "1 × 6",
+            "op": "＝",
+            "right": "□",
+            "options": ["16", "6"],
+            "answer": "6"
+          },
+          {
+            "code": "4-5",
+            "left": "1 × 3",
+            "op": "＝",
+            "right": "□",
+            "options": ["13", "3"],
+            "answer": "3"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "5",
+        "bank": [
+          {
+            "code": "5-1",
+            "left": "0 × 1",
+            "op": "＝",
+            "right": "□",
+            "options": ["0", "1"],
+            "answer": "0"
+          },
+          {
+            "code": "5-2",
+            "left": "1 × 0",
+            "op": "＝",
+            "right": "□",
+            "options": ["1", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "5-3",
+            "left": "1 × 0",
+            "op": "＝",
+            "right": "□",
+            "options": ["10", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "5-4",
+            "left": "1 × 0",
+            "op": "＝",
+            "right": "□",
+            "options": ["11", "0"],
+            "answer": "0"
+          },
+          {
+            "code": "5-5",
+            "left": "0 × 1",
+            "op": "＝",
+            "right": "□",
+            "options": ["1", "0"],
+            "answer": "0"
+          }
+        ]
+      }
+    ]
+  ]
+}
