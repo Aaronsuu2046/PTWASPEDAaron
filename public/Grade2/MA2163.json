@@ -1,0 +1,711 @@
+{
+  "id": "MA2163",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "想一想，比較長度。"
+  },
+  "GameConfig": {},
+  "Questions": [
+    [
+      {
+        "code": "L1",
+        "step": 1,
+        "groups": [
+          {
+            "group": 1,
+            "axis": "h",
+            "ref": "chair",
+            "objects": {
+              "bucket": {
+                "name": "水桶",
+                "w": 249,
+                "h": 255,
+                "size": "s"
+              },
+              "chair": {
+                "name": "椅子",
+                "w": 203,
+                "h": 295,
+                "size": "m"
+              },
+              "table": {
+                "name": "桌子",
+                "w": 331,
+                "h": 211,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "1-1",
+                "text": "桌子比椅子高",
+                "target": "table",
+                "answer": "l"
+              },
+              {
+                "code": "1-2",
+                "text": "椅子比水桶高",
+                "target": "bucket",
+                "answer": "s"
+              },
+              {
+                "code": "1-3",
+                "text": "桌子和水桶比，哪一個比較高？",
+                "options": ["table", "bucket"],
+                "answer": "table"
+              }
+            ]
+          },
+          {
+            "group": 2,
+            "axis": "h",
+            "ref": "mei",
+            "objects": {
+              "xiong": {
+                "name": "大雄",
+                "w": 149,
+                "h": 343,
+                "size": "s"
+              },
+              "mei": {
+                "name": "小美",
+                "w": 241,
+                "h": 337,
+                "size": "m"
+              },
+              "lele": {
+                "name": "樂樂",
+                "w": 147,
+                "h": 325,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "2-1",
+                "text": "樂樂比小美高",
+                "target": "lele",
+                "answer": "l"
+              },
+              {
+                "code": "2-2",
+                "text": "大雄比小美矮",
+                "target": "xiong",
+                "answer": "s"
+              },
+              {
+                "code": "2-3",
+                "text": "樂樂和大雄比，誰比較高？",
+                "options": ["lele", "xiong"],
+                "answer": "lele"
+              }
+            ]
+          },
+          {
+            "group": 3,
+            "axis": "w",
+            "ref": "board",
+            "objects": {
+              "sink": {
+                "name": "洗手台",
+                "w": 333,
+                "h": 271,
+                "size": "s"
+              },
+              "board": {
+                "name": "黑板",
+                "w": 321,
+                "h": 185,
+                "size": "m"
+              },
+              "shoes": {
+                "name": "鞋櫃",
+                "w": 349,
+                "h": 237,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "3-1",
+                "text": "洗手台比黑板短",
+                "target": "sink",
+                "answer": "s"
+              },
+              {
+                "code": "3-2",
+                "text": "鞋櫃比黑板長",
+                "target": "shoes",
+                "answer": "l"
+              },
+              {
+                "code": "3-3",
+                "text": "洗手台和鞋櫃比，哪一個比較短？",
+                "options": ["sink", "shoes"],
+                "answer": "sink"
+              }
+            ]
+          },
+          {
+            "group": 4,
+            "axis": "h",
+            "ref": "stop",
+            "objects": {
+              "banner": {
+                "name": "廣告立旗",
+                "w": 169,
+                "h": 323,
+                "size": "s"
+              },
+              "stop": {
+                "name": "公車站牌",
+                "w": 175,
+                "h": 297,
+                "size": "m"
+              },
+              "lamp": {
+                "name": "路燈",
+                "w": 175,
+                "h": 311,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "4-1",
+                "text": "公車站牌比廣告立旗高",
+                "target": "banner",
+                "answer": "s"
+              },
+              {
+                "code": "4-2",
+                "text": "路燈比公車站牌高",
+                "target": "lamp",
+                "answer": "l"
+              },
+              {
+                "code": "4-3",
+                "text": "廣告立牌和路燈比，哪一個比較高？",
+                "options": ["lamp", "banner"],
+                "answer": "lamp"
+              }
+            ]
+          },
+          {
+            "group": 5,
+            "axis": "w",
+            "ref": "rope",
+            "objects": {
+              "stick": {
+                "name": "木棍",
+                "w": 327,
+                "h": 39,
+                "size": "s"
+              },
+              "rope": {
+                "name": "曬衣繩",
+                "w": 337,
+                "h": 49,
+                "size": "m"
+              },
+              "bamboo": {
+                "name": "竹竿",
+                "w": 327,
+                "h": 49,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "5-1",
+                "text": "竹竿比曬衣繩長",
+                "target": "bamboo",
+                "answer": "l"
+              },
+              {
+                "code": "5-2",
+                "text": "曬衣繩比木棍長",
+                "target": "stick",
+                "answer": "s"
+              },
+              {
+                "code": "5-3",
+                "text": "木棍和竹竿比，哪一個比較短？",
+                "options": ["stick", "bamboo"],
+                "answer": "stick"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L2",
+        "step": 2,
+        "groups": [
+          {
+            "group": 1,
+            "axis": "h",
+            "ref": "chair",
+            "objects": {
+              "bucket": {
+                "name": "水桶",
+                "w": 249,
+                "h": 255,
+                "size": "s"
+              },
+              "chair": {
+                "name": "椅子",
+                "w": 203,
+                "h": 295,
+                "size": "m"
+              },
+              "table": {
+                "name": "桌子",
+                "w": 331,
+                "h": 211,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "1-1",
+                "text": "桌子比椅子高",
+                "target": "table",
+                "answer": "l"
+              },
+              {
+                "code": "1-2",
+                "text": "椅子比水桶高",
+                "target": "bucket",
+                "answer": "s"
+              },
+              {
+                "code": "1-3",
+                "text": "桌子和水桶比，哪一個比較高？",
+                "options": ["table", "bucket"],
+                "answer": "table"
+              }
+            ]
+          },
+          {
+            "group": 2,
+            "axis": "h",
+            "ref": "mei",
+            "objects": {
+              "xiong": {
+                "name": "大雄",
+                "w": 149,
+                "h": 343,
+                "size": "s"
+              },
+              "mei": {
+                "name": "小美",
+                "w": 241,
+                "h": 337,
+                "size": "m"
+              },
+              "lele": {
+                "name": "樂樂",
+                "w": 147,
+                "h": 325,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "2-1",
+                "text": "樂樂比小美高",
+                "target": "lele",
+                "answer": "l"
+              },
+              {
+                "code": "2-2",
+                "text": "大雄比小美矮",
+                "target": "xiong",
+                "answer": "s"
+              },
+              {
+                "code": "2-3",
+                "text": "樂樂和大雄比，誰比較高？",
+                "options": ["lele", "xiong"],
+                "answer": "lele"
+              }
+            ]
+          },
+          {
+            "group": 3,
+            "axis": "w",
+            "ref": "board",
+            "objects": {
+              "sink": {
+                "name": "洗手台",
+                "w": 333,
+                "h": 271,
+                "size": "s"
+              },
+              "board": {
+                "name": "黑板",
+                "w": 321,
+                "h": 185,
+                "size": "m"
+              },
+              "shoes": {
+                "name": "鞋櫃",
+                "w": 349,
+                "h": 237,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "3-1",
+                "text": "洗手台比黑板短",
+                "target": "sink",
+                "answer": "s"
+              },
+              {
+                "code": "3-2",
+                "text": "鞋櫃比黑板長",
+                "target": "shoes",
+                "answer": "l"
+              },
+              {
+                "code": "3-3",
+                "text": "洗手台和鞋櫃比，哪一個比較短？",
+                "options": ["sink", "shoes"],
+                "answer": "sink"
+              }
+            ]
+          },
+          {
+            "group": 4,
+            "axis": "h",
+            "ref": "stop",
+            "objects": {
+              "banner": {
+                "name": "廣告立旗",
+                "w": 169,
+                "h": 323,
+                "size": "s"
+              },
+              "stop": {
+                "name": "公車站牌",
+                "w": 175,
+                "h": 297,
+                "size": "m"
+              },
+              "lamp": {
+                "name": "路燈",
+                "w": 175,
+                "h": 311,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "4-1",
+                "text": "公車站牌比廣告立旗高",
+                "target": "banner",
+                "answer": "s"
+              },
+              {
+                "code": "4-2",
+                "text": "路燈比公車站牌高",
+                "target": "lamp",
+                "answer": "l"
+              },
+              {
+                "code": "4-3",
+                "text": "廣告立牌和路燈比，哪一個比較高？",
+                "options": ["lamp", "banner"],
+                "answer": "lamp"
+              }
+            ]
+          },
+          {
+            "group": 5,
+            "axis": "w",
+            "ref": "rope",
+            "objects": {
+              "stick": {
+                "name": "木棍",
+                "w": 327,
+                "h": 39,
+                "size": "s"
+              },
+              "rope": {
+                "name": "曬衣繩",
+                "w": 337,
+                "h": 49,
+                "size": "m"
+              },
+              "bamboo": {
+                "name": "竹竿",
+                "w": 327,
+                "h": 49,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "5-1",
+                "text": "竹竿比曬衣繩長",
+                "target": "bamboo",
+                "answer": "l"
+              },
+              {
+                "code": "5-2",
+                "text": "曬衣繩比木棍長",
+                "target": "stick",
+                "answer": "s"
+              },
+              {
+                "code": "5-3",
+                "text": "木棍和竹竿比，哪一個比較短？",
+                "options": ["stick", "bamboo"],
+                "answer": "stick"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "L3",
+        "step": 3,
+        "groups": [
+          {
+            "group": 1,
+            "axis": "h",
+            "ref": "chair",
+            "objects": {
+              "bucket": {
+                "name": "水桶",
+                "w": 249,
+                "h": 255,
+                "size": "s"
+              },
+              "chair": {
+                "name": "椅子",
+                "w": 203,
+                "h": 295,
+                "size": "m"
+              },
+              "table": {
+                "name": "桌子",
+                "w": 331,
+                "h": 211,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "1-1",
+                "text": "桌子比椅子高",
+                "target": "table",
+                "answer": "l"
+              },
+              {
+                "code": "1-2",
+                "text": "椅子比水桶高",
+                "target": "bucket",
+                "answer": "s"
+              },
+              {
+                "code": "1-3",
+                "text": "桌子和水桶比，哪一個比較高？",
+                "options": ["table", "bucket"],
+                "answer": "table"
+              }
+            ]
+          },
+          {
+            "group": 2,
+            "axis": "h",
+            "ref": "mei",
+            "objects": {
+              "xiong": {
+                "name": "大雄",
+                "w": 149,
+                "h": 343,
+                "size": "s"
+              },
+              "mei": {
+                "name": "小美",
+                "w": 241,
+                "h": 337,
+                "size": "m"
+              },
+              "lele": {
+                "name": "樂樂",
+                "w": 147,
+                "h": 325,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "2-1",
+                "text": "樂樂比小美高",
+                "target": "lele",
+                "answer": "l"
+              },
+              {
+                "code": "2-2",
+                "text": "大雄比小美矮",
+                "target": "xiong",
+                "answer": "s"
+              },
+              {
+                "code": "2-3",
+                "text": "樂樂和大雄比，誰比較高？",
+                "options": ["lele", "xiong"],
+                "answer": "lele"
+              }
+            ]
+          },
+          {
+            "group": 3,
+            "axis": "w",
+            "ref": "board",
+            "objects": {
+              "sink": {
+                "name": "洗手台",
+                "w": 333,
+                "h": 271,
+                "size": "s"
+              },
+              "board": {
+                "name": "黑板",
+                "w": 321,
+                "h": 185,
+                "size": "m"
+              },
+              "shoes": {
+                "name": "鞋櫃",
+                "w": 349,
+                "h": 237,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "3-1",
+                "text": "洗手台比黑板短",
+                "target": "sink",
+                "answer": "s"
+              },
+              {
+                "code": "3-2",
+                "text": "鞋櫃比黑板長",
+                "target": "shoes",
+                "answer": "l"
+              },
+              {
+                "code": "3-3",
+                "text": "洗手台和鞋櫃比，哪一個比較短？",
+                "options": ["sink", "shoes"],
+                "answer": "sink"
+              }
+            ]
+          },
+          {
+            "group": 4,
+            "axis": "h",
+            "ref": "stop",
+            "objects": {
+              "banner": {
+                "name": "廣告立旗",
+                "w": 169,
+                "h": 323,
+                "size": "s"
+              },
+              "stop": {
+                "name": "公車站牌",
+                "w": 175,
+                "h": 297,
+                "size": "m"
+              },
+              "lamp": {
+                "name": "路燈",
+                "w": 175,
+                "h": 311,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "4-1",
+                "text": "公車站牌比廣告立旗高",
+                "target": "banner",
+                "answer": "s"
+              },
+              {
+                "code": "4-2",
+                "text": "路燈比公車站牌高",
+                "target": "lamp",
+                "answer": "l"
+              },
+              {
+                "code": "4-3",
+                "text": "廣告立牌和路燈比，哪一個比較高？",
+                "options": ["lamp", "banner"],
+                "answer": "lamp"
+              }
+            ]
+          },
+          {
+            "group": 5,
+            "axis": "w",
+            "ref": "rope",
+            "objects": {
+              "stick": {
+                "name": "木棍",
+                "w": 327,
+                "h": 39,
+                "size": "s"
+              },
+              "rope": {
+                "name": "曬衣繩",
+                "w": 337,
+                "h": 49,
+                "size": "m"
+              },
+              "bamboo": {
+                "name": "竹竿",
+                "w": 327,
+                "h": 49,
+                "size": "l"
+              }
+            },
+            "steps": [
+              {
+                "code": "5-1",
+                "text": "竹竿比曬衣繩長",
+                "target": "bamboo",
+                "answer": "l"
+              },
+              {
+                "code": "5-2",
+                "text": "曬衣繩比木棍長",
+                "target": "stick",
+                "answer": "s"
+              },
+              {
+                "code": "5-3",
+                "text": "木棍和竹竿比，哪一個比較短？",
+                "options": ["stick", "bamboo"],
+                "answer": "stick"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}
