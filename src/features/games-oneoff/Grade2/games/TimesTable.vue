@@ -12,7 +12,14 @@
         <div class="observe" data-pad-avoid>
           <div class="observe__head">
             <div class="one-group">
-              <CountGroup :kind="icon" />
+              <img
+                v-if="iconSrc"
+                :src="iconSrc"
+                alt=""
+                class="icon-img"
+                draggable="false"
+              />
+              <CountGroup v-else :kind="icon" />
             </div>
             <span class="observe__sign">×</span>
             <DigitWheel
@@ -31,7 +38,14 @@
           >
             <p v-if="groups === 0" class="observe__empty">0 份，沒有圖案</p>
             <div v-for="i in groups" :key="i" class="group-cell" data-group>
-              <CountGroup :kind="icon" />
+              <img
+                v-if="iconSrc"
+                :src="iconSrc"
+                alt=""
+                class="icon-img"
+                draggable="false"
+              />
+              <CountGroup v-else :kind="icon" />
             </div>
           </div>
         </div>
@@ -102,6 +116,8 @@ export default {
     gameData: { type: Object, required: true },
     gameConfig: { type: Object, default: () => ({}) },
     introText: { type: Object, default: null },
+    // 選填：用圖片當一組圖案（例如 MA2151 的 10 元硬幣）；沒給就用 CountGroup 的 GameConfig.Icon
+    iconSrc: { type: String, default: "" },
   },
   emits: ["play-effect", "next-question", "add-record"],
   data() {
@@ -316,6 +332,13 @@ export default {
   font-size: 1.3rem;
   font-weight: $font-bold;
   color: #8d6e63;
+}
+
+.icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .table {

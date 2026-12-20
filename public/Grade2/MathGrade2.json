@@ -716,6 +716,23 @@
             ]
           }
         ]
+      },
+      {
+        "Title": "5 - 乘法",
+        "Section": [
+          {
+            "Title": "10 的乘法",
+            "Games": [
+              {
+                "id": "MA2151",
+                "Name": "10 的乘法",
+                "Description": "硬幣密碼鎖與乘法表",
+                "Img": "MA2151.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
       }
     ]
   }

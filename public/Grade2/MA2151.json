@@ -1,0 +1,227 @@
+{
+  "id": "MA2151",
+  "GameType": "SelfDefine",
+  "TotalLevel": 3,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "完成 10 的乘法表吧！"
+  },
+  "GameConfig": {
+    "Hint": "數一數總共有多少錢"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "rows": [
+          {
+            "a": 10,
+            "b": 1,
+            "p": 10,
+            "blank": false
+          },
+          {
+            "a": 10,
+            "b": 2,
+            "p": 20,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 3,
+            "p": 30,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "1-2",
+        "rows": [
+          {
+            "a": 10,
+            "b": 1,
+            "p": 10,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 2,
+            "p": 20,
+            "blank": false
+          },
+          {
+            "a": 10,
+            "b": 3,
+            "p": 30,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "1-3",
+        "rows": [
+          {
+            "a": 10,
+            "b": 1,
+            "p": 10,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 2,
+            "p": 20,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 3,
+            "p": 30,
+            "blank": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "rows": [
+          {
+            "a": 10,
+            "b": 4,
+            "p": 40,
+            "blank": false
+          },
+          {
+            "a": 10,
+            "b": 5,
+            "p": 50,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 6,
+            "p": 60,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "2-2",
+        "rows": [
+          {
+            "a": 10,
+            "b": 4,
+            "p": 40,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 5,
+            "p": 50,
+            "blank": false
+          },
+          {
+            "a": 10,
+            "b": 6,
+            "p": 60,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "2-3",
+        "rows": [
+          {
+            "a": 10,
+            "b": 4,
+            "p": 40,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 5,
+            "p": 50,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 6,
+            "p": 60,
+            "blank": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "rows": [
+          {
+            "a": 10,
+            "b": 7,
+            "p": 70,
+            "blank": false
+          },
+          {
+            "a": 10,
+            "b": 8,
+            "p": 80,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 9,
+            "p": 90,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "3-2",
+        "rows": [
+          {
+            "a": 10,
+            "b": 7,
+            "p": 70,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 8,
+            "p": 80,
+            "blank": false
+          },
+          {
+            "a": 10,
+            "b": 9,
+            "p": 90,
+            "blank": true
+          }
+        ]
+      },
+      {
+        "code": "3-3",
+        "rows": [
+          {
+            "a": 10,
+            "b": 7,
+            "p": 70,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 8,
+            "p": 80,
+            "blank": true
+          },
+          {
+            "a": 10,
+            "b": 9,
+            "p": 90,
+            "blank": false
+          }
+        ]
+      }
+    ]
+  ]
+}
