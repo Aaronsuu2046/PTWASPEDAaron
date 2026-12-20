@@ -1,0 +1,162 @@
+{
+  "id": "MA2194",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "先看看塗色的部分是多少？再來比較大小。"
+  },
+  "GameConfig": {
+    "Hint": "相同的物品平分成越多份，其中的1份就越小。"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "shape": "circle",
+        "dens": [4, 6],
+        "order": [4, 6],
+        "randomFill": false
+      },
+      {
+        "code": "1-2",
+        "shape": "circle",
+        "dens": [4, 2],
+        "order": [2, 4],
+        "randomFill": false
+      },
+      {
+        "code": "1-3",
+        "shape": "circle",
+        "dens": [3, 6],
+        "order": [3, 6],
+        "randomFill": false
+      },
+      {
+        "code": "1-4",
+        "shape": "circle",
+        "dens": [8, 4],
+        "order": [4, 8],
+        "randomFill": false
+      },
+      {
+        "code": "1-5",
+        "shape": "circle",
+        "dens": [9, 3],
+        "order": [3, 9],
+        "randomFill": false
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "shape": "rectangle",
+        "dens": [3, 4],
+        "order": [3, 4],
+        "randomFill": false
+      },
+      {
+        "code": "2-2",
+        "shape": "rectangle",
+        "dens": [8, 4],
+        "order": [4, 8],
+        "randomFill": false
+      },
+      {
+        "code": "2-3",
+        "shape": "rectangle",
+        "dens": [5, 6],
+        "order": [5, 6],
+        "randomFill": false
+      },
+      {
+        "code": "2-4",
+        "shape": "rectangle",
+        "dens": [6, 8],
+        "order": [6, 8],
+        "randomFill": false
+      },
+      {
+        "code": "2-5",
+        "shape": "rectangle",
+        "dens": [7, 5],
+        "order": [5, 7],
+        "randomFill": false
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "shape": "circle",
+        "dens": [6, 4, 8],
+        "order": [4, 6, 8],
+        "randomFill": false
+      },
+      {
+        "code": "3-2",
+        "shape": "circle",
+        "dens": [2, 8, 4],
+        "order": [2, 4, 8],
+        "randomFill": false
+      },
+      {
+        "code": "3-3",
+        "shape": "circle",
+        "dens": [9, 3, 6],
+        "order": [3, 6, 9],
+        "randomFill": false
+      },
+      {
+        "code": "3-4",
+        "shape": "circle",
+        "dens": [2, 8, 5],
+        "order": [2, 5, 8],
+        "randomFill": false
+      },
+      {
+        "code": "3-5",
+        "shape": "circle",
+        "dens": [6, 3, 4],
+        "order": [3, 4, 6],
+        "randomFill": false
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "shape": "rectangle",
+        "dens": [4, 8, 2],
+        "order": [2, 4, 8],
+        "randomFill": true
+      },
+      {
+        "code": "4-2",
+        "shape": "rectangle",
+        "dens": [12, 4, 8],
+        "order": [4, 8, 12],
+        "randomFill": true
+      },
+      {
+        "code": "4-3",
+        "shape": "rectangle",
+        "dens": [12, 6, 3],
+        "order": [3, 6, 12],
+        "randomFill": true
+      },
+      {
+        "code": "4-4",
+        "shape": "rectangle",
+        "dens": [5, 7, 6],
+        "order": [5, 6, 7],
+        "randomFill": true
+      },
+      {
+        "code": "4-5",
+        "shape": "rectangle",
+        "dens": [4, 9, 7],
+        "order": [4, 7, 9],
+        "randomFill": true
+      }
+    ]
+  ]
+}
