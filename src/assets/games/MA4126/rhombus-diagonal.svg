@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">菱形與一條對角線</title>
+<path d="M28 74 L120 30 L212 74 L120 118 Z" fill="#fce7a0" stroke="#314863" stroke-width="2.8" />
+<path d="M28 74 L212 74" fill="none" stroke="#9d5725" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M77.45 59.22 L70.55 44.78" fill="none" stroke="#19836e" stroke-width="3" />
+<path d="M162.55 59.22 L169.45 44.78" fill="none" stroke="#19836e" stroke-width="3" />
+<path d="M162.55 88.78 L169.45 103.22" fill="none" stroke="#19836e" stroke-width="3" />
+<path d="M77.45 88.78 L70.55 103.22" fill="none" stroke="#19836e" stroke-width="3" />
+</svg>

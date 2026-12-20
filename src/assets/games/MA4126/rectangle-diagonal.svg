@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">長方形與一條對角線</title>
+<path d="M36 32 L204 32 L204 116 L36 116 Z" fill="#fce7a0" stroke="#314863" stroke-width="2.8" />
+<path d="M36 32 L204 116" fill="none" stroke="#9d5725" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M190 32 v14 h14" fill="none" stroke="#314863" stroke-width="2" />
+<path d="M50 116 v-14 h-14" fill="none" stroke="#314863" stroke-width="2" />
+</svg>

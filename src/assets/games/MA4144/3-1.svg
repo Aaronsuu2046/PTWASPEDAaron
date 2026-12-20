@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">複合圖形 3-1，尺寸單位為公分</title>
+<rect x="114.375" y="60" width="111" height="185" fill="#f5c9b1" stroke="#314863" stroke-width="2.6" />
+<rect x="271.625" y="60" width="74" height="185" fill="#f5c9b1" stroke="#314863" stroke-width="2.6" />
+<path d="M225.375 60.0 H271.625" fill="none" stroke="#475872" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M225.375 245.0 H271.625" fill="none" stroke="#475872" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M114.38 60.00 L114.38 37.00 M225.38 60.00 L225.38 37.00 M114.38 42.00 L225.38 42.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="169.88" y="35.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">12</text>
+<path d="M225.38 60.00 L225.38 37.00 M271.62 60.00 L271.62 37.00 M225.38 42.00 L271.62 42.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="248.50" y="35.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">5</text>
+<path d="M271.62 60.00 L271.62 37.00 M345.62 60.00 L345.62 37.00 M271.62 42.00 L345.62 42.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="308.62" y="35.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">8</text>
+<path d="M114.38 245.00 L114.38 268.00 M345.62 245.00 L345.62 268.00 M114.38 263.00 L345.62 263.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="230.00" y="278.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">25</text>
+<path d="M114.38 60.00 L91.38 60.00 M114.38 245.00 L91.38 245.00 M96.38 60.00 L96.38 245.00" fill="none" stroke="#475872" stroke-width="1.5" />
+<text x="81.38" y="158.50" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">20</text>
+<text x="230.00" y="316.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#263750" stroke="#fff" stroke-width="5" paint-order="stroke">cm</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 242" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">正方形磁磚地板，有磁磚的格子以藍色表示</title>
+<rect x="52.5" y="19" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="1" data-col="1" data-tile="intact"/>
+<path d="M61.5 35 Q68.5 28 75.5 35 Q82.5 42 89.5 35" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="103.5" y="19" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="1" data-col="2" data-tile="missing"/>
+<rect x="154.5" y="19" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="1" data-col="3" data-tile="missing"/>
+<rect x="205.5" y="19" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="1" data-col="4" data-tile="intact"/>
+<path d="M214.5 35 Q221.5 28 228.5 35 Q235.5 42 242.5 35" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="256.5" y="19" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="1" data-col="5" data-tile="intact"/>
+<path d="M265.5 35 Q272.5 28 279.5 35 Q286.5 42 293.5 35" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="52.5" y="70" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="2" data-col="1" data-tile="missing"/>
+<rect x="103.5" y="70" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="2" data-col="2" data-tile="intact"/>
+<path d="M112.5 86 Q119.5 79 126.5 86 Q133.5 93 140.5 86" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="154.5" y="70" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="2" data-col="3" data-tile="intact"/>
+<path d="M163.5 86 Q170.5 79 177.5 86 Q184.5 93 191.5 86" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="205.5" y="70" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="2" data-col="4" data-tile="intact"/>
+<path d="M214.5 86 Q221.5 79 228.5 86 Q235.5 93 242.5 86" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="256.5" y="70" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="2" data-col="5" data-tile="missing"/>
+<rect x="52.5" y="121" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="3" data-col="1" data-tile="missing"/>
+<rect x="103.5" y="121" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="3" data-col="2" data-tile="intact"/>
+<path d="M112.5 137 Q119.5 130 126.5 137 Q133.5 144 140.5 137" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="154.5" y="121" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="3" data-col="3" data-tile="missing"/>
+<rect x="205.5" y="121" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="3" data-col="4" data-tile="intact"/>
+<path d="M214.5 137 Q221.5 130 228.5 137 Q235.5 144 242.5 137" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="256.5" y="121" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="3" data-col="5" data-tile="missing"/>
+<rect x="52.5" y="172" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="4" data-col="1" data-tile="intact"/>
+<path d="M61.5 188 Q68.5 181 75.5 188 Q82.5 195 89.5 188" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="103.5" y="172" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="4" data-col="2" data-tile="intact"/>
+<path d="M112.5 188 Q119.5 181 126.5 188 Q133.5 195 140.5 188" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="154.5" y="172" width="51" height="51" fill="#fff" stroke="#7689a0" stroke-width="1.5" data-row="4" data-col="3" data-tile="missing"/>
+<rect x="205.5" y="172" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="4" data-col="4" data-tile="intact"/>
+<path d="M214.5 188 Q221.5 181 228.5 188 Q235.5 195 242.5 188" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="256.5" y="172" width="51" height="51" fill="#98cdf0" stroke="#7689a0" stroke-width="1.5" data-row="4" data-col="5" data-tile="intact"/>
+<path d="M265.5 188 Q272.5 181 279.5 188 Q286.5 195 293.5 188" fill="none" stroke="#6cabc9" stroke-width="1.7" />
+<rect x="52.5" y="19" width="255" height="204" fill="none" stroke="#314863" stroke-width="2.8" />
+</svg>

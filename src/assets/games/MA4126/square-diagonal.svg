@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" role="img" aria-labelledby="title" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">正方形與一條對角線</title>
+<path d="M70 24 L170 24 L170 124 L70 124 Z" fill="#fce7a0" stroke="#314863" stroke-width="2.8" />
+<path d="M70 24 L170 124" fill="none" stroke="#9d5725" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M156 24 v14 h14" fill="none" stroke="#314863" stroke-width="2" />
+<path d="M84 124 v-14 h-14" fill="none" stroke="#314863" stroke-width="2" />
+<path d="M120.00 32.00 L120.00 16.00" fill="none" stroke="#19836e" stroke-width="3" />
+<path d="M162.00 74.00 L178.00 74.00" fill="none" stroke="#19836e" stroke-width="3" />
+<path d="M120.00 116.00 L120.00 132.00" fill="none" stroke="#19836e" stroke-width="3" />
+<path d="M78.00 74.00 L62.00 74.00" fill="none" stroke="#19836e" stroke-width="3" />
+</svg>
