@@ -1,0 +1,299 @@
+{
+  "id": "MA2154",
+  "GameType": "SelfDefine",
+  "TotalLevel": 5,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "用不同算式，來表示數量"
+  },
+  "GameConfig": {
+    "Hint": "依照提示，完成算式"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "ref": "notebook_2x3.png",
+        "scene": "notebook",
+        "item": "sticker.svg",
+        "perRow": 2,
+        "rowCount": 3,
+        "tokens": ["2", "×", "3", "=", "3", "×", "□"],
+        "answers": [2],
+        "sentence": "筆記本上有幾張貼紙？用乘法算式表示。"
+      },
+      {
+        "code": "1-2",
+        "ref": "notebook_3x2.png",
+        "scene": "notebook",
+        "item": "sticker.svg",
+        "perRow": 3,
+        "rowCount": 2,
+        "tokens": ["3", "×", "2", "=", "2", "×", "□"],
+        "answers": [3],
+        "sentence": "筆記本上有幾張貼紙？用乘法算式表示。"
+      },
+      {
+        "code": "1-3",
+        "ref": "notebook_2x4.png",
+        "scene": "notebook",
+        "item": "sticker.svg",
+        "perRow": 2,
+        "rowCount": 4,
+        "tokens": ["2", "×", "4", "=", "4", "×", "□"],
+        "answers": [2],
+        "sentence": "筆記本上有幾張貼紙？用乘法算式表示。"
+      },
+      {
+        "code": "1-4",
+        "ref": "notebook_3x4.png",
+        "scene": "notebook",
+        "item": "sticker.svg",
+        "perRow": 3,
+        "rowCount": 4,
+        "tokens": ["3", "×", "4", "=", "4", "×", "□"],
+        "answers": [3],
+        "sentence": "筆記本上有幾張貼紙？用乘法算式表示。"
+      },
+      {
+        "code": "1-5",
+        "ref": "notebook_4x2.png",
+        "scene": "notebook",
+        "item": "sticker.svg",
+        "perRow": 4,
+        "rowCount": 2,
+        "tokens": ["4", "×", "2", "=", "2", "×", "□"],
+        "answers": [4],
+        "sentence": "筆記本上有幾張貼紙？用乘法算式表示。"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "ref": "stamp_3x5.png",
+        "scene": "stamp",
+        "item": "stamp.svg",
+        "perRow": 3,
+        "rowCount": 5,
+        "tokens": ["3", "×", "□", "=", "5", "×", "□"],
+        "answers": [5, 3],
+        "sentence": "集點卡蓋了多少印章？用乘法算式表示。"
+      },
+      {
+        "code": "2-2",
+        "ref": "stamp_4x3.png",
+        "scene": "stamp",
+        "item": "stamp.svg",
+        "perRow": 4,
+        "rowCount": 3,
+        "tokens": ["4", "×", "□", "=", "3", "×", "□"],
+        "answers": [3, 4],
+        "sentence": "集點卡蓋了多少印章？用乘法算式表示。"
+      },
+      {
+        "code": "2-3",
+        "ref": "stamp_4x5.png",
+        "scene": "stamp",
+        "item": "stamp.svg",
+        "perRow": 4,
+        "rowCount": 5,
+        "tokens": ["4", "×", "□", "=", "5", "×", "□"],
+        "answers": [5, 4],
+        "sentence": "集點卡蓋了多少印章？用乘法算式表示。"
+      },
+      {
+        "code": "2-4",
+        "ref": "stamp_5x3.png",
+        "scene": "stamp",
+        "item": "stamp.svg",
+        "perRow": 5,
+        "rowCount": 3,
+        "tokens": ["5", "×", "□", "=", "3", "×", "□"],
+        "answers": [3, 5],
+        "sentence": "集點卡蓋了多少印章？用乘法算式表示。"
+      },
+      {
+        "code": "2-5",
+        "ref": "stamp_5x4.png",
+        "scene": "stamp",
+        "item": "stamp.svg",
+        "perRow": 5,
+        "rowCount": 4,
+        "tokens": ["5", "×", "□", "=", "4", "×", "□"],
+        "answers": [4, 5],
+        "sentence": "集點卡蓋了多少印章？用乘法算式表示。"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "ref": "stampbook_3x5.png",
+        "scene": "stampbook",
+        "item": "postage.svg",
+        "perRow": 3,
+        "rowCount": 5,
+        "tokens": ["3", "×", "5", "=", "□", "×", "□"],
+        "answers": [5, 3],
+        "sentence": "總共有幾張郵票？用乘法算式表示。"
+      },
+      {
+        "code": "3-2",
+        "ref": "stampbook_4x5.png",
+        "scene": "stampbook",
+        "item": "postage.svg",
+        "perRow": 4,
+        "rowCount": 5,
+        "tokens": ["4", "×", "5", "=", "□", "×", "□"],
+        "answers": [5, 4],
+        "sentence": "總共有幾張郵票？用乘法算式表示。"
+      },
+      {
+        "code": "3-3",
+        "ref": "stampbook_5x3.png",
+        "scene": "stampbook",
+        "item": "postage.svg",
+        "perRow": 5,
+        "rowCount": 3,
+        "tokens": ["5", "×", "3", "=", "□", "×", "□"],
+        "answers": [3, 5],
+        "sentence": "總共有幾張郵票？用乘法算式表示。"
+      },
+      {
+        "code": "3-4",
+        "ref": "stampbook_5x4.png",
+        "scene": "stampbook",
+        "item": "postage.svg",
+        "perRow": 5,
+        "rowCount": 4,
+        "tokens": ["5", "×", "4", "=", "□", "×", "□"],
+        "answers": [4, 5],
+        "sentence": "總共有幾張郵票？用乘法算式表示。"
+      },
+      {
+        "code": "3-5",
+        "ref": "stampbook_5x6.png",
+        "scene": "stampbook",
+        "item": "postage.svg",
+        "perRow": 5,
+        "rowCount": 6,
+        "tokens": ["5", "×", "6", "=", "□", "×", "□"],
+        "answers": [6, 5],
+        "sentence": "總共有幾張郵票？用乘法算式表示。"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "ref": "cars_4x5.png",
+        "scene": "cars",
+        "item": "car.svg",
+        "perRow": 4,
+        "rowCount": 5,
+        "tokens": ["□", "×", "□", "=", "5", "×", "4"],
+        "answers": [4, 5],
+        "sentence": "總共有幾台小汽車？用乘法算式表示。"
+      },
+      {
+        "code": "4-2",
+        "ref": "cars_5x6.png",
+        "scene": "cars",
+        "item": "car.svg",
+        "perRow": 5,
+        "rowCount": 6,
+        "tokens": ["□", "×", "□", "=", "6", "×", "5"],
+        "answers": [5, 6],
+        "sentence": "總共有幾台小汽車？用乘法算式表示。"
+      },
+      {
+        "code": "4-3",
+        "ref": "cars_6x5.png",
+        "scene": "cars",
+        "item": "car.svg",
+        "perRow": 6,
+        "rowCount": 5,
+        "tokens": ["□", "×", "□", "=", "5", "×", "6"],
+        "answers": [6, 5],
+        "sentence": "總共有幾台小汽車？用乘法算式表示。"
+      },
+      {
+        "code": "4-4",
+        "ref": "cars_7x4.png",
+        "scene": "cars",
+        "item": "car.svg",
+        "perRow": 7,
+        "rowCount": 4,
+        "tokens": ["□", "×", "□", "=", "4", "×", "7"],
+        "answers": [7, 4],
+        "sentence": "總共有幾台小汽車？用乘法算式表示。"
+      },
+      {
+        "code": "4-5",
+        "ref": "cars_7x6.png",
+        "scene": "cars",
+        "item": "car.svg",
+        "perRow": 7,
+        "rowCount": 6,
+        "tokens": ["□", "×", "□", "=", "6", "×", "7"],
+        "answers": [7, 6],
+        "sentence": "總共有幾台小汽車？用乘法算式表示。"
+      }
+    ],
+    [
+      {
+        "code": "5-1",
+        "ref": "floor_5x9.png",
+        "scene": "floor",
+        "item": "tile.svg",
+        "perRow": 5,
+        "rowCount": 9,
+        "tokens": ["9", "×", "□", "=", "□", "×", "□"],
+        "answers": [5, 5, 9],
+        "sentence": "總共有幾塊地磚？用乘法算式表示。"
+      },
+      {
+        "code": "5-2",
+        "ref": "floor_6x9.png",
+        "scene": "floor",
+        "item": "tile.svg",
+        "perRow": 6,
+        "rowCount": 9,
+        "tokens": ["6", "×", "□", "=", "□", "×", "□"],
+        "answers": [9, 9, 6],
+        "sentence": "總共有幾塊地磚？用乘法算式表示。"
+      },
+      {
+        "code": "5-3",
+        "ref": "floor_8x7.png",
+        "scene": "floor",
+        "item": "tile.svg",
+        "perRow": 8,
+        "rowCount": 7,
+        "tokens": ["8", "×", "□", "=", "□", "×", "□"],
+        "answers": [7, 7, 8],
+        "sentence": "總共有幾塊地磚？用乘法算式表示。"
+      },
+      {
+        "code": "5-4",
+        "ref": "floor_9x5.png",
+        "scene": "floor",
+        "item": "tile.svg",
+        "perRow": 9,
+        "rowCount": 5,
+        "tokens": ["9", "×", "□", "=", "□", "×", "□"],
+        "answers": [5, 5, 9],
+        "sentence": "總共有幾塊地磚？用乘法算式表示。"
+      },
+      {
+        "code": "5-5",
+        "ref": "floor_9x6.png",
+        "scene": "floor",
+        "item": "tile.svg",
+        "perRow": 9,
+        "rowCount": 6,
+        "tokens": ["9", "×", "□", "=", "□", "×", "□"],
+        "answers": [6, 6, 9],
+        "sentence": "總共有幾塊地磚？用乘法算式表示。"
+      }
+    ]
+  ]
+}
