@@ -1,0 +1,282 @@
+{
+  "id": "MA2142",
+  "GameType": "SelfDefine",
+  "TotalLevel": 4,
+  "IntroText": {
+    "Type": "PlainText",
+    "Content": "想一想，將正確的選項圈起來。"
+  },
+  "GameConfig": {
+    "Hint": "1 年 = 12 個月"
+  },
+  "Questions": [
+    [
+      {
+        "code": "1-1",
+        "question": "哪一臺行動電源的保固期比較久？圈起來。",
+        "left": {
+          "img": "powerbank.svg",
+          "label": "保固2年"
+        },
+        "right": {
+          "img": "powerbank.svg",
+          "label": "保固12個月"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "1-2",
+        "question": "哪一臺電視的保固期比較久？圈起來。",
+        "left": {
+          "img": "tv.svg",
+          "label": "保固24個月"
+        },
+        "right": {
+          "img": "tv.svg",
+          "label": "保固3年"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "1-3",
+        "question": "哪一臺電腦的保固期比較久？圈起來。",
+        "left": {
+          "img": "computer.svg",
+          "label": "保固24個月"
+        },
+        "right": {
+          "img": "computer.svg",
+          "label": "保固1年"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "1-4",
+        "question": "哪一臺冰箱的保固期比較久？圈起來。",
+        "left": {
+          "img": "fridge.svg",
+          "label": "保固2年"
+        },
+        "right": {
+          "img": "fridge.svg",
+          "label": "保固36個月"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "1-5",
+        "question": "哪一臺烤箱的保固期比較久？圈起來。",
+        "left": {
+          "img": "oven.svg",
+          "label": "保固2年"
+        },
+        "right": {
+          "img": "oven.svg",
+          "label": "保固12個月"
+        },
+        "answer": "left"
+      }
+    ],
+    [
+      {
+        "code": "2-1",
+        "question": "哪一瓶醬油的保存期限比較久？圈起來。",
+        "left": {
+          "img": "soy.svg",
+          "label": "13個月"
+        },
+        "right": {
+          "img": "soy.svg",
+          "label": "1年"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "2-2",
+        "question": "哪一瓶番茄醬的保存期限比較久？圈起來。",
+        "left": {
+          "img": "ketchup.svg",
+          "label": "2年"
+        },
+        "right": {
+          "img": "ketchup.svg",
+          "label": "18個月"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "2-3",
+        "question": "哪一瓶沙拉油的保存期限比較久？圈起來。",
+        "left": {
+          "img": "oil.svg",
+          "label": "22個月"
+        },
+        "right": {
+          "img": "oil.svg",
+          "label": "2年"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "2-4",
+        "question": "哪一瓶保久乳的保存期限比較久？圈起來。",
+        "left": {
+          "img": "milk.svg",
+          "label": "1年"
+        },
+        "right": {
+          "img": "milk.svg",
+          "label": "16個月"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "2-5",
+        "question": "哪一瓶運動飲料的保存期限比較久？圈起來。",
+        "left": {
+          "img": "sportsdrink.svg",
+          "label": "2年"
+        },
+        "right": {
+          "img": "sportsdrink.svg",
+          "label": "25個月"
+        },
+        "answer": "right"
+      }
+    ],
+    [
+      {
+        "code": "3-1",
+        "question": "哪一瓶洗髮精的保存期限比較久？圈起來。",
+        "left": {
+          "img": "shampoo.svg",
+          "label": "20個月"
+        },
+        "right": {
+          "img": "shampoo.svg",
+          "label": "1年3個月"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "3-2",
+        "question": "哪一瓶沐浴乳的保存期限比較久？圈起來。",
+        "left": {
+          "img": "bodywash.svg",
+          "label": "2年1個月"
+        },
+        "right": {
+          "img": "bodywash.svg",
+          "label": "24個月"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "3-3",
+        "question": "哪一瓶身體乳液的保存期限比較久？圈起來。",
+        "left": {
+          "img": "lotion.svg",
+          "label": "18個月"
+        },
+        "right": {
+          "img": "lotion.svg",
+          "label": "1年8個月"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "3-4",
+        "question": "哪一瓶防曬乳的保存期限比較久？圈起來。",
+        "left": {
+          "img": "sunscreen.svg",
+          "label": "1年2個月"
+        },
+        "right": {
+          "img": "sunscreen.svg",
+          "label": "22個月"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "3-5",
+        "question": "哪一瓶潤髮乳的保存期限比較久？圈起來。",
+        "left": {
+          "img": "conditioner.svg",
+          "label": "2年2個月"
+        },
+        "right": {
+          "img": "conditioner.svg",
+          "label": "27個月"
+        },
+        "answer": "right"
+      }
+    ],
+    [
+      {
+        "code": "4-1",
+        "question": "誰的年紀比較大？圈起來。",
+        "left": {
+          "img": "kid1.svg",
+          "label": "36個月"
+        },
+        "right": {
+          "img": "kid2.svg",
+          "label": "2歲6個月"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "4-2",
+        "question": "誰的年紀比較大？圈起來。",
+        "left": {
+          "img": "kid3.svg",
+          "label": "2歲8個月"
+        },
+        "right": {
+          "img": "kid4.svg",
+          "label": "30個月"
+        },
+        "answer": "left"
+      },
+      {
+        "code": "4-3",
+        "question": "誰的年紀比較大？圈起來。",
+        "left": {
+          "img": "kid2.svg",
+          "label": "26個月"
+        },
+        "right": {
+          "img": "kid1.svg",
+          "label": "2歲6個月"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "4-4",
+        "question": "誰的年紀比較大？圈起來。",
+        "left": {
+          "img": "kid4.svg",
+          "label": "2歲5個月"
+        },
+        "right": {
+          "img": "kid3.svg",
+          "label": "30個月"
+        },
+        "answer": "right"
+      },
+      {
+        "code": "4-5",
+        "question": "誰的年紀比較大？圈起來。",
+        "left": {
+          "img": "kid1.svg",
+          "label": "2歲7個月"
+        },
+        "right": {
+          "img": "kid4.svg",
+          "label": "33個月"
+        },
+        "answer": "right"
+      }
+    ]
+  ]
+}
