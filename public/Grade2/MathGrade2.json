@@ -812,6 +812,35 @@
         ]
       },
       {
+        "Title": "7 - 分類",
+        "Section": [
+          {
+            "Title": "分分看，衣物要掛哪裡？",
+            "Games": [
+              {
+                "id": "MA2171",
+                "Name": "分分看，衣物要掛哪裡？",
+                "Description": "依標籤把衣物掛上衣桿",
+                "Img": "MA2171.png",
+                "status": "ready"
+              }
+            ]
+          },
+          {
+            "Title": "貼紙可以怎麼分類呢？",
+            "Games": [
+              {
+                "id": "MA2172",
+                "Name": "貼紙可以怎麼分類呢？",
+                "Description": "兩層分類貼紙",
+                "Img": "MA2172.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "Title": "8 - 分裝與平分",
         "Section": [
           {
