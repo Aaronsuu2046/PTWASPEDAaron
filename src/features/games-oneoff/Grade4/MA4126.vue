@@ -24,6 +24,15 @@
 <script>
 import { subComponentsVerifyAnswer as emitter } from "@/lib/mitt.js";
 import MatchPairs from "./games/Geometry/MatchPairs.vue";
+import { getGameAssets } from "@/lib/get-assets.js";
+
+const SHAPE_NAMES = {
+  square: "正方形",
+  rectangle: "長方形",
+  rhombus: "菱形",
+  parallelogram: "平行四邊形",
+  trapezoid: "梯形",
+};
 
 // 分割四邊形：沿對角線剪開後兩個三角形的關係
 // 依審查意見只有一關，每次從 5 組裡隨機抽 3 組（GameConfig.PickCount 可改），畫面不擠
@@ -58,8 +67,17 @@ export default {
     };
   },
   computed: {
+    // 四邊形改用芳汶插圖（src/assets/games/MA4126/<shape>-diagonal.svg）
     left() {
-      return this.picked;
+      return this.picked.map((item) =>
+        item.kind === "shape"
+          ? {
+              ...item,
+              image: getGameAssets("MA4126", `${item.shape}-diagonal.svg`),
+              alt: `${SHAPE_NAMES[item.shape]}和一條對角線`,
+            }
+          : item
+      );
     },
     right() {
       const ids = Object.values(this.pickedAnswer);
@@ -80,7 +98,9 @@ export default {
   },
   methods: {
     describe(item) {
-      return item.kind === "shape" ? item.shape : item.text;
+      return item.kind === "shape"
+        ? SHAPE_NAMES[item.shape] || item.shape
+        : item.text;
     },
     checkAnswer() {
       if (this.answered) return;
