@@ -796,6 +796,35 @@
                 "status": "ready"
               }
             ]
+          },
+          {
+            "Title": "比一比長度",
+            "Games": [
+              {
+                "id": "MA2163",
+                "Name": "比一比長度",
+                "Description": "三物比較與拖曳推理",
+                "Img": "MA2163.png",
+                "status": "ready"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Title": "8 - 分裝與平分",
+        "Section": [
+          {
+            "Title": "裝一裝剛剛好",
+            "Games": [
+              {
+                "id": "MA2181",
+                "Name": "裝一裝剛剛好",
+                "Description": "按指定數量分裝",
+                "Img": "MA2181.png",
+                "status": "ready"
+              }
+            ]
           }
         ]
       }
