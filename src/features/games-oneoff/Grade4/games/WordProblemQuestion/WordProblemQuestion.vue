@@ -1,7 +1,8 @@
 <template>
   <div class="outer-container">
-    <div class="title">
-      <p>{{ gameIntroText }}</p>
+    <!-- 選填 questionAsTitle：題目文字直接放在最上面（淡橘底黑字），取代灰底說明文字 -->
+    <div class="title" :class="{ 'title--question': questionAsTitle }">
+      <p>{{ questionAsTitle ? gameData.question : gameIntroText }}</p>
     </div>
 
     <div class="game-area">
@@ -27,8 +28,13 @@
         >
           {{ scratchOpen ? "收起計算紙" : "打開計算紙" }}
         </button>
-        <div class="question-row">
-          <p class="question-text">{{ gameData.question }}</p>
+        <div
+          class="question-row"
+          :class="{ 'question-row--figure-only': questionAsTitle }"
+        >
+          <p v-if="!questionAsTitle" class="question-text">
+            {{ gameData.question }}
+          </p>
           <!-- 選填：長方形／正方形示意圖 -->
           <template v-if="scratchOpen && !answered" />
           <CompositeFigure
@@ -207,7 +213,7 @@
       </div>
 
       <!-- 選填 revealMs：答對後停留，讓學生看完整做法再進下一題 -->
-      <div v-if="revealing" class="reveal">
+      <div v-if="revealing && !hideRevealText" class="reveal">
         <p class="reveal__title">答對了！</p>
         <p class="reveal__text">看看完整的做法</p>
       </div>
@@ -269,6 +275,10 @@ export default {
   props: {
     gameData: { type: Object, required: true },
     introText: { type: Object, default: null },
+    // 題目文字取代上方的說明文字，圖片放在中間
+    questionAsTitle: { type: Boolean, default: false },
+    // 答對後停留看完整做法時，不顯示「答對了！看看完整的做法」
+    hideRevealText: { type: Boolean, default: false },
   },
   emits: ["play-effect", "next-question", "add-record"],
   data() {
@@ -469,10 +479,14 @@ export default {
     },
     // 回傳答錯的格子
     findWrongKeys() {
-      const wrong =
-        this.gameData.stepCheck === "consistent"
-          ? this.findInconsistentSteps()
-          : this.findStepMismatches();
+      // consistent 模式接受等價做法；做法不成立時，改和標準做法逐格比對，
+      // 只標出和標準做法不同的格子，學生才知道是哪一格錯
+      let wrong;
+      if (this.gameData.stepCheck === "consistent") {
+        wrong = this.findInconsistentSteps().length
+          ? this.findStepMismatches()
+          : [];
+      } else wrong = this.findStepMismatches();
       if (this.gameData.answers) {
         this.gameData.answers.forEach((ans, k) => {
           if (!this.sameNumber(this.values[`answer${k}`], ans.value))
@@ -642,6 +656,17 @@ export default {
       font-size: $text-large;
       font-weight: $font-bold;
       margin: 0;
+    }
+
+    &--question {
+      background-color: #fff8e1;
+      border: 3px solid #ffcc80;
+      color: #212121;
+
+      p {
+        line-height: 1.5;
+        text-align: center;
+      }
     }
   }
 }
@@ -885,6 +910,11 @@ export default {
   display: flex;
   align-items: center;
   gap: 1rem;
+
+  // 題目放到最上面時，圖片置中
+  &--figure-only {
+    justify-content: center;
+  }
 
   .question-text {
     flex: 1;

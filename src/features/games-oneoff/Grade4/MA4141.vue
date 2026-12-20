@@ -2,6 +2,8 @@
   <WordProblemQuestion
     :game-data="gameData"
     :intro-text="introText"
+    question-as-title
+    hide-reveal-text
     @play-effect="$emit('play-effect', $event)"
     @add-record="$emit('add-record', $event)"
     @next-question="$emit('next-question')"
